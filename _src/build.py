@@ -566,10 +566,9 @@ COLLINS_REC = {
                  "thirteen minutes, from 12:48 to 26:09, and answered live questions from the panel; an argument of "
                  "that length and that much questioning could not have been read from a script. The case set precedent on a "
                  "novel question of federal sentencing."),
-    "transcript_note": ("The transcript covers the recording from 12:48, where his argument begins, through part of the "
-                        "government's rebuttal, ending at about 28:11. It does not cover the first 12:48 of the recording or "
-                        "its end. It was prepared from the court's recording and is not an official transcript; the "
-                        "recording controls."),
+    "transcript_note": ("The transcript covers his argument, from 12:48 to 26:09 of the recording. The recording has "
+                        "the rest of the hearing, including the government's argument and rebuttal. The transcript was "
+                        "prepared from the court's recording and is not an official transcript; the recording controls."),
 }
 TS_RE = re.compile(r"^\[(\d+):(\d\d)\]\s*")
 SPK_RE = re.compile(r"^((?:MR\.|MS\.|JUDGE|PRESIDING JUDGE)[A-Z .]*?):\s")
@@ -601,7 +600,7 @@ tx_body = f"""<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Ho
 <article class="listen transcript">
 <h1><i>United States v. Collins</i>: Oral Argument Transcript</h1>
 <p>This is the oral argument in <i>United States v. Collins</i> before the United States Court of Appeals for the Sixth Circuit, argued April 28, 2016, before Judges Guy, Batchelder and Cook. I was court-appointed to represent Ryan Collins and briefed and argued the appeal alone, against the United States Attorney’s Office. The government challenged a sentence the district court set after polling the trial jurors on what the sentence should be, a novel question in federal sentencing. The Sixth Circuit affirmed, 828 F.3d 386 (2016), and the Harvard Law Review analyzed the decision in a <a href="{_hlr}">Recent Case, 130 Harv. L. Rev. 793 (2016)</a>. My argument begins at 12:48.</p>
-<p class="note">{esc(COLLINS_REC["transcript_note"])} Select a time to play the recording from that point. <a href="../../../{COLLINS_MD}">Markdown version</a>.</p>
+<p class="note">{esc(COLLINS_REC["transcript_note"].replace("covers his argument", "covers my argument"))} Select a time to play the recording from that point. <a href="../../../{COLLINS_MD}">Markdown version</a>.</p>
 <audio id="oa" controls preload="metadata" src="../../../{AUDIO_COLLINS}#t=768"><a href="../../../{AUDIO_COLLINS}">Download the MP3.</a></audio>
 {tx_html(COLLINS_TX)}
 </article>
