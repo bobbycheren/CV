@@ -47,7 +47,7 @@
    "McGirt v. Oklahoma (2020)",
    "Amicus brief for seventeen Oklahoma district attorneys, cited in the Chief Justice’s dissent.",
    "filings/#sc6",
-   " Commented live on <a href=\"recognition/#tv1\">C-SPAN</a> after the oral argument."
+   " Commented live on <a href=\"https://www.c-span.org/program/public-affairs-event/review-of-supreme-court-oral-argument-in-mcgirt-v-oklahoma/545921\">C-SPAN</a> after the oral argument."
   ],
   [
    "West Virginia v. EPA (2022)",
@@ -145,6 +145,10 @@
    }
   ],
   "tv1": [
+   {
+    "label": "Watch on C-SPAN",
+    "href": "https://www.c-span.org/program/public-affairs-event/review-of-supreme-court-oral-argument-in-mcgirt-v-oklahoma/545921"
+   },
    {
     "label": "Program page",
     "href": "https://constitutioncenter.org/news-debate/americas-town-hall-programs/virtual-town-hall-scotus-review-live-day-four"
@@ -577,6 +581,9 @@
    "title_html": "Recent Case, <i>United States v. Collins</i>",
    "url": "https://harvardlawreview.org/print/vol-130/united-states-v-collins/",
    "link_all": true
+  },
+  "tv1": {
+   "watch": "https://www.c-span.org/program/public-affairs-event/review-of-supreme-court-oral-argument-in-mcgirt-v-oklahoma/545921"
   }
  }
 }

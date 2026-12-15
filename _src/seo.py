@@ -270,6 +270,8 @@ def run(g):
             line = "- " + "; ".join(x for x in (i.get("title", ""), i.get("cite", ""), i.get("date", "")) if x)
             if i.get("desc"):
                 line += ". " + i["desc"]
+            if i.get("watch"):
+                line += ". Watch: " + i["watch"]
             F.append(line)
         F.append("")
     F += ["## Text of each document", "",
