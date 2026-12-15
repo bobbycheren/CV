@@ -223,6 +223,7 @@ def page(path, title, desc, body, extra_head="", og_type="website", image=None, 
 <p class="small disclaimer">Not admitted to practice in West Virginia.</p>
 </footer>
 <script src="{rel}assets/site.js" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "019bdcdaebe04a258f08f8e17e50b6e8"}}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
 """
