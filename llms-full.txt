@@ -17,8 +17,8 @@ Before law school, I taught high school mathematics and computer science in Clev
 
 ## Pages
 
-- [Home](https://bobbycheren.com/): the Greenbrier Street Brief, his videos, and selected Supreme Court and appellate work
-- [About](https://bobbycheren.com/about/): biography and current roles
+- [Home](https://bobbycheren.com/): the Greenbrier Street Brief, his videos, his current roles, and selected Supreme Court and appellate work
+- [About](https://bobbycheren.com/about/): biography
 - [Experience](https://bobbycheren.com/experience/): positions, education, bar admissions, legislation, public service
 - [Matters & Briefs](https://bobbycheren.com/filings/): his cases, what he did in each, and the filed briefs and comments
 - [Writing](https://bobbycheren.com/writing/): law review articles, Greenbrier Street Brief essays, articles, presentations

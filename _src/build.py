@@ -382,8 +382,9 @@ home = f"""
 {''.join('<p>'+esc(t)+'</p>' for t in ex.get('yt_more',[]))}
 <p class="cta"><a class="button ghost" href="{ex['contact']['youtube']}">Watch on YouTube</a></p>
 </section>
-<section><h2>Selected Work</h2><ul class="entries">{sel}</ul></section>
 <p class="social">{social_html()}</p>
+<section><h2>Now</h2><ul class="plain">{now}</ul></section>
+<section><h2>Selected Work</h2><ul class="entries">{sel}</ul></section>
 <p class="more"><a href="about/">About me</a></p>
 """
 page("", NAME + ", Lawyer in Charleston, West Virginia",
@@ -394,10 +395,9 @@ page("", NAME + ", Lawyer in Charleston, West Virginia",
 # ---------- About ----------
 about = f"""<h1>About</h1>
 <section class="bio">{bio}</section>
-<section><h2>Now</h2><ul class="plain">{now}</ul></section>
 """
 page("about/", "About",
-     "About Robert D. (Bobby) Cheren, a lawyer in Charleston, West Virginia, and his current roles.",
+     "About Robert D. (Bobby) Cheren, a lawyer in Charleston, West Virginia.",
      about, person_ld(), og_type="profile")
 
 # ---------- Experience ----------
