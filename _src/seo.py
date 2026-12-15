@@ -21,6 +21,7 @@ GENRES = {
     "outcomes": "Court decision",
     "hearings": "Hearing transcript",
     "articles": "Law review article",
+    "letters": "Letter",
 }
 AI_BOTS = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-User", "Claude-SearchBot",
            "anthropic-ai", "PerplexityBot", "Perplexity-User", "Google-Extended", "Applebot-Extended",
@@ -57,7 +58,8 @@ def run(g):
     person = {"@type": "Person", "name": NAME, "alternateName": "Bobby Cheren", "url": BASE}
     sections = {"scotus": "Supreme Court", "writ": "Extraordinary Writs", "appellate": "Appellate Practice",
                 "trial": "Trial Practice", "administrative": "Administrative Practice and Comments",
-                "publications": "Scholarship"}
+                "publications": "Scholarship", "whistleblower": "Whistleblower and Oversight Practice",
+                "legislation": "Legislation", "publicservice": "Policy"}
 
     # ---- enrich the catalog ----
     seen = set()
@@ -173,9 +175,9 @@ def run(g):
     groups = {}
     for d in docs:
         groups.setdefault(d["section"], []).append(d)
-    idx = ['<h1>Every Document</h1><p class="intro">Every brief, comment, article and court record on this site, '
+    idx = ['<h1>Every Document</h1><p class="intro">Every brief, comment, letter, article and court record on this site, '
            'newest first within each group. Each title opens a page about the document; each PDF link opens the document itself.</p>']
-    for key in ("publications", "scotus", "writ", "appellate", "trial", "administrative"):
+    for key in ("publications", "whistleblower", "legislation", "publicservice", "scotus", "writ", "appellate", "trial", "administrative"):
         if key not in groups:
             continue
         idx.append(f'<section id="{key}"><h2>{esc(sections[key])}</h2><ul class="entries">')
@@ -250,7 +252,7 @@ def run(g):
           "what it is built on, where it is being tested, and how to install it",
           f"- [Every document]({BASE}documents/): one page per document, each linking to the PDF",
           f"- [Full text for AI tools]({BASE}llms-full.txt): every entry on the site and the text of each document", ""]
-    for key in ("publications", "scotus", "writ", "appellate", "trial", "administrative"):
+    for key in ("publications", "whistleblower", "legislation", "publicservice", "scotus", "writ", "appellate", "trial", "administrative"):
         if key not in groups:
             continue
         L += [f"## {sections[key]}", ""]

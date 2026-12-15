@@ -1,5 +1,14 @@
 [
  {
+  "key": "br00c",
+  "title": "Reply Brief for Petitioners",
+  "cite": "United States Supreme Court, West Virginia v. EPA, No. 20-1530 (Aug. 24, 2021)",
+  "section": "scotus",
+  "pdf": "pdf/briefs/2021-08-24-west-virginia-v-epa-cert-reply.pdf",
+  "genre": "Brief",
+  "iso": "2021-08-24"
+ },
+ {
   "key": "br00b",
   "title": "Petition for Writ of Certiorari",
   "cite": "United States Supreme Court, West Virginia v. EPA, No. 20-1530 (Apr. 2021)",
@@ -7,6 +16,15 @@
   "pdf": "pdf/briefs/2021-04-29-west-virginia-v-epa-cert-petition.pdf",
   "genre": "Brief",
   "iso": "2021-04-29"
+ },
+ {
+  "key": "bl01",
+  "title": "Letter of Six State Attorneys General to President Biden",
+  "cite": "January 27, 2021",
+  "section": "publicservice",
+  "pdf": "pdf/letters/2021-01-27-letter-to-president-biden.pdf",
+  "genre": "Letter",
+  "iso": "2021-01-27"
  },
  {
   "key": "br02",

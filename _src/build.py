@@ -429,8 +429,8 @@ fil = f"""<h1>Matters &amp; Briefs</h1>
 <p class="count" id="count" aria-live="polite"></p>
 """ + "".join([
     matter_section("whistleblower"),
-    section("legislation"),
-    section("publicservice", "Policy"),
+    matter_section("legislation"),
+    matter_section("publicservice", "Policy"),
     matter_section("scotus"),
     matter_section("writ"),
     matter_section("appellate"),

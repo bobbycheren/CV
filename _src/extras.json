@@ -407,12 +407,22 @@
   ],
   "br00c": [
    {
+    "label": "Read (PDF)",
+    "href": "../pdf/briefs/2021-08-24-west-virginia-v-epa-cert-reply.pdf"
+   },
+   {
     "label": "Docket copy",
     "href": "https://www.supremecourt.gov/DocketPDF/20/20-1530/188427/20210824150513324_20-1530%20Reply.pdf"
    },
    {
     "label": "Supreme Court docket",
     "href": "https://www.supremecourt.gov/docket/docketfiles/html/public/20-1530.html"
+   }
+  ],
+  "bl01": [
+   {
+    "label": "Read (PDF)",
+    "href": "../pdf/letters/2021-01-27-letter-to-president-biden.pdf"
    }
   ]
  },
@@ -548,6 +558,14 @@
   ],
   "am12": [
    "am12"
+  ],
+  "ps2": [
+   {
+    "key": "bl01",
+    "title": "Letter of Six State Attorneys General to President Biden",
+    "cite": "January 27, 2021",
+    "href": "../pdf/letters/2021-01-27-letter-to-president-biden.pdf"
+   }
   ]
  },
  "gsb_subtitles": {
