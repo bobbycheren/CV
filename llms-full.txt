@@ -8,10 +8,6 @@ Attorney General Morrisey had identified the national drug quota system as a roo
 
 Before law school, I taught high school mathematics and computer science in Cleveland. I studied mathematics at Case Western Reserve University and earned my law degree there, magna cum laude, with membership in the Order of the Coif. My scholarship in law school covered shared ownership of underground resources, environmental disputes between States, and the history of nuisance law. The summer after law school, I followed with an article on local fracking bans and taxation.
 
-## Whistleblower Practice
-
-Represented Drug Enforcement Administration whistleblowers who raised concerns about the agency letting fentanyl “walk” during investigations. Sought and obtained investigations by the House Oversight Committee, the Office of Special Counsel and the Department of Justice Inspector General, which remain pending. Second chair for the whistleblowers’ transcribed interviews before the House Oversight Committee.
-
 ## Where to find him
 
 - [Greenbrier Street Brief](https://greenbrierstreetbrief.substack.com): his essays on West Virginia, published on Substack
@@ -22,7 +18,7 @@ Represented Drug Enforcement Administration whistleblowers who raised concerns a
 ## Pages
 
 - [Home](https://bobbycheren.com/): the Greenbrier Street Brief, his videos, his current roles, and selected Supreme Court and appellate work
-- [About](https://bobbycheren.com/about/): biography and whistleblower practice
+- [About](https://bobbycheren.com/about/): biography
 - [Experience](https://bobbycheren.com/experience/): positions, education, bar admissions, legislation, public service
 - [Matters & Briefs](https://bobbycheren.com/filings/): his cases, what he did in each, and the filed briefs and comments
 - [Writing](https://bobbycheren.com/writing/): law review articles, Greenbrier Street Brief essays, articles, presentations
@@ -166,6 +162,10 @@ Represented Drug Enforcement Administration whistleblowers who raised concerns a
 - United States v. Kostenko; No. 16-221 (S.D. W. Va.). Successfully quashed subpoena requiring appearance at sentencing in federal district court.
 - Iron and Steel Enforcement Litigation. Defended domestic integrated iron and steel manufacturer in enforcement litigation against claims by U.S. EPA involving blast furnaces.
 - Murray Energy v. McCarthy; 232 F. Supp. 3d 895 (N.D. W. Va. 2017). Successfully briefed and argued to obtain district court injunction requiring U.S. EPA to evaluate economic dislocations of workers resulting from regulatory and enforcement actions under the Clean Air Act. Obtained and reviewed over 130,000 internal U.S. EPA documents. Deposed U.S. EPA’s director of the National Center for Environmental Economics, U.S. EPA’s expert witness on economics, a U.S. EPA labor economist, and former director of U.S. EPA’s Air Economics Group.
+
+### Whistleblower and Oversight Practice
+
+- DEA Fentanyl-Walking Whistleblowers. Represented Drug Enforcement Administration whistleblowers who raised concerns about the agency letting fentanyl “walk” during investigations. Sought and obtained investigations by the House Oversight Committee, the Office of Special Counsel and the Department of Justice Inspector General, which remain pending. Second chair for the whistleblowers’ transcribed interviews before the House Oversight Committee.
 
 ### Administrative Practice
 

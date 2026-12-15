@@ -241,7 +241,7 @@ def run(g):
           f"- Email: {c['email']}", "",
           "## Pages", "",
           f"- [Home]({BASE}): the Greenbrier Street Brief, his videos, his current roles, and selected Supreme Court and appellate work",
-          f"- [About]({BASE}about/): biography and whistleblower practice",
+          f"- [About]({BASE}about/): biography",
           f"- [Experience]({BASE}experience/): positions, education, bar admissions, legislation, public service",
           f"- [Matters & Briefs]({BASE}filings/): his cases, what he did in each, and the filed briefs and comments",
           f"- [Writing]({BASE}writing/): law review articles, Greenbrier Street Brief essays, articles, presentations",

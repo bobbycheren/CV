@@ -434,6 +434,7 @@ fil = f"""<h1>Matters &amp; Briefs</h1>
     matter_section("writ"),
     matter_section("appellate"),
     matter_section("trial"),
+    matter_section("whistleblower"),
     matter_section("administrative", "Administrative Practice and Comments"),
 ])
 page("filings/", "Matters & Briefs",
