@@ -428,13 +428,13 @@ fil = f"""<h1>Matters &amp; Briefs</h1>
 <label class="filter"><span>Filter</span><input type="search" id="q" placeholder="e.g. Supreme Court, EPA, 2016" autocomplete="off"></label>
 <p class="count" id="count" aria-live="polite"></p>
 """ + "".join([
+    matter_section("whistleblower"),
     section("legislation"),
     section("publicservice", "Policy"),
     matter_section("scotus"),
     matter_section("writ"),
     matter_section("appellate"),
     matter_section("trial"),
-    matter_section("whistleblower"),
     matter_section("administrative", "Administrative Practice and Comments"),
 ])
 page("filings/", "Matters & Briefs",
