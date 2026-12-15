@@ -390,7 +390,7 @@ def videos_html():
     figs = "".join(
         f'<figure class="vid" id="video-{v["slug"]}"><video controls playsinline preload="none" '
         f'poster="{v["poster"]}" aria-label="{esc(v["title"])}"><source src="{v["file"]}" type="video/mp4"></video>'
-        f'<figcaption><b>{esc(v["title"])}</b> {v["caption_html"]}</figcaption></figure>' for v in vs)
+        f'<figcaption><b>{v.get("title_html") or esc(v["title"])}</b> {v["caption_html"]}</figcaption></figure>' for v in vs)
     return f'<div class="vids">{figs}</div>'
 
 
