@@ -86,3 +86,14 @@ li.withmini{display:flex;gap:.8rem;padding-left:0;text-indent:0}
 li.withmini .mini{flex:0 0 auto}
 li.withmini .mini img{display:block;width:64px;height:auto;border:1px solid var(--rule)}
 @media (max-width:520px){ul.grid{grid-template-columns:repeat(2,1fr);gap:1.2rem .9rem}h2.fh{font-size:1.6rem}}
+
+/* Document pages */
+.crumbs{font-size:.85rem;margin:1rem 0 .5rem;color:#555}
+.crumbs a{color:inherit}
+.docpage h1{margin-bottom:.25rem;text-wrap:balance}
+.docpage .c{margin-top:0}
+.docwrap{display:grid;grid-template-columns:minmax(0,220px) 1fr;gap:1.5rem;align-items:start;margin-top:1rem}
+.docwrap .cover img{width:100%;height:auto;border:1px solid #d8d4ca;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.docwrap .meta{font-variant:small-caps;letter-spacing:.03em;color:#555;margin-top:0}
+@media (max-width:600px){.docwrap{grid-template-columns:1fr}.docwrap .cover{max-width:220px}}
+footer .small{font-size:.85rem}

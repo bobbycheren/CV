@@ -15,6 +15,8 @@ NAME = "Robert D. Cheren"
 cv = {s["key"]: s for s in json.load(open(os.path.join(ROOT, "_src", "cv.json")))}
 ex = json.load(open(os.path.join(ROOT, "_src", "extras.json")))
 LINKS = ex["links"]
+CATALOG = []  # every document shown on the site, for landing pages, llms.txt and structured data
+CUR = {}
 
 
 def esc(s):
@@ -87,6 +89,8 @@ def card_html(i, rel="../"):
         more = '<span class="links">' + " ".join(
             f'<a class="lk {"pdf" if l["href"].endswith(".pdf") else "ext"}" href="{esc(l["href"])}">{esc(l["label"])}</a>' for l in others) + "</span>"
     summ = ex["summaries"].get(k)
+    CATALOG.append({"key": k, "title": i.get("title", ""), "cite": i.get("cite", ""), "href": href,
+                    "section": "publications", "summary": summ or "", "links": others})
     summ_html = f'<span class="d">{esc(summ)}</span>' if summ else ""
     return (f'<li class="card" id="{esc(k)}"><a class="cover" href="{esc(href)}">'
             f'<img src="{rel}assets/covers/{k}.webp" alt="{esc(alt)}" width="320" height="414" loading="lazy" decoding="async"></a>'
@@ -154,9 +158,19 @@ def social_html():
     return " · ".join(f'<a href="{ex["contact"][k]}">{label}</a>' for k, label in SOCIAL)
 
 
-def page(path, title, desc, body, extra_head=""):
+def crumbs_ld(path, title, crumbs):
+    if path in ("", "404.html"):
+        return ""
+    trail = crumbs or [("Home", BASE), (title, BASE + path)]
+    d = {"@context": "https://schema.org", "@type": "BreadcrumbList",
+         "itemListElement": [{"@type": "ListItem", "position": n + 1, "name": t, "item": u} for n, (t, u) in enumerate(trail)]}
+    return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + "</script>"
+
+
+def page(path, title, desc, body, extra_head="", og_type="website", image=None, crumbs=None, rel=None):
     depth = path.count("/")
-    rel = "/" if path == "404.html" else "../" * depth
+    if rel is None:
+        rel = "/" if path == "404.html" else "../" * depth
     nav = " ".join(
         f'<a href="{rel}{p}"{" aria-current=\"page\"" if p == path else ""}>{label}</a>' for p, label in NAV)
     canonical = BASE + path
@@ -171,8 +185,21 @@ def page(path, title, desc, body, extra_head=""):
 <link rel="canonical" href="{canonical}">
 <meta property="og:title" content="{esc(full_title)}">
 <meta property="og:description" content="{esc(desc)}">
-<meta property="og:type" content="profile">
+<meta name="author" content="Robert D. (Bobby) Cheren">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="{og_type}">
 <meta property="og:url" content="{canonical}">
+<meta property="og:site_name" content="Robert D. Cheren">
+<meta property="og:image" content="{image or BASE + 'assets/social-card.png'}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@BobbyCheren">
+<meta name="twitter:title" content="{esc(full_title)}">
+<meta name="twitter:description" content="{esc(desc)}">
+<meta name="twitter:image" content="{image or BASE + 'assets/social-card.png'}">
+<link rel="icon" href="{rel}assets/favicon.png" type="image/png">
+<link rel="alternate" type="text/plain" title="Site guide for AI tools" href="{BASE}llms.txt">
+<link rel="sitemap" type="application/xml" href="{BASE}sitemap.xml">
+{crumbs_ld(path, title, crumbs)}
 <link rel="preload" href="{rel}assets/fonts/cmu-serif-roman.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{rel}assets/site.css">
 {extra_head}</head>
@@ -189,6 +216,7 @@ def page(path, title, desc, body, extra_head=""):
 <footer class="wrap">
 <p>{social_html()}</p>
 <p>{ex['contact']['place']} · <a href="mailto:{ex['contact']['email']}">{ex['contact']['email']}</a></p>
+<p class="small"><a href="{rel}documents/">Every document on this site</a></p>
 </footer>
 <script src="{rel}assets/site.js" defer></script>
 </body>
@@ -215,6 +243,13 @@ def person_ld():
         "knowsAbout": ["Appellate litigation", "Administrative law", "Environmental law", "Federalism", "Legal history"],
         "sameAs": [ex["contact"][k] for k, _ in SOCIAL],
     }
+    return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + "</script>\n"
+
+
+def website_ld():
+    d = {"@context": "https://schema.org", "@type": "WebSite", "name": "Robert D. Cheren", "url": BASE,
+         "description": "Briefs, regulatory comments, scholarship and writing of Robert D. (Bobby) Cheren, a lawyer in Charleston, West Virginia.",
+         "author": {"@type": "Person", "name": NAME, "url": BASE}, "inLanguage": "en-US"}
     return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + "</script>\n"
 
 
@@ -249,6 +284,8 @@ def matter_html(m):
     for d in ex["matter_docs"].get(k, []):
         if isinstance(d, dict):
             cards.append(doc_card(d["key"], d["title"], case_cite_html(d["cite"]), d["href"]))
+            CATALOG.append({"key": d["key"], "title": d["title"], "cite": d["cite"], "href": d["href"],
+                            "section": CUR["section"], "matter": m, "links": []})
             continue
         i = DOC_INDEX.get(d)
         if not i:
@@ -265,6 +302,8 @@ def matter_html(m):
         if href:
             others = [l for l in LINKS.get(d, []) if l["href"] != href and "/outcomes/" not in l["href"]]
             cards.append(doc_card(d, title, cite_h, href, others))
+            CATALOG.append({"key": d, "title": i.get("title", ""), "cite": i.get("cite", ""), "date": i.get("date", ""),
+                            "href": href, "section": CUR["section"], "matter": m, "links": others})
         else:
             plain.append(f'<li id="{d}"><span class="t">{esc(title)}</span>, <span class="c">{cite_h}</span></li>')
     body = ""
@@ -282,6 +321,8 @@ def matter_section(key, title=None, intro=""):
     if not s:
         return ""
     intro_html = f'<p class="intro">{intro}</p>' if intro else ""
+    CUR["section"] = key
+    CUR["section_title"] = title or s["title"]
     return (f'<section id="{key}"><h2>{esc(title or s["title"])}</h2>{intro_html}'
             + "".join(matter_html(m) for m in s["items"]) + "</section>")
 
@@ -319,7 +360,7 @@ home = f"""
 page("", NAME + ", Lawyer in Charleston, West Virginia",
      "Robert D. (Bobby) Cheren is a lawyer in Charleston, West Virginia: appellate and regulatory litigation, "
      "Chair of the West Virginia Health Care Authority, and publisher of the Greenbrier Street Brief.",
-     home, person_ld())
+     home, person_ld() + website_ld(), og_type="profile")
 
 # ---------- Experience ----------
 exp = "".join([
@@ -385,18 +426,9 @@ page("recognition/", "Recognition",
 page("404.html", "Page not found", "That page does not exist.",
      '<h1>Page not found</h1><p>That page does not exist. <a href="/">Go to the home page.</a></p>')
 
-# ---------- sitemap and robots ----------
-urls = ["", "experience/", "filings/", "writing/", "recognition/"]
-pdfs = []
-for dp, _, fs in os.walk(os.path.join(ROOT, "pdf")):
-    for f in sorted(fs):
-        if f.endswith(".pdf"):
-            pdfs.append(os.path.relpath(os.path.join(dp, f), ROOT))
-sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-sm += [f"<url><loc>{BASE}{u}</loc></url>" for u in urls + sorted(pdfs)]
-sm.append("</urlset>")
-open(os.path.join(ROOT, "sitemap.xml"), "w").write("\n".join(sm) + "\n")
-open(os.path.join(ROOT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n")
+# ---------- document pages, sitemap, robots, llms.txt ----------
+import seo  # noqa: E402  (lives beside this file)
+urls = seo.run(globals())
 
 # sanity: every local link resolves
 missing = []
@@ -408,4 +440,4 @@ for ls in LINKS.values():
                 missing.append(h)
 if missing:
     raise SystemExit("missing files: " + ", ".join(missing))
-print("built", len(urls), "pages,", len(pdfs), "pdfs")
+print("built", len(urls), "pages and", len(CATALOG), "documents")
