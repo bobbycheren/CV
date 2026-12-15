@@ -148,7 +148,7 @@ def section(key, title=None, show_desc=True, intro=""):
     return f'<section id="{key}"><h2>{esc(t)}</h2>{intro_html}<ul class="entries">\n{items}\n</ul></section>'
 
 
-NAV = [("", "Home"), ("experience/", "Experience"), ("filings/", "Matters &amp; Briefs"),
+NAV = [("", "Home"), ("about/", "About"), ("experience/", "Experience"), ("filings/", "Matters &amp; Briefs"),
        ("writing/", "Writing"), ("recognition/", "Recognition"),
        ("opportunity-engine/", "Opportunity Engine")]
 
@@ -382,16 +382,23 @@ home = f"""
 {''.join('<p>'+esc(t)+'</p>' for t in ex.get('yt_more',[]))}
 <p class="cta"><a class="button ghost" href="{ex['contact']['youtube']}">Watch on YouTube</a></p>
 </section>
-<p class="social">{social_html()}</p>
-<h2>About</h2>
-<section class="bio">{bio}</section>
-<section><h2>Now</h2><ul class="plain">{now}</ul></section>
 <section><h2>Selected Work</h2><ul class="entries">{sel}</ul></section>
+<p class="social">{social_html()}</p>
+<p class="more"><a href="about/">About me</a></p>
 """
 page("", NAME + ", Lawyer in Charleston, West Virginia",
      "Robert D. (Bobby) Cheren is a lawyer in Charleston, West Virginia: appellate and regulatory litigation, "
      "Chair of the West Virginia Health Care Authority, and publisher of the Greenbrier Street Brief.",
      home, person_ld() + website_ld(), og_type="profile")
+
+# ---------- About ----------
+about = f"""<h1>About</h1>
+<section class="bio">{bio}</section>
+<section><h2>Now</h2><ul class="plain">{now}</ul></section>
+"""
+page("about/", "About",
+     "About Robert D. (Bobby) Cheren, a lawyer in Charleston, West Virginia, and his current roles.",
+     about, person_ld(), og_type="profile")
 
 # ---------- Experience ----------
 exp = "".join([

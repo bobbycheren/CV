@@ -196,7 +196,7 @@ def run(g):
 
     # ---- sitemap with images ----
     today = datetime.date.today().isoformat()
-    pages = ["", "experience/", "filings/", "writing/", "recognition/", "opportunity-engine/", "documents/"]
+    pages = ["", "about/", "experience/", "filings/", "writing/", "recognition/", "opportunity-engine/", "documents/"]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
           'xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">']
@@ -238,7 +238,8 @@ def run(g):
           f"- [X]({c['x']}), [Facebook]({c['facebook']}), [Instagram]({c['instagram']})",
           f"- Email: {c['email']}", "",
           "## Pages", "",
-          f"- [Home]({BASE}): biography, current roles, selected work",
+          f"- [Home]({BASE}): the Greenbrier Street Brief, his videos, and selected Supreme Court and appellate work",
+          f"- [About]({BASE}about/): biography and current roles",
           f"- [Experience]({BASE}experience/): positions, education, bar admissions, legislation, public service",
           f"- [Matters & Briefs]({BASE}filings/): his cases, what he did in each, and the filed briefs and comments",
           f"- [Writing]({BASE}writing/): law review articles, Greenbrier Street Brief essays, articles, presentations",
