@@ -421,8 +421,8 @@ page("experience/", "Experience",
      "<h1>Experience</h1>" + exp)
 
 # ---------- Filings ----------
-filings_intro = ("My cases, each with what I did in it, followed by the briefs and comments filed in it. "
-                 "Click a cover to read the filed copy. Type in the box to filter by court, party, agency or year.")
+filings_intro = ("My oversight work, legislation, policy and cases, each with what I did, followed by the briefs, comments and letters that go with it. "
+                 "Click a cover to read the document. Type in the box to filter by court, party, agency or year.")
 fil = f"""<h1>Matters &amp; Briefs</h1>
 <p class="intro">{filings_intro}</p>
 <label class="filter"><span>Filter</span><input type="search" id="q" placeholder="e.g. Supreme Court, EPA, 2016" autocomplete="off"></label>

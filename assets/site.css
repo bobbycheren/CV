@@ -22,7 +22,7 @@ h2{font-size:1.3rem;margin:2.2rem 0 .6rem;padding-bottom:.25rem;border-bottom:1p
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .lede{font-size:1.3rem;font-style:italic;margin:.6rem 0 1.2rem;text-wrap:balance}
 .bio p{margin:0 0 .9rem;text-align:justify;hyphens:auto}
-.intro{color:var(--muted);margin:.2rem 0 1rem}
+.intro{color:var(--muted);margin:.2rem 0 1rem;text-wrap:pretty}
 ul.entries,ul.plain{list-style:none;margin:0;padding:0}
 ul.entries li{margin:0 0 .95rem;padding-left:1.2rem;text-indent:-1.2rem}
 ul.plain li{margin:.2rem 0}
