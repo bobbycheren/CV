@@ -311,13 +311,13 @@ def matter_html(m):
         desc += f'<p class="md analyzed">{note["html"]}</p>'
     elif note:
         desc += (f'<p class="md analyzed">{esc(note["before"])}<a href="{esc(note["url"])}">'
-                 f'{note["title_html"]}, {esc(note["cite"])}</a>{esc(note["after"])}</p>')
+                 f'{note["title_html"]}, {esc(note["cite"])}</a>{esc(note["after"])}{note.get("extra_html", "")}</p>')
     cards, plain, deps = [], [], []
     for d in ex["matter_docs"].get(k, []):
         if isinstance(d, dict):
-            cards.append(doc_card(d["key"], d["title"], case_cite_html(d["cite"]), d["href"]))
+            cards.append(doc_card(d["key"], d["title"], case_cite_html(d["cite"]), d["href"], d.get("links", [])))
             CATALOG.append({"key": d["key"], "title": d["title"], "cite": d["cite"], "href": d["href"],
-                            "section": CUR["section"], "matter": m, "links": []})
+                            "section": CUR["section"], "matter": m, "links": d.get("links", [])})
             continue
         i = DOC_INDEX.get(d)
         if not i:
@@ -508,6 +508,38 @@ oe_ld = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name
 page("opportunity-engine/", "Opportunity Engine", oe_desc, oe_body,
      extra_head='<link rel="stylesheet" href="../assets/opportunity-engine.css">\n<script type="application/ld+json">'
      + json.dumps(oe_ld, ensure_ascii=False) + "</script>\n", image=BASE + "assets/opportunity-engine-card.png")
+
+# ---------- Collins oral argument ----------
+AUDIO_COLLINS = "audio/2016-04-28-us-v-collins-oral-argument.mp3"
+_ap05 = next(i for i in cv["appellate"]["items"] if i["id"] == "ap05")
+_hlr = "https://harvardlawreview.org/print/vol-130/united-states-v-collins/"
+collins_desc = ("Audio of the oral argument in United States v. Collins, Nos. 15-3263/15-3309, in the United States Court "
+                "of Appeals for the Sixth Circuit, April 28, 2016. Robert D. Cheren argued the appeal.")
+collins_ld = {"@context": "https://schema.org", "@type": "AudioObject",
+              "name": "United States v. Collins, oral argument (6th Cir. Apr. 28, 2016)",
+              "description": collins_desc, "contentUrl": BASE + AUDIO_COLLINS, "encodingFormat": "audio/mpeg",
+              "duration": "PT31M17S", "hasPart": {"@type": "Clip", "name": "Argument of Robert D. Cheren", "startOffset": 768, "url": BASE + "filings/collins-oral-argument/"}, "uploadDate": "2026-12-15", "inLanguage": "en",
+              "url": BASE + "filings/collins-oral-argument/",
+              "creator": {"@type": "Organization", "name": "United States Court of Appeals for the Sixth Circuit"},
+              "contributor": {"@type": "Person", "name": NAME, "url": BASE}}
+collins_body = f"""<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> › <a href="../">Matters &amp; Briefs</a> › <a href="../#ap05"><i>United States v. Collins</i></a></nav>
+<article class="listen">
+<h1><i>United States v. Collins</i>: Oral Argument</h1>
+<p class="c">United States Court of Appeals for the Sixth Circuit, Nos. 15-3263/15-3309. Argued April 28, 2016, before Judges Guy, Batchelder and Cook. Decided June 29, 2016, 828 F.3d 386.</p>
+<p>My argument begins at 12:48, and the player starts there.</p>
+<audio id="oa" controls preload="metadata" src="../../{AUDIO_COLLINS}#t=768">Your browser cannot play this recording. <a href="../../{AUDIO_COLLINS}">Download the MP3.</a></audio>
+<p class="seek"><button type="button" data-t="768">Play from my argument (12:48)</button> <button type="button" data-t="0">Play from the beginning</button></p>
+<script>(function(){{var a=document.getElementById("oa"),S=768;a.addEventListener("loadedmetadata",function(){{if(a.currentTime<1)a.currentTime=S;}},{{once:true}});document.querySelectorAll(".seek button").forEach(function(b){{b.addEventListener("click",function(){{a.currentTime=+b.dataset.t;a.play();}});}});}})();</script>
+<p class="links"><a class="lk ext" href="../../{AUDIO_COLLINS}" download>Download (MP3, 31 minutes)</a> <a class="lk pdf" href="../../pdf/briefs/2015-12-09-us-v-collins-appellee-brief.pdf">Brief (PDF)</a> <a class="lk pdf" href="../../pdf/outcomes/2016-06-29-us-v-collins-sixth-circuit-opinion.pdf">Opinion (PDF)</a></p>
+<h2>The matter</h2>
+<p>{esc(_ap05["desc"])}</p>
+<p>Analyzed in <a href="{_hlr}">Recent Case, <i>United States v. Collins</i>, 130 Harv. L. Rev. 793 (2016)</a>.</p>
+<p class="small">Recording made by the Sixth Circuit.</p>
+</article>"""
+page("filings/collins-oral-argument/", "United States v. Collins: Oral Argument", collins_desc, collins_body,
+     extra_head='<script type="application/ld+json">' + json.dumps(collins_ld, ensure_ascii=False) + "</script>\n",
+     crumbs=[("Home", BASE), ("Matters & Briefs", BASE + "filings/"), ("United States v. Collins", BASE + "filings/#ap05"),
+             ("Oral argument", BASE + "filings/collins-oral-argument/")])
 
 # ---------- 404 ----------
 page("404.html", "Page not found", "That page does not exist.",

@@ -116,3 +116,8 @@ footer .small{font-size:.85rem}
 .fulltext .pg p{margin:0 0 .7rem;text-align:left;hyphens:auto;overflow-wrap:anywhere}
 .fulltext .parts{margin:1rem 0;line-height:1.9}
 .fulltext .parts a,.fulltext .parts b{margin:0 .15rem}
+
+.listen audio{display:block;width:100%;margin:1.25rem 0 .75rem}
+.listen .c{color:var(--muted)}
+.listen .seek button{font:inherit;font-variant:small-caps;letter-spacing:.03em;background:none;border:1px solid var(--rule);color:var(--link);padding:.25rem .7rem;margin:0 .4rem .4rem 0;cursor:pointer}
+.listen .seek button:hover{border-color:var(--link)}

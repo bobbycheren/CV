@@ -163,7 +163,7 @@ def run(g):
             img = (f'<a class="cover" href="{rel}{d["pdf"]}"><img src="{rel}assets/covers/{d["key"]}.webp" '
                    f'alt="First page of {esc(d["title"])}, {esc(plain(d["cite"]))}" width="320" height="414"></a>')
         meta_line = d["genre"] + (" · " + human_date(d["iso"]) if d["iso"] else "")
-        others = "".join(f'<li><a href="{esc(l["href"])}">{esc(l["label"])}</a></li>'
+        others = "".join(f'<li><a href="{esc(l["href"] if l["href"].startswith("http") else rel + l["href"].split("../")[-1])}">{esc(l["label"])}</a></li>'
                          for l in d.get("links", []) if not l["href"].endswith(".pdf"))
         matter_html = ""
         if m:
@@ -360,7 +360,7 @@ def run(g):
 
     # ---- sitemap with images ----
     today = datetime.date.today().isoformat()
-    pages = ["", "about/", "experience/", "filings/", "writing/", "recognition/", "opportunity-engine/", "documents/"]
+    pages = ["", "about/", "experience/", "filings/", "writing/", "recognition/", "opportunity-engine/", "documents/", "filings/collins-oral-argument/", "audio/2016-04-28-us-v-collins-oral-argument.mp3"]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
           'xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">']

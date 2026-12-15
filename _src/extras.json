@@ -42,7 +42,7 @@
    "United States v. Collins (6th Cir. 2016)",
    "Court-appointed. Briefed and argued a novel sentencing appeal.",
    "filings/#ap05",
-   " Analyzed in the <a href=\"https://harvardlawreview.org/print/vol-130/united-states-v-collins/\">Harvard Law Review</a>."
+   " Analyzed in the <a href=\"https://harvardlawreview.org/print/vol-130/united-states-v-collins/\">Harvard Law Review</a>. Listen to the <a href=\"filings/collins-oral-argument/\">oral argument</a>."
   ],
   [
    "McGirt v. Oklahoma (2020)",
@@ -254,6 +254,16 @@
    {
     "label": "Opinion (PDF)",
     "href": "../pdf/outcomes/2016-06-29-us-v-collins-sixth-circuit-opinion.pdf"
+   },
+   {
+    "label": "Oral argument (audio)",
+    "href": "../filings/collins-oral-argument/"
+   }
+  ],
+  "cv5": [
+   {
+    "label": "Oral argument (audio)",
+    "href": "../filings/collins-oral-argument/"
    }
   ],
   "br23": [
@@ -505,7 +515,13 @@
     "key": "doc-collins-opinion",
     "title": "Opinion and Judgment",
     "cite": "United States Court of Appeals for the Sixth Circuit, United States v. Collins, 828 F.3d 386 (June 29, 2016)",
-    "href": "../pdf/outcomes/2016-06-29-us-v-collins-sixth-circuit-opinion.pdf"
+    "href": "../pdf/outcomes/2016-06-29-us-v-collins-sixth-circuit-opinion.pdf",
+    "links": [
+     {
+      "label": "Oral argument (audio)",
+      "href": "../filings/collins-oral-argument/"
+     }
+    ]
    }
   ],
   "ap06": [
@@ -625,7 +641,8 @@
    "title_html": "Recent Case, <i>United States v. Collins</i>",
    "cite": "130 Harv. L. Rev. 793 (2016)",
    "url": "https://harvardlawreview.org/print/vol-130/united-states-v-collins/",
-   "after": "."
+   "after": ".",
+   "extra_html": " Listen to the <a href=\"collins-oral-argument/\">oral argument</a>."
   },
   "sc6": {
    "html": "Commented live on <a href=\"https://www.c-span.org/program/public-affairs-event/review-of-supreme-court-oral-argument-in-mcgirt-v-oklahoma/545921\">C-SPAN</a> after the oral argument."
