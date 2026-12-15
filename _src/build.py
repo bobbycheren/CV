@@ -345,7 +345,8 @@ def matter_section(key, title=None, intro=""):
 bio = "\n".join(f"<p>{p}</p>" for p in ex["bio"])
 now = "\n".join(f"<li>{esc(t)}</li>" for t in ex["now"])
 sel = "\n".join(
-    f'<li><a href="{esc(h)}">{esc(t)}</a><span class="d">{esc(d)}</span></li>' for t, d, h in ex["selected"])
+    f'<li><a href="{esc(h)}">{esc(s[0])}</a><span class="d">{esc(s[1])}{s[3] if len(s) > 3 else ""}</span></li>'
+    for s in ex["selected"] for h in [s[2]])
 latest = gsb_all()[:5]
 latest_html = "\n".join(f'<li><a href="{esc(i["url"])}">{esc(i["title"])}</a> <span class="dt">{esc(i["date"])}</span>'
                         + (f'<span class="d">{esc(i["desc"])}</span>' if i.get("desc") else "") + '</li>' for i in latest)
