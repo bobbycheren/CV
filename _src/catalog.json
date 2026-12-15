@@ -1,5 +1,14 @@
 [
  {
+  "key": "br00b",
+  "title": "Petition for Writ of Certiorari",
+  "cite": "United States Supreme Court, West Virginia v. EPA, No. 20-1530 (Apr. 2021)",
+  "section": "scotus",
+  "pdf": "pdf/briefs/2021-04-29-west-virginia-v-epa-cert-petition.pdf",
+  "genre": "Brief",
+  "iso": "2021-04-29"
+ },
+ {
   "key": "br02",
   "title": "Amici Curiae Brief of Oklahoma District Attorneys, in Support of Respondent",
   "cite": "United States Supreme Court, McGirt v. Oklahoma (March 2020)",

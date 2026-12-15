@@ -150,8 +150,16 @@
   ],
   "br00b": [
    {
-    "label": "Read (Supreme Court docket)",
+    "label": "Read (PDF)",
+    "href": "../pdf/briefs/2021-04-29-west-virginia-v-epa-cert-petition.pdf"
+   },
+   {
+    "label": "Docket copy",
     "href": "https://www.supremecourt.gov/DocketPDF/20/20-1530/176915/20210429133443663_2021.04.29%20-%20West%20Virginia%20v.%20EPA%20Petition.pdf"
+   },
+   {
+    "label": "Supreme Court docket",
+    "href": "https://www.supremecourt.gov/docket/docketfiles/html/public/20-1530.html"
    }
   ],
   "br02": [
