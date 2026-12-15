@@ -349,9 +349,19 @@ now = "\n".join(f"<li>{esc(t)}</li>" for t in ex["now"])
 sel = "\n".join(
     f'<li><a href="{esc(h)}">{esc(s[0])}</a><span class="d">{esc(s[1])}{s[3] if len(s) > 3 else ""}</span></li>'
     for s in ex["selected"] for h in [s[2]])
-latest = gsb_all()[:5]
-latest_html = "\n".join(f'<li><a href="{esc(i["url"])}">{esc(i["title"])}</a> <span class="dt">{esc(i["date"])}</span>'
-                        + (f'<span class="d">{esc(i["desc"])}</span>' if i.get("desc") else "") + '</li>' for i in latest)
+_gsb = gsb_all()
+_by_url = {i["url"]: i for i in _gsb}
+pinned = [_by_url[u] for u in ex.get("gsb_pinned", [])]
+latest = [i for i in _gsb if i["url"] not in ex.get("gsb_pinned", [])][:5]
+
+
+def gsb_li(i):
+    return (f'<li><a href="{esc(i["url"])}">{esc(i["title"])}</a> <span class="dt">{esc(i["date"])}</span>'
+            + (f'<span class="d">{esc(i["desc"])}</span>' if i.get("desc") else "") + '</li>')
+
+
+latest_html = "\n".join(gsb_li(i) for i in latest)
+pinned_html = "\n".join(gsb_li(i) for i in pinned)
 home = f"""
 <h1 class="vh">Robert D. Cheren</h1>
 <section class="feature brief">
@@ -359,6 +369,8 @@ home = f"""
 <h2 class="fh"><a href="{ex['contact']['substack']}">Greenbrier Street Brief</a></h2>
 <p>{esc(ex['gsb_blurb'])}</p>
 <p class="cta"><a class="button" href="{ex['contact']['substack']}">Subscribe on Substack</a></p>
+<h3>Start here</h3>
+<ul class="plain latest pinned">{pinned_html}</ul>
 <h3>Latest</h3>
 <ul class="plain latest">{latest_html}</ul>
 <p class="more"><a href="writing/#gsb">Every piece</a></p>

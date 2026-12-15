@@ -60,6 +60,7 @@ h2.fh a{color:#0a304e;text-decoration:none}
 .feature p{margin:.4rem 0}
 .feature h3{font-weight:400;font-variant-caps:small-caps;text-transform:lowercase;letter-spacing:.08em;color:var(--muted);font-size:1.1rem;margin:1.1rem 0 .3rem}
 .latest li{margin:.3rem 0}
+.pinned li>a{font-weight:700}
 .more{font-size:1rem}
 .cta{margin:.8rem 0 .2rem}
 .button{display:inline-block;background:#0a304e;color:#fff;text-decoration:none;padding:.5rem 1rem;border-radius:4px;font-variant-caps:small-caps;text-transform:lowercase;letter-spacing:.08em;font-size:1.15rem}
