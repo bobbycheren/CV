@@ -668,5 +668,25 @@
   "In a 16-day window, from November 29 through December 14, 2026, my short-form videos generated over 2.7 million views across five platforms: Facebook, YouTube, Instagram, TikTok and X.",
   "Over 1.8 million of those views came from videos explaining Supreme Court oral arguments. An unscripted video explaining a Virginia firearms reciprocity issue drew approximately 200,000 views; its follow-up drew approximately 600,000. A video accompanying a Greenbrier Street Brief essay drew over 40,000 views.",
   "The initiative explores how short-form video can make law, government and public policy more accessible to a wider audience."
+ ],
+ "videos": [
+  {
+   "slug": "firearms-appreciation-day",
+   "title": "Firearms Appreciation Day",
+   "file": "video/firearms-appreciation-day.mp4",
+   "poster": "assets/covers/video-firearms-appreciation-day.webp",
+   "duration": "PT46S",
+   "caption_html": "The video for my Greenbrier Street Brief essay <a href=\"https://greenbrierstreetbrief.substack.com/p/a-moments-notice\">A Moment’s Notice</a>.",
+   "desc": "Robert D. (Bobby) Cheren on Firearms Appreciation Day, the video for his Greenbrier Street Brief essay “A Moment’s Notice.”"
+  },
+  {
+   "slug": "that-sounds-like-a-promise",
+   "title": "That Sounds Like a Promise",
+   "file": "video/that-sounds-like-a-promise.mp4",
+   "poster": "assets/covers/video-that-sounds-like-a-promise.webp",
+   "duration": "PT46S",
+   "caption_html": "Breaking Second Amendment news on Virginia firearms reciprocity. My follow-up video, which drew approximately 600,000 views.",
+   "desc": "Robert D. (Bobby) Cheren with breaking Second Amendment news on Virginia firearms reciprocity, a follow-up video that drew approximately 600,000 views."
+  }
  ]
 }

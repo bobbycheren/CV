@@ -361,7 +361,7 @@ def run(g):
     # ---- sitemap with images ----
     today = datetime.date.today().isoformat()
     pages = ["", "about/", "experience/", "filings/", "writing/", "recognition/", "opportunity-engine/", "documents/", "filings/collins-oral-argument/", "filings/collins-oral-argument/transcript/",
-             "audio/2016-04-28-us-v-collins-oral-argument.mp3", "text/us-v-collins-oral-argument-transcript.md"]
+             "audio/2016-04-28-us-v-collins-oral-argument.mp3", "text/us-v-collins-oral-argument-transcript.md"] + [v["file"] for v in g["ex"].get("videos", [])]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
           'xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">']
@@ -436,6 +436,11 @@ def run(g):
         L.append(f"- [llms-{c}.txt]({BASE}llms-{c}.txt): {t}, with links to the full text of each")
     L += [f"- Markdown files: {BASE}text/<document>.md (part 1), <document>-2.md and so on for later parts", ""]
     L += rec_lines
+    vids = ex.get("videos", [])
+    if vids:
+        L += ["## Short-form video", ""]
+        L += [f"- [{v['title']}]({BASE}{v['file']}): {v['desc']}" for v in vids]
+        L += [""]
     for key in ("publications", "whistleblower", "legislation", "publicservice", "scotus", "writ", "appellate", "trial", "administrative"):
         if key not in groups:
             continue

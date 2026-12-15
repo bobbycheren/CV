@@ -383,6 +383,27 @@ def gsb_li(i):
             + (f'<span class="d">{esc(i["desc"])}</span>' if i.get("desc") else "") + '</li>')
 
 
+def videos_html():
+    vs = ex.get("videos", [])
+    if not vs:
+        return ""
+    figs = "".join(
+        f'<figure class="vid" id="video-{v["slug"]}"><video controls playsinline preload="none" '
+        f'poster="{v["poster"]}" aria-label="{esc(v["title"])}"><source src="{v["file"]}" type="video/mp4"></video>'
+        f'<figcaption><b>{esc(v["title"])}</b> {v["caption_html"]}</figcaption></figure>' for v in vs)
+    return f'<div class="vids">{figs}</div>'
+
+
+def videos_ld():
+    out = []
+    for v in ex.get("videos", []):
+        out.append({"@context": "https://schema.org", "@type": "VideoObject", "name": v["title"],
+                    "description": v["desc"], "thumbnailUrl": BASE + v["poster"], "contentUrl": BASE + v["file"],
+                    "embedUrl": BASE + "#video-" + v["slug"], "duration": v["duration"],
+                    "creator": {"@type": "Person", "name": NAME, "url": BASE}})
+    return "".join('<script type="application/ld+json">' + json.dumps(o, ensure_ascii=False) + "</script>\n" for o in out)
+
+
 latest_html = "\n".join(gsb_li(i) for i in latest)
 pinned_html = "\n".join(gsb_li(i) for i in pinned)
 home = f"""
@@ -403,6 +424,7 @@ home = f"""
 <h2 class="fh"><a href="{ex['contact']['youtube']}">Short-Form Video</a></h2>
 <p>{esc(ex['yt_blurb'])}</p>
 {''.join('<p>'+esc(t)+'</p>' for t in ex.get('yt_more',[]))}
+{videos_html()}
 <p class="cta"><a class="button ghost" href="{ex['contact']['youtube']}">Watch on YouTube</a></p>
 </section>
 <section class="feature oe">
@@ -422,7 +444,7 @@ home = f"""
 page("", NAME + ", Lawyer in Charleston, West Virginia",
      "Robert D. (Bobby) Cheren is a lawyer in Charleston, West Virginia: appellate and regulatory litigation, "
      "Chair of the West Virginia Health Care Authority, and publisher of the Greenbrier Street Brief.",
-     home, person_ld() + website_ld(), og_type="profile")
+     home, person_ld() + website_ld() + videos_ld(), og_type="profile")
 
 # ---------- About ----------
 about = f"""<h1>About</h1>
