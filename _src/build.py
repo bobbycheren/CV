@@ -467,6 +467,7 @@ rec = "<h1>Recognition</h1>" + "".join([
     section("honors"),
     section("citations", "Scholarship Cited", intro="Articles and books that cite my scholarship."),
     section("coverage", "Selected Case Coverage"),
+    section("press", "News Coverage"),
     section("quotes", "Quoted In"),
     section("television"),
     section("personal", "Personal Interests"),
