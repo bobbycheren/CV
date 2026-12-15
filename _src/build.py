@@ -291,7 +291,9 @@ def matter_html(m):
     head += "</h3>"
     desc = f'<p class="md">{esc(m["desc"])}</p>' if m.get("desc") else ""
     note = ex.get("matter_notes", {}).get(k)
-    if note:
+    if note and note.get("html"):
+        desc += f'<p class="md analyzed">{note["html"]}</p>'
+    elif note:
         desc += (f'<p class="md analyzed">{esc(note["before"])}<a href="{esc(note["url"])}">'
                  f'{note["title_html"]}, {esc(note["cite"])}</a>{esc(note["after"])}</p>')
     cards, plain, deps = [], [], []
