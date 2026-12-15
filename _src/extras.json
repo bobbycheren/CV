@@ -559,5 +559,22 @@
    "title": "Just the News, No Noise, with Scott Dexter: Minnesota daycare fraud",
    "cite": "REAL AMERICA’S VOICE (Apr. 2026)"
   }
- ]
+ ],
+ "matter_notes": {
+  "ap05": {
+   "before": "Analyzed in ",
+   "title_html": "Recent Case, <i>United States v. Collins</i>",
+   "cite": "130 Harv. L. Rev. 793 (2016)",
+   "url": "https://harvardlawreview.org/print/vol-130/united-states-v-collins/",
+   "after": "."
+  }
+ },
+ "item_patches": {
+  "cv5": {
+   "title": "Recent Case, United States v. Collins",
+   "title_html": "Recent Case, <i>United States v. Collins</i>",
+   "url": "https://harvardlawreview.org/print/vol-130/united-states-v-collins/",
+   "link_all": true
+  }
+ }
 }

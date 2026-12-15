@@ -114,15 +114,17 @@ def grid_section(key, title=None, intro="", rest_title="Also filed"):
 
 
 def item_html(i, show_desc=True):
-    t = esc(i.get("title", ""))
+    t = i.get("title_html") or esc(i.get("title", ""))
     c = (case_cite_html if i["id"][:2] in CASE_SECTIONS else cite_html)(i.get("cite", ""))
     d = esc(i.get("desc", "")) if show_desc else ""
     url = i.get("url")
-    if url:
+    if url and not i.get("link_all"):
         t = f'<a href="{esc(url)}">{t}</a>'
     body = f'<span class="t">{t}</span>'
     if c:
         body += f', <span class="c">{c}</span>'
+    if url and i.get("link_all"):
+        body = f'<a href="{esc(url)}">{body}</a>'
     if i.get("date") and i.get("date") not in i.get("cite", "") and not url:
         body += f' <span class="dt">({esc(i["date"])})</span>'
     if d:
@@ -288,6 +290,10 @@ def matter_html(m):
         head += f', <span class="c">{cite_html(m["cite"])}</span>'
     head += "</h3>"
     desc = f'<p class="md">{esc(m["desc"])}</p>' if m.get("desc") else ""
+    note = ex.get("matter_notes", {}).get(k)
+    if note:
+        desc += (f'<p class="md analyzed">{esc(note["before"])}<a href="{esc(note["url"])}">'
+                 f'{note["title_html"]}, {esc(note["cite"])}</a>{esc(note["after"])}</p>')
     cards, plain, deps = [], [], []
     for d in ex["matter_docs"].get(k, []):
         if isinstance(d, dict):
@@ -420,6 +426,9 @@ page("writing/", "Writing",
 
 # ---------- Recognition ----------
 cv["television"]["items"] = ex.get("tv_new", []) + cv["television"]["items"]
+for _s in cv.values():
+    for _i in _s.get("items", []):
+        _i.update(ex.get("item_patches", {}).get(_i.get("id"), {}))
 rec = "<h1>Recognition</h1>" + "".join([
     section("honors"),
     section("citations", "Scholarship Cited", intro="Articles and books that cite my scholarship."),
