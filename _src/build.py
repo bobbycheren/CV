@@ -479,7 +479,7 @@ oe_body = open(os.path.join(OE, "body.html")).read()
 for mark, f in (("{{WV}}", "wv.path"), ("{{KE}}", "ke.path")):
     oe_body = oe_body.replace(mark, open(os.path.join(OE, f)).read().strip())
 oe_desc = ("A free AI coach that helps you find a job, start a business or go back to school. What it is, what it is built on, "
-           "where it is being piloted, and how to install it on a computer and use it on your phone.")
+           "where it is being tested, and how to install it on a computer and use it on your phone.")
 oe_ld = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Opportunity Engine",
          "url": BASE + "opportunity-engine/", "description": oe_desc, "applicationCategory": "EducationalApplication",
          "operatingSystem": "Web, iOS, Android", "isAccessibleForFree": True,

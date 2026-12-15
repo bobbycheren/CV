@@ -245,7 +245,7 @@ def run(g):
           f"- [Writing]({BASE}writing/): law review articles, Greenbrier Street Brief essays, articles, presentations",
           f"- [Recognition]({BASE}recognition/): honors, citations to his scholarship, coverage, appearances",
           f"- [Opportunity Engine]({BASE}opportunity-engine/): his free AI coach for finding a job, starting a business or going back to school; "
-          "what it is built on, where it is being piloted, and how to install it",
+          "what it is built on, where it is being tested, and how to install it",
           f"- [Every document]({BASE}documents/): one page per document, each linking to the PDF",
           f"- [Full text for AI tools]({BASE}llms-full.txt): every entry on the site and the text of each document", ""]
     for key in ("publications", "scotus", "writ", "appellate", "trial", "administrative"):
