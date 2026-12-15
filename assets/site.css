@@ -129,3 +129,4 @@ footer .small{font-size:.85rem}
 .transcript a.ts:hover{border-color:var(--link)}
 .transcript .spk{font-variant:small-caps;letter-spacing:.03em;font-weight:bold}
 .transcript audio{position:sticky;top:0;z-index:2;background:var(--paper)}
+.brief .audience{color:var(--muted);margin:.4rem 0 1.2rem;text-wrap:pretty}

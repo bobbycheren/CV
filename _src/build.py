@@ -391,7 +391,7 @@ home = f"""
 <p class="kicker">Read</p>
 <h2 class="fh"><a href="{ex['contact']['substack']}">Greenbrier Street Brief</a></h2>
 <p>{esc(ex['gsb_blurb'])}</p>
-<p class="cta"><a class="button" href="{ex['contact']['substack']}">Subscribe on Substack</a></p>
+<p class="audience">{esc(ex['gsb_audience'])}</p>
 <h3>Start here</h3>
 <ul class="plain latest pinned">{pinned_html}</ul>
 <h3>Latest</h3>
@@ -469,7 +469,7 @@ gsb_items = gsb_all()
 gsb = "\n".join(item_html(i) for i in gsb_items)
 wr = f"""<h1>Writing</h1>
 {pub_sec}
-<section id="gsb"><h2>Greenbrier Street Brief</h2><p class="intro">{esc(ex['gsb_blurb'])} <a class="button small" href="{ex['contact']['substack']}">Subscribe</a> The full archive is at <a href="{ex['contact']['substack']}">greenbrierstreetbrief.substack.com</a>.</p><ul class="entries">{gsb}</ul></section>
+<section id="gsb"><h2>Greenbrier Street Brief</h2><p class="intro">{esc(ex['gsb_blurb'])} {esc(ex['gsb_audience'])} The full archive is at <a href="{ex['contact']['substack']}">greenbrierstreetbrief.substack.com</a>.</p><ul class="entries">{gsb}</ul></section>
 """ + "".join([
     section("articles"),
     section("presentations"),
