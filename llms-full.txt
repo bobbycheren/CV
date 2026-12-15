@@ -34,6 +34,7 @@ Before law school, I taught high school mathematics and computer science in Clev
 - [Fracking Bans, Taxation, and Environmental Policy](https://bobbycheren.com/documents/2014-cheren-fracking-bans-taxation-and-environmental-policy/): Law review article, 64 Case W. Res. L. Rev. 1483 (2014). PDF: https://bobbycheren.com/pdf/articles/2014-cheren-fracking-bans-taxation-and-environmental-policy.pdf
 - [Environmental Controversies “Between Two or More States”](https://bobbycheren.com/documents/2014-cheren-environmental-controversies-between-two-or-more-states/): Law review article, 31 Pace Envtl L. Rev. 105 (2014). PDF: https://bobbycheren.com/pdf/articles/2014-cheren-environmental-controversies-between-two-or-more-states.pdf
 - [Recognizing the Shared Ownership of Subsurface Resource Pools](https://bobbycheren.com/documents/2013-gerhart-cheren-shared-ownership-of-subsurface-resource-pools/): Law review article, 63 Case W. Res. L. Rev. 1041 (2013) (with Peter M. Gerhart). PDF: https://bobbycheren.com/pdf/articles/2013-gerhart-cheren-shared-ownership-of-subsurface-resource-pools.pdf
+- [Comment, An Alternative Citation Policy](https://bobbycheren.com/documents/2012-cheren-an-alternative-citation-policy/): Law review article, 2 Journal of Law 492 (2012). PDF: https://bobbycheren.com/pdf/articles/2012-cheren-an-alternative-citation-policy.pdf
 - [Note, Tragic Parlor Pigs and Comedic Rascally Rabbits: Why Common Law Nuisance Exceptions Refute Coase’s Economic Analysis of the Law](https://bobbycheren.com/documents/2012-cheren-tragic-parlor-pigs-and-comedic-rascally-rabbits/): Law review article, 63 Case W. Res. L. Rev. 555 (2012). PDF: https://bobbycheren.com/pdf/articles/2012-cheren-tragic-parlor-pigs-and-comedic-rascally-rabbits.pdf
 
 ## Policy
@@ -259,7 +260,7 @@ Before law school, I taught high school mathematics and computer science in Clev
 - Fracking Bans, Taxation, and Environmental Policy; 64 Case W. Res. L. Rev. 1483 (2014)
 - Environmental Controversies “Between Two or More States”; 31 Pace Envtl L. Rev. 105 (2014)
 - Recognizing the Shared Ownership of Subsurface Resource Pools; 63 Case W. Res. L. Rev. 1041 (2013) (with Peter M. Gerhart)
-- Comment, An Alternative Citation Policy; 2 Journal of Law 493 (2012)
+- Comment, An Alternative Citation Policy; 2 Journal of Law 492 (2012)
 - Note, Tragic Parlor Pigs and Comedic Rascally Rabbits: Why Common Law Nuisance Exceptions Refute Coase’s Economic Analysis of the Law; 63 Case W. Res. L. Rev. 555 (2012)
 
 ### Articles
@@ -101905,6 +101906,43 @@ reasonableness of the agreements and to address controversies that
 cannot be resolved by the owners themselves.
 
  1100
+
+---
+
+### Comment, An Alternative Citation Policy
+Law review article, 2 Journal of Law 492 (2012)
+PDF: https://bobbycheren.com/pdf/articles/2012-cheren-an-alternative-citation-policy.pdf
+
+A COMMENT ON ORIN KERR’S “A THEORY OF LAW”
+
+ AN ALTERNATIVE CITATION
+ POLICY
+ Robert D. Cheren†
+
+P rofessor Kerr lamented the “common practice among law
+ review editors to demand that authors support every claim
+ with a citation.”1 But the editors of the Case Western Reserve
+Law Review had already reformulated the journal’s policies to better
+identify when a citation is required. Rather than demanding authors
+“support every claim,” we require a citation for every reference.2 A
+reference is an assertion of the contents of a document or a statistic.
+The citation guides the reader to the document or the statistic. Au-
+thors may make whatever claims they desire with however so much
+support as they choose. The rule is simple to administer and – bet-
+ter yet – omitted citations to references can be produced by 2Ls
+without taxing authors.3
+
+†
+ Publisher, Volume 63, Case Western Reserve Law Review.
+1
+ Orin S. Kerr, A Theory of Law, 16 GREEN BAG 2D 111 (2012).
+2
+ Id.
+3
+ This and every sentence except for the text accompanying notes 1 and 2 have no refer-
+ences and therefore require no citations.
+
+ 2 JOURNAL OF LAW 492
 
 ---
 
