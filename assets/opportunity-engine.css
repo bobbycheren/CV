@@ -69,3 +69,6 @@ main p,main li span{text-wrap:pretty}
 @media print{.oe-copy button{display:none}}
 .oe-hero{margin:0 0 2rem}
 .oe-hero img{display:block;width:100%;height:auto;border-radius:8px}
+.oe-list{list-style:none;margin:.8rem 0 1.2rem;padding:0}
+.oe-list li{margin:0 0 .7rem;padding-left:1.4rem;position:relative}
+.oe-list li::before{content:"";position:absolute;left:.1rem;top:.55em;width:.5rem;height:.5rem;border:solid var(--gold-ink);border-width:2px 2px 0 0;transform:rotate(45deg)}
