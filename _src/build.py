@@ -344,7 +344,7 @@ def matter_html(m):
                      'width="320" height="414" loading="lazy" decoding="async"></a><span class="cap">'
                      '<a class="t" href="collins-oral-argument/">Oral Argument (audio)</a>'
                      '<span class="c">Argued April 28, 2016. My argument begins at 12:48.</span>'
-                     '<span class="links"><a class="lk ext" href="collins-oral-argument/">Listen</a></span></span></li>')
+                     '<span class="links"><a class="lk ext" href="collins-oral-argument/">Listen</a> <a class="lk txt" href="collins-oral-argument/transcript/">Transcript</a></span></span></li>')
     body = ""
     if cards:
         body += '<ul class="grid">' + "".join(cards) + "</ul>"
@@ -537,6 +537,7 @@ collins_body = f"""<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">
 <p>My argument begins at 12:48, and the player starts there.</p></div></div>
 <audio id="oa" controls preload="metadata" src="../../{AUDIO_COLLINS}#t=768">Your browser cannot play this recording. <a href="../../{AUDIO_COLLINS}">Download the MP3.</a></audio>
 <p class="seek"><button type="button" data-t="768">Play from my argument (12:48)</button> <button type="button" data-t="0">Play from the beginning</button></p>
+<p class="readtx"><a href="transcript/">Read the transcript of my argument</a>, with each time linked to the recording.</p>
 <script>(function(){{var a=document.getElementById("oa"),S=768;a.addEventListener("loadedmetadata",function(){{if(a.currentTime<1)a.currentTime=S;}},{{once:true}});document.querySelectorAll(".seek button").forEach(function(b){{b.addEventListener("click",function(){{a.currentTime=+b.dataset.t;a.play();}});}});}})();</script>
 <p class="links"><a class="lk ext" href="../../{AUDIO_COLLINS}" download>Download (MP3, 31 minutes)</a> <a class="lk txt" href="transcript/">Transcript</a> <a class="lk pdf" href="../../pdf/briefs/2015-12-09-us-v-collins-appellee-brief.pdf">Brief (PDF)</a> <a class="lk pdf" href="../../pdf/outcomes/2016-06-29-us-v-collins-sixth-circuit-opinion.pdf">Opinion (PDF)</a></p>
 <h2>The matter</h2>
