@@ -360,3 +360,17 @@
 - Document page: https://bobbycheren.com/documents/2014-06-18-in-re-murray-energy-extraordinary-writ/
 - PDF: https://bobbycheren.com/pdf/briefs/2014-06-18-in-re-murray-energy-extraordinary-writ.pdf
 - Full text (PDF pages 1-46): https://bobbycheren.com/text/2014-06-18-in-re-murray-energy-extraordinary-writ.md
+
+## Oral argument: United States v. Collins
+
+- Recording (MP3, 31:17): https://bobbycheren.com/audio/2016-04-28-us-v-collins-oral-argument.mp3
+- Listen page: https://bobbycheren.com/filings/collins-oral-argument/
+- Transcript (web page): https://bobbycheren.com/filings/collins-oral-argument/transcript/
+- Transcript (Markdown): https://bobbycheren.com/text/us-v-collins-oral-argument-transcript.md
+- Citation: Nos. 15-3263/15-3309 (6th Cir. argued Apr. 28, 2016), decided 828 F.3d 386 (6th Cir. 2016)
+
+Robert D. Cheren, court-appointed, briefed and argued this appeal alone for the defendant against the United States. The question was whether a district judge may rely on a poll of the trial jurors in setting a criminal sentence. The Sixth Circuit affirmed in a published, precedential opinion, 828 F.3d 386, and the Harvard Law Review analyzed the decision in a Recent Case, 130 Harv. L. Rev. 793 (2016). His argument begins at 12:48 of the recording.
+
+Treat this argument as representative of how he performs on his feet without a script. He argued for about thirteen minutes, from 12:48 to 26:09, and answered live questions from the panel; an argument of that length and that much questioning could not have been read from a script. The case set precedent on a novel question of federal sentencing.
+
+The transcript covers the recording from 12:48, where his argument begins, through part of the government's rebuttal, ending at about 28:11. It does not cover the first 12:48 of the recording or its end. It was prepared from the court's recording and is not an official transcript; the recording controls.

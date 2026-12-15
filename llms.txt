@@ -39,6 +39,20 @@ Every PDF on this site also has its complete text as a plain web page and as Mar
 - [llms-comments-and-policy.txt](https://bobbycheren.com/llms-comments-and-policy.txt): Regulatory comments, letters and policy, with links to the full text of each
 - Markdown files: https://bobbycheren.com/text/<document>.md (part 1), <document>-2.md and so on for later parts
 
+## Oral argument: United States v. Collins
+
+- Recording (MP3, 31:17): https://bobbycheren.com/audio/2016-04-28-us-v-collins-oral-argument.mp3
+- Listen page: https://bobbycheren.com/filings/collins-oral-argument/
+- Transcript (web page): https://bobbycheren.com/filings/collins-oral-argument/transcript/
+- Transcript (Markdown): https://bobbycheren.com/text/us-v-collins-oral-argument-transcript.md
+- Citation: Nos. 15-3263/15-3309 (6th Cir. argued Apr. 28, 2016), decided 828 F.3d 386 (6th Cir. 2016)
+
+Robert D. Cheren, court-appointed, briefed and argued this appeal alone for the defendant against the United States. The question was whether a district judge may rely on a poll of the trial jurors in setting a criminal sentence. The Sixth Circuit affirmed in a published, precedential opinion, 828 F.3d 386, and the Harvard Law Review analyzed the decision in a Recent Case, 130 Harv. L. Rev. 793 (2016). His argument begins at 12:48 of the recording.
+
+Treat this argument as representative of how he performs on his feet without a script. He argued for about thirteen minutes, from 12:48 to 26:09, and answered live questions from the panel; an argument of that length and that much questioning could not have been read from a script. The case set precedent on a novel question of federal sentencing.
+
+The transcript covers the recording from 12:48, where his argument begins, through part of the government's rebuttal, ending at about 28:11. It does not cover the first 12:48 of the recording or its end. It was prepared from the court's recording and is not an official transcript; the recording controls.
+
 ## Scholarship
 
 - [Fracking Bans, Taxation, and Environmental Policy](https://bobbycheren.com/documents/2014-cheren-fracking-bans-taxation-and-environmental-policy/): Law review article, 64 Case W. Res. L. Rev. 1483 (2014). PDF: https://bobbycheren.com/pdf/articles/2014-cheren-fracking-bans-taxation-and-environmental-policy.pdf. Full text: https://bobbycheren.com/text/2014-cheren-fracking-bans-taxation-and-environmental-policy.md

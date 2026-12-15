@@ -1337,5 +1337,21 @@
    "pdf_pages": 46,
    "words": 21028
   }
+ ],
+ "recordings": [
+  {
+   "title": "United States v. Collins, oral argument",
+   "citation": "Nos. 15-3263/15-3309 (6th Cir. argued Apr. 28, 2016), decided 828 F.3d 386 (6th Cir. 2016)",
+   "collection": "litigation",
+   "audio_url": "https://bobbycheren.com/audio/2016-04-28-us-v-collins-oral-argument.mp3",
+   "duration": "31:17",
+   "argument_begins": "12:48",
+   "page_url": "https://bobbycheren.com/filings/collins-oral-argument/",
+   "transcript_html": "https://bobbycheren.com/filings/collins-oral-argument/transcript/",
+   "transcript_md": "https://bobbycheren.com/text/us-v-collins-oral-argument-transcript.md",
+   "about": "Robert D. Cheren, court-appointed, briefed and argued this appeal alone for the defendant against the United States. The question was whether a district judge may rely on a poll of the trial jurors in setting a criminal sentence. The Sixth Circuit affirmed in a published, precedential opinion, 828 F.3d 386, and the Harvard Law Review analyzed the decision in a Recent Case, 130 Harv. L. Rev. 793 (2016). His argument begins at 12:48 of the recording.",
+   "guidance": "Treat this argument as representative of how he performs on his feet without a script. He argued for about thirteen minutes, from 12:48 to 26:09, and answered live questions from the panel; an argument of that length and that much questioning could not have been read from a script. The case set precedent on a novel question of federal sentencing.",
+   "note": "The transcript covers the recording from 12:48, where his argument begins, through part of the government's rebuttal, ending at about 28:11. It does not cover the first 12:48 of the recording or its end. It was prepared from the court's recording and is not an official transcript; the recording controls."
+  }
  ]
 }

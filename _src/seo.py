@@ -360,7 +360,8 @@ def run(g):
 
     # ---- sitemap with images ----
     today = datetime.date.today().isoformat()
-    pages = ["", "about/", "experience/", "filings/", "writing/", "recognition/", "opportunity-engine/", "documents/", "filings/collins-oral-argument/", "audio/2016-04-28-us-v-collins-oral-argument.mp3"]
+    pages = ["", "about/", "experience/", "filings/", "writing/", "recognition/", "opportunity-engine/", "documents/", "filings/collins-oral-argument/", "filings/collins-oral-argument/transcript/",
+             "audio/2016-04-28-us-v-collins-oral-argument.mp3", "text/us-v-collins-oral-argument-transcript.md"]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
           'xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">']
@@ -393,6 +394,14 @@ def run(g):
     open(os.path.join(ROOT, "robots.txt"), "w").write("\n".join(rb) + "\n")
 
     # ---- llms.txt ----
+    REC = g["COLLINS_REC"]
+    rec_lines = [f"## Oral argument: {REC['title'].split(',')[0]}", "",
+                 f"- Recording (MP3, {REC['duration']}): {BASE}{REC['audio']}",
+                 f"- Listen page: {BASE}{REC['page']}",
+                 f"- Transcript (web page): {BASE}{REC['transcript_page']}",
+                 f"- Transcript (Markdown): {BASE}{REC['transcript_md']}",
+                 f"- Citation: {REC['cite']}", "",
+                 REC["summary"], "", REC["guidance"], "", REC["transcript_note"], ""]
     c = ex["contact"]
     bio_text = [plain(p) for p in ex["bio"]]
     L = ["# Robert D. (Bobby) Cheren", "",
@@ -426,6 +435,7 @@ def run(g):
     for c, t in COLL_TITLE.items():
         L.append(f"- [llms-{c}.txt]({BASE}llms-{c}.txt): {t}, with links to the full text of each")
     L += [f"- Markdown files: {BASE}text/<document>.md (part 1), <document>-2.md and so on for later parts", ""]
+    L += rec_lines
     for key in ("publications", "whistleblower", "legislation", "publicservice", "scotus", "writ", "appellate", "trial", "administrative"):
         if key not in groups:
             continue
@@ -469,6 +479,8 @@ def run(g):
             for k in range(1, n + 1):
                 F.append(f"- {d['title']}, {plain(d['cite'])}" + (f", part {k} of {n}" if n > 1 else "")
                          + f": {BASE}{fulltext.md_name(d['slug'], k)}")
+        if c == "litigation":
+            F.append(f"- {REC['title']} (transcript), {REC['cite']}: {BASE}{REC['transcript_md']}")
         F.append("")
     # ---- one llms file per collection ----
     for c, t in COLL_TITLE.items():
@@ -494,11 +506,18 @@ def run(g):
                 for k, p in enumerate(d["ft"]["parts"], 1):
                     C.append(f"- Full text{(' part ' + str(k)) if n > 1 else ''} (PDF pages {p[0]}-{p[-1]}): {BASE}{fulltext.md_name(d['slug'], k)}")
             C.append("")
+        if c == "litigation":
+            C += rec_lines
         open(os.path.join(ROOT, f"llms-{c}.txt"), "w").write("\n".join(C))
     json.dump({"site": BASE, "person": NAME, "generated": today,
                "note": "Every document hosted on this site. 'authors' is given only for the law review articles, whose bylines name them; for briefs and comments, the counsel listed on the PDF's cover are the record. "
                        "'contribution' repeats what the site says about the matter and is not a claim of sole authorship.",
-               "collections": COLL_TITLE, "documents": [doc_record(d) for d in docs]},
+               "collections": COLL_TITLE, "documents": [doc_record(d) for d in docs],
+               "recordings": [{"title": REC["title"], "citation": REC["cite"], "collection": "litigation",
+                               "audio_url": BASE + REC["audio"], "duration": REC["duration"],
+                               "argument_begins": REC["argument_begins"], "page_url": BASE + REC["page"],
+                               "transcript_html": BASE + REC["transcript_page"], "transcript_md": BASE + REC["transcript_md"],
+                               "about": REC["summary"], "guidance": REC["guidance"], "note": REC["transcript_note"]}]},
               open(os.path.join(ROOT, "documents.json"), "w"), ensure_ascii=False, indent=1)
     open(os.path.join(ROOT, "llms-full.txt"), "w").write("\n".join(F))
 

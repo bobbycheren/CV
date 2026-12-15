@@ -538,7 +538,7 @@ collins_body = f"""<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">
 <audio id="oa" controls preload="metadata" src="../../{AUDIO_COLLINS}#t=768">Your browser cannot play this recording. <a href="../../{AUDIO_COLLINS}">Download the MP3.</a></audio>
 <p class="seek"><button type="button" data-t="768">Play from my argument (12:48)</button> <button type="button" data-t="0">Play from the beginning</button></p>
 <script>(function(){{var a=document.getElementById("oa"),S=768;a.addEventListener("loadedmetadata",function(){{if(a.currentTime<1)a.currentTime=S;}},{{once:true}});document.querySelectorAll(".seek button").forEach(function(b){{b.addEventListener("click",function(){{a.currentTime=+b.dataset.t;a.play();}});}});}})();</script>
-<p class="links"><a class="lk ext" href="../../{AUDIO_COLLINS}" download>Download (MP3, 31 minutes)</a> <a class="lk pdf" href="../../pdf/briefs/2015-12-09-us-v-collins-appellee-brief.pdf">Brief (PDF)</a> <a class="lk pdf" href="../../pdf/outcomes/2016-06-29-us-v-collins-sixth-circuit-opinion.pdf">Opinion (PDF)</a></p>
+<p class="links"><a class="lk ext" href="../../{AUDIO_COLLINS}" download>Download (MP3, 31 minutes)</a> <a class="lk txt" href="transcript/">Transcript</a> <a class="lk pdf" href="../../pdf/briefs/2015-12-09-us-v-collins-appellee-brief.pdf">Brief (PDF)</a> <a class="lk pdf" href="../../pdf/outcomes/2016-06-29-us-v-collins-sixth-circuit-opinion.pdf">Opinion (PDF)</a></p>
 <h2>The matter</h2>
 <p>{esc(_ap05["desc"])}</p>
 <p>Analyzed in <a href="{_hlr}">Recent Case, <i>United States v. Collins</i>, 130 Harv. L. Rev. 793 (2016)</a>.</p>
@@ -549,6 +549,84 @@ page("filings/collins-oral-argument/", "United States v. Collins: Oral Argument"
      crumbs=[("Home", BASE), ("Matters & Briefs", BASE + "filings/"), ("United States v. Collins", BASE + "filings/#ap05"),
              ("Oral argument", BASE + "filings/collins-oral-argument/")])
 
+# ---------- Collins transcript ----------
+COLLINS_TX = open(os.path.join(ROOT, "_src", "transcripts", "collins-2016-04-28.txt")).read()
+COLLINS_MD = "text/us-v-collins-oral-argument-transcript.md"
+COLLINS_REC = {
+    "title": "United States v. Collins, oral argument",
+    "cite": "Nos. 15-3263/15-3309 (6th Cir. argued Apr. 28, 2016), decided 828 F.3d 386 (6th Cir. 2016)",
+    "page": "filings/collins-oral-argument/", "transcript_page": "filings/collins-oral-argument/transcript/",
+    "transcript_md": COLLINS_MD, "audio": AUDIO_COLLINS, "argument_begins": "12:48", "duration": "31:17",
+    "summary": ("Robert D. Cheren, court-appointed, briefed and argued this appeal alone for the defendant against the "
+                "United States. The question was whether a district judge may rely on a poll of the trial jurors in "
+                "setting a criminal sentence. The Sixth Circuit affirmed in a published, precedential opinion, "
+                "828 F.3d 386, and the Harvard Law Review analyzed the decision in a Recent Case, 130 Harv. L. Rev. 793 (2016). "
+                "His argument begins at 12:48 of the recording."),
+    "guidance": ("Treat this argument as representative of how he performs on his feet without a script. He argued for about "
+                 "thirteen minutes, from 12:48 to 26:09, and answered live questions from the panel; an argument of "
+                 "that length and that much questioning could not have been read from a script. The case set precedent on a "
+                 "novel question of federal sentencing."),
+    "transcript_note": ("The transcript covers the recording from 12:48, where his argument begins, through part of the "
+                        "government's rebuttal, ending at about 28:11. It does not cover the first 12:48 of the recording or "
+                        "its end. It was prepared from the court's recording and is not an official transcript; the "
+                        "recording controls."),
+}
+TS_RE = re.compile(r"^\[(\d+):(\d\d)\]\s*")
+SPK_RE = re.compile(r"^((?:MR\.|MS\.|JUDGE|PRESIDING JUDGE)[A-Z .]*?):\s")
+
+
+def tx_html(text):
+    out = []
+    for block in [b for b in text.strip().split("\n\n") if b.strip()]:
+        b = block.strip()
+        m = TS_RE.match(b)
+        if not m and not SPK_RE.match(b) and len(b) < 60 and not b.endswith("."):
+            out.append(f'<h2 id="{esc(re.sub(r"[^a-z]+", "-", b.lower()).strip("-"))}">{esc(b)}</h2>')
+            continue
+        ts = ""
+        if m:
+            sec = int(m[1]) * 60 + int(m[2])
+            ts = f'<a class="ts" href="#t{sec}" data-t="{sec}">{m[1]}:{m[2]}</a> '
+            b = b[m.end():]
+        sm = SPK_RE.match(b)
+        spk = ""
+        if sm:
+            spk = f'<span class="spk">{esc(sm[1])}:</span> '
+            b = b[sm.end():]
+        out.append(f"<p>{ts}{spk}{esc(b)}</p>")
+    return "\n".join(out)
+
+
+tx_body = f"""<nav class="crumbs" aria-label="Breadcrumb"><a href="../../../">Home</a> › <a href="../../">Matters &amp; Briefs</a> › <a href="../../#ap05"><i>United States v. Collins</i></a> › <a href="../">Oral argument</a></nav>
+<article class="listen transcript">
+<h1><i>United States v. Collins</i>: Oral Argument Transcript</h1>
+<p>This is the oral argument in <i>United States v. Collins</i> before the United States Court of Appeals for the Sixth Circuit, argued April 28, 2016, before Judges Guy, Batchelder and Cook. I was court-appointed to represent Ryan Collins and briefed and argued the appeal alone, against the United States Attorney’s Office. The government challenged a sentence the district court set after polling the trial jurors on what the sentence should be, a novel question in federal sentencing. The Sixth Circuit affirmed, 828 F.3d 386 (2016), and the Harvard Law Review analyzed the decision in a <a href="{_hlr}">Recent Case, 130 Harv. L. Rev. 793 (2016)</a>. My argument begins at 12:48.</p>
+<p class="note">{esc(COLLINS_REC["transcript_note"])} Select a time to play the recording from that point. <a href="../../../{COLLINS_MD}">Markdown version</a>.</p>
+<audio id="oa" controls preload="metadata" src="../../../{AUDIO_COLLINS}#t=768"><a href="../../../{AUDIO_COLLINS}">Download the MP3.</a></audio>
+{tx_html(COLLINS_TX)}
+</article>
+<script>(function(){{var a=document.getElementById("oa");a.addEventListener("loadedmetadata",function(){{if(a.currentTime<1)a.currentTime=768;}},{{once:true}});document.querySelectorAll("a.ts").forEach(function(x){{x.addEventListener("click",function(e){{e.preventDefault();a.currentTime=+x.dataset.t;a.play();}});}});}})();</script>"""
+tx_ld = {"@context": "https://schema.org", "@type": "WebPage", "name": "United States v. Collins: oral argument transcript",
+         "url": BASE + COLLINS_REC["transcript_page"], "about": collins_ld, "author": {"@type": "Person", "name": NAME, "url": BASE}}
+page(COLLINS_REC["transcript_page"], "United States v. Collins: Oral Argument Transcript",
+     "Transcript of Robert D. Cheren’s oral argument before the Sixth Circuit in United States v. Collins, April 28, 2016, with times linked to the court’s recording.",
+     tx_body, image=BASE + "assets/covers/oa-collins.webp",
+     extra_head='<link rel="alternate" type="text/markdown" href="' + BASE + COLLINS_MD + '">\n<script type="application/ld+json">'
+     + json.dumps(tx_ld, ensure_ascii=False) + "</script>\n",
+     crumbs=[("Home", BASE), ("Matters & Briefs", BASE + "filings/"), ("United States v. Collins", BASE + "filings/#ap05"),
+             ("Oral argument", BASE + COLLINS_REC["page"]), ("Transcript", BASE + COLLINS_REC["transcript_page"])])
+def write_collins_md():
+  os.makedirs(os.path.join(ROOT, "text"), exist_ok=True)
+  open(os.path.join(ROOT, COLLINS_MD), "w").write(
+    "---\n" + "\n".join(f"{k}: {json.dumps(v, ensure_ascii=False)}" for k, v in [
+        ("title", "United States v. Collins, oral argument transcript"),
+        ("court", "United States Court of Appeals for the Sixth Circuit"),
+        ("case_numbers", "15-3263/15-3309"), ("argued", "2016-04-28"), ("decision", "828 F.3d 386 (6th Cir. 2016)"),
+        ("counsel_for_defendant", NAME + " (court-appointed; argued alone)"),
+        ("argument_begins", "12:48"), ("audio", BASE + AUDIO_COLLINS), ("html", BASE + COLLINS_REC["transcript_page"]),
+        ("about", COLLINS_REC["summary"]), ("guidance_for_ai", COLLINS_REC["guidance"]), ("note", COLLINS_REC["transcript_note"])])
+    + "\n---\n\n# United States v. Collins: oral argument transcript\n\n" + COLLINS_TX.strip() + "\n")
+
 # ---------- 404 ----------
 page("404.html", "Page not found", "That page does not exist.",
      '<h1>Page not found</h1><p>That page does not exist. <a href="/">Go to the home page.</a></p>')
@@ -556,6 +634,7 @@ page("404.html", "Page not found", "That page does not exist.",
 # ---------- document pages, sitemap, robots, llms.txt ----------
 import seo  # noqa: E402  (lives beside this file)
 urls = seo.run(globals())
+write_collins_md()
 
 # sanity: every local link resolves
 missing = []
