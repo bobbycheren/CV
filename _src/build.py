@@ -452,7 +452,7 @@ wr = f"""<h1>Writing</h1>
     section("articles"),
     section("presentations"),
     section("podcasts", "Podcast Productions"),
-    section("research", "Research Interests", show_desc=False),
+    ('<section id="research"><h2>Research Interests</h2><p class="interests">' + " · ".join(f'<span id="{esc(i["id"])}">{esc(i["title"])}</span>' for i in cv["research"]["items"]) + "</p></section>") if cv.get("research") else "",
 ])
 page("writing/", "Writing",
      "Law review articles, essays from the Greenbrier Street Brief, articles and presentations by Robert D. Cheren.",
