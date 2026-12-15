@@ -1,0 +1,64 @@
+# Robert D. (Bobby) Cheren: Scholarship (law review articles and comments)
+
+> Every document in this collection, with the full text of each as Markdown. Site guide: https://bobbycheren.com/llms.txt
+
+## Fracking Bans, Taxation, and Environmental Policy
+
+- Citation: 64 Case W. Res. L. Rev. 1483 (2014)
+- Type: Law review article
+- Date: 2014
+- Authors: Robert D. Cheren
+- Summary: An empirical look at local fracking bans. It asks whether communities that would collect little tax revenue from drilling are more likely to ban it.
+- Document page: https://bobbycheren.com/documents/2014-cheren-fracking-bans-taxation-and-environmental-policy/
+- PDF: https://bobbycheren.com/pdf/articles/2014-cheren-fracking-bans-taxation-and-environmental-policy.pdf
+- Full text (PDF pages 1-24): https://bobbycheren.com/text/2014-cheren-fracking-bans-taxation-and-environmental-policy.md
+
+## Environmental Controversies “Between Two or More States”
+
+- Citation: 31 Pace Envtl L. Rev. 105 (2014)
+- Type: Law review article
+- Date: 2014
+- Authors: Robert D. Cheren
+- Summary: Received the 2013 Stanley I. and Hope S. Adelstein Environmental Law Award for Best Paper on Environmental Law. The article explains how the Supreme Court resolves environmental disputes between States, and argues that the Clean Air Act displaces common law suits against individual polluters while leaving suits between States intact.
+- Document page: https://bobbycheren.com/documents/2014-cheren-environmental-controversies-between-two-or-more-states/
+- PDF: https://bobbycheren.com/pdf/articles/2014-cheren-environmental-controversies-between-two-or-more-states.pdf
+- Full text part 1 (PDF pages 1-33): https://bobbycheren.com/text/2014-cheren-environmental-controversies-between-two-or-more-states.md
+- Full text part 2 (PDF pages 34-63): https://bobbycheren.com/text/2014-cheren-environmental-controversies-between-two-or-more-states-2.md
+- Full text part 3 (PDF pages 64-97): https://bobbycheren.com/text/2014-cheren-environmental-controversies-between-two-or-more-states-3.md
+- Full text part 4 (PDF pages 98-121): https://bobbycheren.com/text/2014-cheren-environmental-controversies-between-two-or-more-states-4.md
+
+## Recognizing the Shared Ownership of Subsurface Resource Pools
+
+- Citation: 63 Case W. Res. L. Rev. 1041 (2013) (with Peter M. Gerhart)
+- Type: Law review article
+- Date: 2013
+- Authors: Peter M. Gerhart, Robert D. Cheren
+- Summary: Argues that oil, gas and groundwater beneath neighboring tracts form shared pools, and that surface owners should hold them as tenants in common. Written with Peter M. Gerhart.
+- Document page: https://bobbycheren.com/documents/2013-gerhart-cheren-shared-ownership-of-subsurface-resource-pools/
+- PDF: https://bobbycheren.com/pdf/articles/2013-gerhart-cheren-shared-ownership-of-subsurface-resource-pools.pdf
+- Full text part 1 (PDF pages 1-29): https://bobbycheren.com/text/2013-gerhart-cheren-shared-ownership-of-subsurface-resource-pools.md
+- Full text part 2 (PDF pages 30-58): https://bobbycheren.com/text/2013-gerhart-cheren-shared-ownership-of-subsurface-resource-pools-2.md
+- Full text part 3 (PDF pages 59-62): https://bobbycheren.com/text/2013-gerhart-cheren-shared-ownership-of-subsurface-resource-pools-3.md
+
+## Comment, An Alternative Citation Policy
+
+- Citation: 2 Journal of Law 492 (2012)
+- Type: Law review article
+- Date: 2012
+- Authors: Robert D. Cheren
+- Summary: A one-page comment on Orin Kerr’s “A Theory of Law,” setting out the Case Western Reserve Law Review’s policy, which I developed, of requiring a citation for every reference rather than for every claim.
+- Document page: https://bobbycheren.com/documents/2012-cheren-an-alternative-citation-policy/
+- PDF: https://bobbycheren.com/pdf/articles/2012-cheren-an-alternative-citation-policy.pdf
+- Full text (PDF pages 1-1): https://bobbycheren.com/text/2012-cheren-an-alternative-citation-policy.md
+
+## Note, Tragic Parlor Pigs and Comedic Rascally Rabbits: Why Common Law Nuisance Exceptions Refute Coase’s Economic Analysis of the Law
+
+- Citation: 63 Case W. Res. L. Rev. 555 (2012)
+- Type: Law review article
+- Date: 2012
+- Authors: Robert D. Cheren
+- Summary: Uses two early English nuisance cases, Hamlyn v. More and Boulston v. Hardy, to argue that Coase’s economic account of nuisance law leaves out sympathy and misreads capacity.
+- Document page: https://bobbycheren.com/documents/2012-cheren-tragic-parlor-pigs-and-comedic-rascally-rabbits/
+- PDF: https://bobbycheren.com/pdf/articles/2012-cheren-tragic-parlor-pigs-and-comedic-rascally-rabbits.pdf
+- Full text part 1 (PDF pages 1-30): https://bobbycheren.com/text/2012-cheren-tragic-parlor-pigs-and-comedic-rascally-rabbits.md
+- Full text part 2 (PDF pages 31-46): https://bobbycheren.com/text/2012-cheren-tragic-parlor-pigs-and-comedic-rascally-rabbits-2.md

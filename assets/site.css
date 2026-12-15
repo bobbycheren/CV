@@ -107,3 +107,12 @@ li.withmini .mini img{display:block;width:64px;height:auto;border:1px solid var(
 .docwrap .meta{font-variant:small-caps;letter-spacing:.03em;color:#555;margin-top:0}
 @media (max-width:600px){.docwrap{grid-template-columns:1fr}.docwrap .cover{max-width:220px}}
 footer .small{font-size:.85rem}
+/* full text pages */
+.fulltext .note{color:var(--muted);text-wrap:pretty}
+.fulltext .pg{border-top:1px solid var(--rule);margin-top:1.6rem;padding-top:.4rem}
+.fulltext .pgh{font-size:.95rem;font-weight:normal;color:var(--muted);font-variant-caps:small-caps;letter-spacing:.04em;margin:.2rem 0 .6rem}
+.fulltext .pgh a{color:inherit;text-decoration:none}
+.fulltext .pgh .dt{margin-left:.6rem;font-variant-caps:normal}
+.fulltext .pg p{margin:0 0 .7rem;text-align:left;hyphens:auto;overflow-wrap:anywhere}
+.fulltext .parts{margin:1rem 0;line-height:1.9}
+.fulltext .parts a,.fulltext .parts b{margin:0 .15rem}

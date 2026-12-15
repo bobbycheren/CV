@@ -1,0 +1,1341 @@
+{
+ "site": "https://bobbycheren.com/",
+ "person": "Robert D. Cheren",
+ "generated": "2026-12-15",
+ "note": "Every document hosted on this site. 'authors' is given only for the law review articles, whose bylines name them; for briefs and comments, the counsel listed on the PDF's cover are the record. 'contribution' repeats what the site says about the matter and is not a claim of sole authorship.",
+ "collections": {
+  "scholarship": "Scholarship (law review articles and comments)",
+  "litigation": "Litigation (briefs, petitions, motions, transcripts and court decisions)",
+  "comments-and-policy": "Regulatory comments, letters and policy"
+ },
+ "documents": [
+  {
+   "title": "Reply Brief for Petitioners",
+   "citation": "United States Supreme Court, West Virginia v. EPA, No. 20-1530 (Aug. 24, 2021)",
+   "type": "Brief",
+   "date": "2021-08-24",
+   "collection": "litigation",
+   "section": "Supreme Court",
+   "authors": null,
+   "contribution": {
+    "matter": "West Virginia v. EPA",
+    "matter_description": "Filed successful petition for writ of certiorari to review the legality of EPA’s Clean Power Plan."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2021-08-24-west-virginia-v-epa-cert-reply/",
+   "pdf_url": "https://bobbycheren.com/pdf/briefs/2021-08-24-west-virginia-v-epa-cert-reply.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-19",
+     "html_url": "https://bobbycheren.com/documents/2021-08-24-west-virginia-v-epa-cert-reply/text/",
+     "markdown_url": "https://bobbycheren.com/text/2021-08-24-west-virginia-v-epa-cert-reply.md"
+    }
+   ],
+   "pdf_pages": 19,
+   "words": 3612
+  },
+  {
+   "title": "Petition for Writ of Certiorari",
+   "citation": "United States Supreme Court, West Virginia v. EPA, No. 20-1530 (Apr. 2021)",
+   "type": "Brief",
+   "date": "2021-04-29",
+   "collection": "litigation",
+   "section": "Supreme Court",
+   "authors": null,
+   "contribution": {
+    "matter": "West Virginia v. EPA",
+    "matter_description": "Filed successful petition for writ of certiorari to review the legality of EPA’s Clean Power Plan."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2021-04-29-west-virginia-v-epa-cert-petition/",
+   "pdf_url": "https://bobbycheren.com/pdf/briefs/2021-04-29-west-virginia-v-epa-cert-petition.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-49",
+     "html_url": "https://bobbycheren.com/documents/2021-04-29-west-virginia-v-epa-cert-petition/text/",
+     "markdown_url": "https://bobbycheren.com/text/2021-04-29-west-virginia-v-epa-cert-petition.md"
+    }
+   ],
+   "pdf_pages": 49,
+   "words": 10895
+  },
+  {
+   "title": "Letter of Six State Attorneys General to President Biden",
+   "citation": "January 27, 2021",
+   "type": "Letter",
+   "date": "2021-01-27",
+   "collection": "comments-and-policy",
+   "section": "Policy",
+   "authors": null,
+   "contribution": {
+    "matter": "Letter of six State Attorneys General to President Biden",
+    "matter_description": "Drafted Attorney General Morrisey’s letter, joined by the Attorneys General of Arkansas, Indiana, Mississippi, Montana, and Texas, setting out the limits on executive power and the individual constitutional rights that the States expected the new administration to respect."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2021-01-27-letter-to-president-biden/",
+   "pdf_url": "https://bobbycheren.com/pdf/letters/2021-01-27-letter-to-president-biden.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-6",
+     "html_url": "https://bobbycheren.com/documents/2021-01-27-letter-to-president-biden/text/",
+     "markdown_url": "https://bobbycheren.com/text/2021-01-27-letter-to-president-biden.md"
+    }
+   ],
+   "pdf_pages": 6,
+   "words": 2520
+  },
+  {
+   "title": "Amici Curiae Brief of Oklahoma District Attorneys, in Support of Respondent",
+   "citation": "United States Supreme Court, McGirt v. Oklahoma (March 2020)",
+   "type": "Brief",
+   "date": "2020-03-09",
+   "collection": "litigation",
+   "section": "Supreme Court",
+   "authors": null,
+   "contribution": {
+    "matter": "McGirt v. Oklahoma",
+    "matter_description": "Filed amicus curiae brief in the United States Supreme Court on the merits of a case addressing whether half of the State of Oklahoma is Indian country. Cited by Chief Justice Roberts’s dissent joined by three justices."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2020-03-09-mcgirt-v-oklahoma-district-attorneys-amicus/",
+   "pdf_url": "https://bobbycheren.com/pdf/briefs/2020-03-09-mcgirt-v-oklahoma-district-attorneys-amicus.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-42",
+     "html_url": "https://bobbycheren.com/documents/2020-03-09-mcgirt-v-oklahoma-district-attorneys-amicus/text/",
+     "markdown_url": "https://bobbycheren.com/text/2020-03-09-mcgirt-v-oklahoma-district-attorneys-amicus.md"
+    }
+   ],
+   "pdf_pages": 42,
+   "words": 8845
+  },
+  {
+   "title": "Amicus Curiae Brief of Competitive Enterprise Institute, in Support of Petitioner",
+   "citation": "United States Supreme Court, Minerva Dairy v. Pfaff (April 2019)",
+   "type": "Brief",
+   "date": "2019-04-04",
+   "collection": "litigation",
+   "section": "Supreme Court",
+   "authors": null,
+   "contribution": {
+    "matter": "Minerva Dairy v. Pfaff",
+    "matter_description": "Filed amicus curiae brief in the United States Supreme Court in support of petition for writ of certiorari in a constitutional challenge to Wisconsin’s mandatory butter grading law."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2019-04-04-minerva-dairy-v-pfaff-cei-amicus/",
+   "pdf_url": "https://bobbycheren.com/pdf/briefs/2019-04-04-minerva-dairy-v-pfaff-cei-amicus.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-17",
+     "html_url": "https://bobbycheren.com/documents/2019-04-04-minerva-dairy-v-pfaff-cei-amicus/text/",
+     "markdown_url": "https://bobbycheren.com/text/2019-04-04-minerva-dairy-v-pfaff-cei-amicus.md"
+    }
+   ],
+   "pdf_pages": 17,
+   "words": 3215
+  },
+  {
+   "title": "Amici Curiae Brief of Oklahoma Sheriffs’ Association, et al., in Support of Petitioner",
+   "citation": "United States Supreme Court, Royal v. Murphy (July 2018)",
+   "type": "Brief",
+   "date": "2018-07-30",
+   "collection": "litigation",
+   "section": "Supreme Court",
+   "authors": null,
+   "contribution": {
+    "matter": "Royal v. Murphy",
+    "matter_description": "Filed amicus curiae brief in the United States Supreme Court on the merits of a case addressing whether half of the State of Oklahoma is Indian country."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2018-07-30-royal-v-murphy-law-enforcement-amicus/",
+   "pdf_url": "https://bobbycheren.com/pdf/briefs/2018-07-30-royal-v-murphy-law-enforcement-amicus.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-31",
+     "html_url": "https://bobbycheren.com/documents/2018-07-30-royal-v-murphy-law-enforcement-amicus/text/",
+     "markdown_url": "https://bobbycheren.com/text/2018-07-30-royal-v-murphy-law-enforcement-amicus.md"
+    }
+   ],
+   "pdf_pages": 31,
+   "words": 6305
+  },
+  {
+   "title": "Controlled Substances Quotas",
+   "citation": "83 Fed. Reg. 17,329 (2018), Docket No. DEA-480",
+   "type": "Regulatory comment",
+   "date": "2018-05-04",
+   "collection": "comments-and-policy",
+   "section": "Administrative Practice and Comments",
+   "authors": null,
+   "contribution": {
+    "matter": "Controlled Substances Quotas",
+    "matter_description": "Drafted comments on DEA proposed rule."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2018-05-04-dea-quotas-comment/",
+   "pdf_url": "https://bobbycheren.com/pdf/comments/2018-05-04-dea-quotas-comment.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-12",
+     "html_url": "https://bobbycheren.com/documents/2018-05-04-dea-quotas-comment/text/",
+     "markdown_url": "https://bobbycheren.com/text/2018-05-04-dea-quotas-comment.md"
+    }
+   ],
+   "pdf_pages": 12,
+   "words": 3441
+  },
+  {
+   "title": "Motion to Hold Case in Abeyance",
+   "citation": "United States Court of Appeals for the D.C. Circuit, West Virginia v. DEA, No. 17-1256 (Mar. 1, 2018)",
+   "type": "Brief",
+   "date": "2018-03-01",
+   "collection": "litigation",
+   "section": "Appellate Practice",
+   "authors": null,
+   "contribution": {
+    "matter": "West Virginia v. DEA",
+    "matter_description": "Filed suit against Drug Enforcement Administration challenging controlled substance quotas for 2018 and successfully negotiated with Department of Justice leadership and DEA to obtain rulemaking proceeding that reformed the national drug quota system, reforms Congress later codified."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2018-03-01-west-virginia-v-dea-abeyance-motion/",
+   "pdf_url": "https://bobbycheren.com/pdf/briefs/2018-03-01-west-virginia-v-dea-abeyance-motion.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-8",
+     "html_url": "https://bobbycheren.com/documents/2018-03-01-west-virginia-v-dea-abeyance-motion/text/",
+     "markdown_url": "https://bobbycheren.com/text/2018-03-01-west-virginia-v-dea-abeyance-motion.md"
+    }
+   ],
+   "pdf_pages": 8,
+   "words": 1254
+  },
+  {
+   "title": "Modernizing the FCC Form 477 Data Program",
+   "citation": "WC Docket No. 11-10 (FCC 2017)",
+   "type": "Regulatory comment",
+   "date": "2017-10-06",
+   "collection": "comments-and-policy",
+   "section": "Administrative Practice and Comments",
+   "authors": null,
+   "contribution": {
+    "matter": "Modernizing the FCC Form 477 Data Program",
+    "matter_description": "Drafted comments for the West Virginia Broadband Enhancement Council on FCC proposal to modernize the Form 477 data program, urging the Commission to collect address-level broadband data."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2017-10-06-fcc-form-477-comment/",
+   "pdf_url": "https://bobbycheren.com/pdf/comments/2017-10-06-fcc-form-477-comment.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-6",
+     "html_url": "https://bobbycheren.com/documents/2017-10-06-fcc-form-477-comment/text/",
+     "markdown_url": "https://bobbycheren.com/text/2017-10-06-fcc-form-477-comment.md"
+    }
+   ],
+   "pdf_pages": 6,
+   "words": 2503
+  },
+  {
+   "title": "Long Term Care Facilities: Arbitration Agreements",
+   "citation": "82 Fed. Reg. 26,649 (2017)",
+   "type": "Regulatory comment",
+   "date": "2017-08-07",
+   "collection": "comments-and-policy",
+   "section": "Administrative Practice and Comments",
+   "authors": null,
+   "contribution": {
+    "matter": "Long Term Care Facilities: Arbitration Agreements",
+    "matter_description": "Drafted comments on CMS proposed rule."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2017-08-07-cms-arbitration-comment/",
+   "pdf_url": "https://bobbycheren.com/pdf/comments/2017-08-07-cms-arbitration-comment.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-5",
+     "html_url": "https://bobbycheren.com/documents/2017-08-07-cms-arbitration-comment/text/",
+     "markdown_url": "https://bobbycheren.com/text/2017-08-07-cms-arbitration-comment.md"
+    }
+   ],
+   "pdf_pages": 5,
+   "words": 2673
+  },
+  {
+   "title": "Brief of Plaintiff-Appellees Murray Energy Corporation, et al.",
+   "citation": "United States Court of Appeals for the Fourth Circuit, Murray Energy v. EPA (Mar. 2017)",
+   "type": "Brief",
+   "date": "2017-04-11",
+   "collection": "litigation",
+   "section": "Appellate Practice",
+   "authors": null,
+   "contribution": {
+    "matter": "Murray Energy Corp. v. Administrator of EPA",
+    "matter_description": "Defended district court order before the U.S. Court of Appeals for the Fourth Circuit requiring U.S. EPA to evaluate economic dislocations of workers resulting from regulatory and enforcement actions under the Clean Air Act."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2017-04-11-murray-energy-v-epa-fourth-circuit-appellee-brief/",
+   "pdf_url": "https://bobbycheren.com/pdf/briefs/2017-04-11-murray-energy-v-epa-fourth-circuit-appellee-brief.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-56",
+     "html_url": "https://bobbycheren.com/documents/2017-04-11-murray-energy-v-epa-fourth-circuit-appellee-brief/text/",
+     "markdown_url": "https://bobbycheren.com/text/2017-04-11-murray-energy-v-epa-fourth-circuit-appellee-brief.md"
+    },
+    {
+     "part": 2,
+     "pages": "57-79",
+     "html_url": "https://bobbycheren.com/documents/2017-04-11-murray-energy-v-epa-fourth-circuit-appellee-brief/text/2/",
+     "markdown_url": "https://bobbycheren.com/text/2017-04-11-murray-energy-v-epa-fourth-circuit-appellee-brief-2.md"
+    }
+   ],
+   "pdf_pages": 79,
+   "words": 18988
+  },
+  {
+   "title": "Opening Brief of State and Industry Petitioners",
+   "citation": "United States Court of Appeals for the D.C. Circuit, Murray Energy v. EPA (Nov. 2016)",
+   "type": "Brief",
+   "date": "2017-03-24",
+   "collection": "litigation",
+   "section": "Appellate Practice",
+   "authors": null,
+   "contribution": {
+    "matter": "Murray Energy Corp. v. EPA",
+    "matter_description": "Challenged U.S. EPA’s reaffirmation of decision to issue national emission standards for coal power plants following the Supreme Court’s decision in Michigan v. EPA before the U.S. Court of Appeals for the D.C. Circuit."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2017-03-24-murray-energy-v-epa-opening/",
+   "pdf_url": "https://bobbycheren.com/pdf/briefs/2017-03-24-murray-energy-v-epa-opening.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-53",
+     "html_url": "https://bobbycheren.com/documents/2017-03-24-murray-energy-v-epa-opening/text/",
+     "markdown_url": "https://bobbycheren.com/text/2017-03-24-murray-energy-v-epa-opening.md"
+    },
+    {
+     "part": 2,
+     "pages": "54-107",
+     "html_url": "https://bobbycheren.com/documents/2017-03-24-murray-energy-v-epa-opening/text/2/",
+     "markdown_url": "https://bobbycheren.com/text/2017-03-24-murray-energy-v-epa-opening-2.md"
+    }
+   ],
+   "pdf_pages": 107,
+   "words": 25039
+  },
+  {
+   "title": "Reply Brief of State and Industry Petitioners",
+   "citation": "United States Court of Appeals for the D.C. Circuit, Murray Energy v. EPA (Feb. 2017)",
+   "type": "Brief",
+   "date": "2017-03-24",
+   "collection": "litigation",
+   "section": "Appellate Practice",
+   "authors": null,
+   "contribution": {
+    "matter": "Murray Energy Corp. v. EPA",
+    "matter_description": "Challenged U.S. EPA’s reaffirmation of decision to issue national emission standards for coal power plants following the Supreme Court’s decision in Michigan v. EPA before the U.S. Court of Appeals for the D.C. Circuit."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2017-03-24-murray-energy-v-epa-reply/",
+   "pdf_url": "https://bobbycheren.com/pdf/briefs/2017-03-24-murray-energy-v-epa-reply.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-57",
+     "html_url": "https://bobbycheren.com/documents/2017-03-24-murray-energy-v-epa-reply/text/",
+     "markdown_url": "https://bobbycheren.com/text/2017-03-24-murray-energy-v-epa-reply.md"
+    },
+    {
+     "part": 2,
+     "pages": "58-61",
+     "html_url": "https://bobbycheren.com/documents/2017-03-24-murray-energy-v-epa-reply/text/2/",
+     "markdown_url": "https://bobbycheren.com/text/2017-03-24-murray-energy-v-epa-reply-2.md"
+    }
+   ],
+   "pdf_pages": 61,
+   "words": 13242
+  },
+  {
+   "title": "Petition for Writ of Certiorari",
+   "citation": "United States Supreme Court, American Municipal Power, Inc. v. EPA (Mar. 2017)",
+   "type": "Brief",
+   "date": "2017-03-23",
+   "collection": "litigation",
+   "section": "Supreme Court",
+   "authors": null,
+   "contribution": {
+    "matter": "American Municipal Power, Inc. v. EPA",
+    "matter_description": "Filed petition for writ of certiorari in the United States Supreme Court supported by three amici curiae briefs in case challenging U.S. EPA’s treatment of unavoidable malfunctions."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2017-03-23-american-municipal-power-v-epa-cert-petition/",
+   "pdf_url": "https://bobbycheren.com/pdf/briefs/2017-03-23-american-municipal-power-v-epa-cert-petition.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-49",
+     "html_url": "https://bobbycheren.com/documents/2017-03-23-american-municipal-power-v-epa-cert-petition/text/",
+     "markdown_url": "https://bobbycheren.com/text/2017-03-23-american-municipal-power-v-epa-cert-petition.md"
+    }
+   ],
+   "pdf_pages": 49,
+   "words": 10047
+  },
+  {
+   "title": "Brief of Industry Intervenor-Respondents",
+   "citation": "United States Court of Appeals for the D.C. Circuit, Sierra Club v. EPA (Nov. 2016)",
+   "type": "Brief",
+   "date": "2017-02-06",
+   "collection": "litigation",
+   "section": "Appellate Practice",
+   "authors": null,
+   "contribution": {
+    "matter": "Sierra Club v. EPA",
+    "matter_description": "Successfully represented municipal power interests defending U.S. EPA’s work practice standards for starting and shutting down boilers and process heaters before the U.S. Court of Appeals for the D.C. Circuit."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2017-02-06-sierra-club-v-epa-intervenor-brief/",
+   "pdf_url": "https://bobbycheren.com/pdf/briefs/2017-02-06-sierra-club-v-epa-intervenor-brief.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-54",
+     "html_url": "https://bobbycheren.com/documents/2017-02-06-sierra-club-v-epa-intervenor-brief/text/",
+     "markdown_url": "https://bobbycheren.com/text/2017-02-06-sierra-club-v-epa-intervenor-brief.md"
+    },
+    {
+     "part": 2,
+     "pages": "55-58",
+     "html_url": "https://bobbycheren.com/documents/2017-02-06-sierra-club-v-epa-intervenor-brief/text/2/",
+     "markdown_url": "https://bobbycheren.com/text/2017-02-06-sierra-club-v-epa-intervenor-brief-2.md"
+    }
+   ],
+   "pdf_pages": 58,
+   "words": 17504
+  },
+  {
+   "title": "Opening Brief of Non-State Petitioners",
+   "citation": "United States Court of Appeals for the D.C. Circuit, North Dakota v. EPA (Oct. 2016)",
+   "type": "Brief",
+   "date": "2017-02-03",
+   "collection": "litigation",
+   "section": "Appellate Practice",
+   "authors": null,
+   "contribution": {
+    "matter": "North Dakota v. EPA",
+    "matter_description": "Challenged U.S. EPA’s standards for carbon dioxide emissions from new coal and natural gas power plants before the U.S. Court of Appeals for the D.C. Circuit."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2017-02-03-north-dakota-v-epa-opening/",
+   "pdf_url": "https://bobbycheren.com/pdf/briefs/2017-02-03-north-dakota-v-epa-opening.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-50",
+     "html_url": "https://bobbycheren.com/documents/2017-02-03-north-dakota-v-epa-opening/text/",
+     "markdown_url": "https://bobbycheren.com/text/2017-02-03-north-dakota-v-epa-opening.md"
+    },
+    {
+     "part": 2,
+     "pages": "51-103",
+     "html_url": "https://bobbycheren.com/documents/2017-02-03-north-dakota-v-epa-opening/text/2/",
+     "markdown_url": "https://bobbycheren.com/text/2017-02-03-north-dakota-v-epa-opening-2.md"
+    },
+    {
+     "part": 3,
+     "pages": "104-130",
+     "html_url": "https://bobbycheren.com/documents/2017-02-03-north-dakota-v-epa-opening/text/3/",
+     "markdown_url": "https://bobbycheren.com/text/2017-02-03-north-dakota-v-epa-opening-3.md"
+    }
+   ],
+   "pdf_pages": 130,
+   "words": 30520
+  },
+  {
+   "title": "Reply Brief of Non-State Petitioners",
+   "citation": "United States Court of Appeals for the D.C. Circuit, North Dakota v. EPA (Jan. 2017)",
+   "type": "Brief",
+   "date": "2017-02-03",
+   "collection": "litigation",
+   "section": "Appellate Practice",
+   "authors": null,
+   "contribution": {
+    "matter": "North Dakota v. EPA",
+    "matter_description": "Challenged U.S. EPA’s standards for carbon dioxide emissions from new coal and natural gas power plants before the U.S. Court of Appeals for the D.C. Circuit."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2017-02-03-north-dakota-v-epa-reply/",
+   "pdf_url": "https://bobbycheren.com/pdf/briefs/2017-02-03-north-dakota-v-epa-reply.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-56",
+     "html_url": "https://bobbycheren.com/documents/2017-02-03-north-dakota-v-epa-reply/text/",
+     "markdown_url": "https://bobbycheren.com/text/2017-02-03-north-dakota-v-epa-reply.md"
+    },
+    {
+     "part": 2,
+     "pages": "57-61",
+     "html_url": "https://bobbycheren.com/documents/2017-02-03-north-dakota-v-epa-reply/text/2/",
+     "markdown_url": "https://bobbycheren.com/text/2017-02-03-north-dakota-v-epa-reply-2.md"
+    }
+   ],
+   "pdf_pages": 61,
+   "words": 13278
+  },
+  {
+   "title": "Transcript of Remedy Hearing",
+   "citation": "United States District Court, N.D.W.V., Murray Energy Corp. v. McCarthy, No. 5:14-cv-39 (Dec. 15, 2016)",
+   "type": "Hearing transcript",
+   "date": "2016-12-15",
+   "collection": "litigation",
+   "section": "Trial Practice",
+   "authors": null,
+   "contribution": {
+    "matter": "Murray Energy v. McCarthy",
+    "matter_description": "Successfully briefed and argued to obtain district court injunction requiring U.S. EPA to evaluate economic dislocations of workers resulting from regulatory and enforcement actions under the Clean Air Act. Obtained and reviewed over 130,000 internal U.S. EPA documents. Deposed U.S. EPA’s director of the National Center for Environmental Economics, U.S. EPA’s expert witness on economics, a U.S. EPA labor economist, and former director of U.S. EPA’s Air Economics Group."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2016-12-15-murray-energy-v-mccarthy-remedy-hearing/",
+   "pdf_url": "https://bobbycheren.com/pdf/hearings/2016-12-15-murray-energy-v-mccarthy-remedy-hearing.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-29",
+     "html_url": "https://bobbycheren.com/documents/2016-12-15-murray-energy-v-mccarthy-remedy-hearing/text/",
+     "markdown_url": "https://bobbycheren.com/text/2016-12-15-murray-energy-v-mccarthy-remedy-hearing.md"
+    }
+   ],
+   "pdf_pages": 29,
+   "words": 7932
+  },
+  {
+   "title": "Clean Energy Incentive Program Design Details",
+   "citation": "81 Fed. Reg. 42,940 (2016)",
+   "type": "Regulatory comment",
+   "date": "2016-11-01",
+   "collection": "comments-and-policy",
+   "section": "Administrative Practice and Comments",
+   "authors": null,
+   "contribution": {
+    "matter": "Clean Energy Incentive Program Design Details",
+    "matter_description": "Drafted comments on U.S. EPA proposed rule."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2016-11-01-clean-energy-incentive-program-comment/",
+   "pdf_url": "https://bobbycheren.com/pdf/comments/2016-11-01-clean-energy-incentive-program-comment.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-14",
+     "html_url": "https://bobbycheren.com/documents/2016-11-01-clean-energy-incentive-program-comment/text/",
+     "markdown_url": "https://bobbycheren.com/text/2016-11-01-clean-energy-incentive-program-comment.md"
+    }
+   ],
+   "pdf_pages": 14,
+   "words": 4632
+  },
+  {
+   "title": "American Municipal Power, Inc.’s Petition for Rehearing or Rehearing En Banc",
+   "citation": "United States Court of Appeals for the D.C. Circuit, U.S. Sugar Corp. v. EPA (Sept. 2016)",
+   "type": "Brief",
+   "date": "2016-09-12",
+   "collection": "litigation",
+   "section": "Appellate Practice",
+   "authors": null,
+   "contribution": {
+    "matter": "U.S. Sugar Corp. v. EPA",
+    "matter_description": "Petitioned the U.S. Court of Appeals for the D.C. Circuit for rehearing en banc of decision affirming the treatment of unavoidable malfunctions in U.S. EPA’s national emission standards for boilers and process heaters."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2016-09-12-us-sugar-v-epa-rehearing-petition/",
+   "pdf_url": "https://bobbycheren.com/pdf/briefs/2016-09-12-us-sugar-v-epa-rehearing-petition.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-22",
+     "html_url": "https://bobbycheren.com/documents/2016-09-12-us-sugar-v-epa-rehearing-petition/text/",
+     "markdown_url": "https://bobbycheren.com/text/2016-09-12-us-sugar-v-epa-rehearing-petition.md"
+    }
+   ],
+   "pdf_pages": 22,
+   "words": 5065
+  },
+  {
+   "title": "Opinion and Judgment",
+   "citation": "United States Court of Appeals for the Sixth Circuit, United States v. Collins, 828 F.3d 386 (June 29, 2016)",
+   "type": "Court decision",
+   "date": "2016-06-29",
+   "collection": "litigation",
+   "section": "Appellate Practice",
+   "authors": null,
+   "contribution": {
+    "matter": "U.S. v. Collins",
+    "matter_description": "Court-appointed. Successfully briefed and orally argued before the U.S. Court of Appeals for the Sixth Circuit a novel federal sentencing case concerning a district court’s reliance on a poll of jurors to determine the appropriate criminal sentence."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2016-06-29-us-v-collins-sixth-circuit-opinion/",
+   "pdf_url": "https://bobbycheren.com/pdf/outcomes/2016-06-29-us-v-collins-sixth-circuit-opinion.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-8",
+     "html_url": "https://bobbycheren.com/documents/2016-06-29-us-v-collins-sixth-circuit-opinion/text/",
+     "markdown_url": "https://bobbycheren.com/text/2016-06-29-us-v-collins-sixth-circuit-opinion.md"
+    }
+   ],
+   "pdf_pages": 8,
+   "words": 2387
+  },
+  {
+   "title": "Reply Brief of Petitioners on Core Legal Issues",
+   "citation": "United States Court of Appeals for the D.C. Circuit, West Virginia v. EPA (April 2016)",
+   "type": "Brief",
+   "date": "2016-04-15",
+   "collection": "litigation",
+   "section": "Appellate Practice",
+   "authors": null,
+   "contribution": {
+    "matter": "West Virginia v. EPA",
+    "matter_description": "Represented coal company in challenging U.S. EPA’s Clean Power Plan before the U.S. Court of Appeals for the D.C. Circuit sitting en banc."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2016-04-15-west-virginia-v-epa-reply-core-legal-issues/",
+   "pdf_url": "https://bobbycheren.com/pdf/briefs/2016-04-15-west-virginia-v-epa-reply-core-legal-issues.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-60",
+     "html_url": "https://bobbycheren.com/documents/2016-04-15-west-virginia-v-epa-reply-core-legal-issues/text/",
+     "markdown_url": "https://bobbycheren.com/text/2016-04-15-west-virginia-v-epa-reply-core-legal-issues.md"
+    },
+    {
+     "part": 2,
+     "pages": "61-116",
+     "html_url": "https://bobbycheren.com/documents/2016-04-15-west-virginia-v-epa-reply-core-legal-issues/text/2/",
+     "markdown_url": "https://bobbycheren.com/text/2016-04-15-west-virginia-v-epa-reply-core-legal-issues-2.md"
+    },
+    {
+     "part": 3,
+     "pages": "117-124",
+     "html_url": "https://bobbycheren.com/documents/2016-04-15-west-virginia-v-epa-reply-core-legal-issues/text/3/",
+     "markdown_url": "https://bobbycheren.com/text/2016-04-15-west-virginia-v-epa-reply-core-legal-issues-3.md"
+    }
+   ],
+   "pdf_pages": 124,
+   "words": 32043
+  },
+  {
+   "title": "Reply Brief of Petitioners on Procedural and Record-Based Issues",
+   "citation": "United States Court of Appeals for the D.C. Circuit, West Virginia v. EPA (April 2016)",
+   "type": "Brief",
+   "date": "2016-04-15",
+   "collection": "litigation",
+   "section": "Appellate Practice",
+   "authors": null,
+   "contribution": {
+    "matter": "West Virginia v. EPA",
+    "matter_description": "Represented coal company in challenging U.S. EPA’s Clean Power Plan before the U.S. Court of Appeals for the D.C. Circuit sitting en banc."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2016-04-15-west-virginia-v-epa-reply-procedural-record-issues/",
+   "pdf_url": "https://bobbycheren.com/pdf/briefs/2016-04-15-west-virginia-v-epa-reply-procedural-record-issues.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-58",
+     "html_url": "https://bobbycheren.com/documents/2016-04-15-west-virginia-v-epa-reply-procedural-record-issues/text/",
+     "markdown_url": "https://bobbycheren.com/text/2016-04-15-west-virginia-v-epa-reply-procedural-record-issues.md"
+    },
+    {
+     "part": 2,
+     "pages": "59-116",
+     "html_url": "https://bobbycheren.com/documents/2016-04-15-west-virginia-v-epa-reply-procedural-record-issues/text/2/",
+     "markdown_url": "https://bobbycheren.com/text/2016-04-15-west-virginia-v-epa-reply-procedural-record-issues-2.md"
+    },
+    {
+     "part": 3,
+     "pages": "117-155",
+     "html_url": "https://bobbycheren.com/documents/2016-04-15-west-virginia-v-epa-reply-procedural-record-issues/text/3/",
+     "markdown_url": "https://bobbycheren.com/text/2016-04-15-west-virginia-v-epa-reply-procedural-record-issues-3.md"
+    },
+    {
+     "part": 4,
+     "pages": "156-190",
+     "html_url": "https://bobbycheren.com/documents/2016-04-15-west-virginia-v-epa-reply-procedural-record-issues/text/4/",
+     "markdown_url": "https://bobbycheren.com/text/2016-04-15-west-virginia-v-epa-reply-procedural-record-issues-4.md"
+    }
+   ],
+   "pdf_pages": 190,
+   "words": 50071
+  },
+  {
+   "title": "Amici Curiae Brief of Ohio Chamber of Commerce, et al., in Support of Respondents",
+   "citation": "United States Supreme Court, Army Corps of Engineers v. Hawkes Co., Inc. (Mar. 2016)",
+   "type": "Brief",
+   "date": "2016-03",
+   "collection": "litigation",
+   "section": "Supreme Court",
+   "authors": null,
+   "contribution": {
+    "matter": "U.S. Army Corps of Engineers v. Hawkes Co.",
+    "matter_description": "Filed successful amicus curiae brief in the United States Supreme Court on the merits of a case addressing when federal administrative action can be challenged in court."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2016-03-hawkes-ohio-chamber-amicus/",
+   "pdf_url": "https://bobbycheren.com/pdf/briefs/2016-03-hawkes-ohio-chamber-amicus.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-41",
+     "html_url": "https://bobbycheren.com/documents/2016-03-hawkes-ohio-chamber-amicus/text/",
+     "markdown_url": "https://bobbycheren.com/text/2016-03-hawkes-ohio-chamber-amicus.md"
+    }
+   ],
+   "pdf_pages": 41,
+   "words": 8594
+  },
+  {
+   "title": "Opening Brief of Petitioners on Core Legal Issues",
+   "citation": "United States Court of Appeals for the D.C. Circuit, West Virginia v. EPA (Feb. 2016)",
+   "type": "Brief",
+   "date": "2016-02-19",
+   "collection": "litigation",
+   "section": "Appellate Practice",
+   "authors": null,
+   "contribution": {
+    "matter": "West Virginia v. EPA",
+    "matter_description": "Represented coal company in challenging U.S. EPA’s Clean Power Plan before the U.S. Court of Appeals for the D.C. Circuit sitting en banc."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2016-02-19-west-virginia-v-epa-opening-core-legal-issues/",
+   "pdf_url": "https://bobbycheren.com/pdf/briefs/2016-02-19-west-virginia-v-epa-opening-core-legal-issues.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-61",
+     "html_url": "https://bobbycheren.com/documents/2016-02-19-west-virginia-v-epa-opening-core-legal-issues/text/",
+     "markdown_url": "https://bobbycheren.com/text/2016-02-19-west-virginia-v-epa-opening-core-legal-issues.md"
+    },
+    {
+     "part": 2,
+     "pages": "62-99",
+     "html_url": "https://bobbycheren.com/documents/2016-02-19-west-virginia-v-epa-opening-core-legal-issues/text/2/",
+     "markdown_url": "https://bobbycheren.com/text/2016-02-19-west-virginia-v-epa-opening-core-legal-issues-2.md"
+    },
+    {
+     "part": 3,
+     "pages": "100-151",
+     "html_url": "https://bobbycheren.com/documents/2016-02-19-west-virginia-v-epa-opening-core-legal-issues/text/3/",
+     "markdown_url": "https://bobbycheren.com/text/2016-02-19-west-virginia-v-epa-opening-core-legal-issues-3.md"
+    },
+    {
+     "part": 4,
+     "pages": "152-212",
+     "html_url": "https://bobbycheren.com/documents/2016-02-19-west-virginia-v-epa-opening-core-legal-issues/text/4/",
+     "markdown_url": "https://bobbycheren.com/text/2016-02-19-west-virginia-v-epa-opening-core-legal-issues-4.md"
+    },
+    {
+     "part": 5,
+     "pages": "213-230",
+     "html_url": "https://bobbycheren.com/documents/2016-02-19-west-virginia-v-epa-opening-core-legal-issues/text/5/",
+     "markdown_url": "https://bobbycheren.com/text/2016-02-19-west-virginia-v-epa-opening-core-legal-issues-5.md"
+    },
+    {
+     "part": 6,
+     "pages": "231-244",
+     "html_url": "https://bobbycheren.com/documents/2016-02-19-west-virginia-v-epa-opening-core-legal-issues/text/6/",
+     "markdown_url": "https://bobbycheren.com/text/2016-02-19-west-virginia-v-epa-opening-core-legal-issues-6.md"
+    },
+    {
+     "part": 7,
+     "pages": "245-258",
+     "html_url": "https://bobbycheren.com/documents/2016-02-19-west-virginia-v-epa-opening-core-legal-issues/text/7/",
+     "markdown_url": "https://bobbycheren.com/text/2016-02-19-west-virginia-v-epa-opening-core-legal-issues-7.md"
+    },
+    {
+     "part": 8,
+     "pages": "259-273",
+     "html_url": "https://bobbycheren.com/documents/2016-02-19-west-virginia-v-epa-opening-core-legal-issues/text/8/",
+     "markdown_url": "https://bobbycheren.com/text/2016-02-19-west-virginia-v-epa-opening-core-legal-issues-8.md"
+    },
+    {
+     "part": 9,
+     "pages": "274-286",
+     "html_url": "https://bobbycheren.com/documents/2016-02-19-west-virginia-v-epa-opening-core-legal-issues/text/9/",
+     "markdown_url": "https://bobbycheren.com/text/2016-02-19-west-virginia-v-epa-opening-core-legal-issues-9.md"
+    },
+    {
+     "part": 10,
+     "pages": "287-299",
+     "html_url": "https://bobbycheren.com/documents/2016-02-19-west-virginia-v-epa-opening-core-legal-issues/text/10/",
+     "markdown_url": "https://bobbycheren.com/text/2016-02-19-west-virginia-v-epa-opening-core-legal-issues-10.md"
+    },
+    {
+     "part": 11,
+     "pages": "300-314",
+     "html_url": "https://bobbycheren.com/documents/2016-02-19-west-virginia-v-epa-opening-core-legal-issues/text/11/",
+     "markdown_url": "https://bobbycheren.com/text/2016-02-19-west-virginia-v-epa-opening-core-legal-issues-11.md"
+    },
+    {
+     "part": 12,
+     "pages": "315-331",
+     "html_url": "https://bobbycheren.com/documents/2016-02-19-west-virginia-v-epa-opening-core-legal-issues/text/12/",
+     "markdown_url": "https://bobbycheren.com/text/2016-02-19-west-virginia-v-epa-opening-core-legal-issues-12.md"
+    },
+    {
+     "part": 13,
+     "pages": "332-343",
+     "html_url": "https://bobbycheren.com/documents/2016-02-19-west-virginia-v-epa-opening-core-legal-issues/text/13/",
+     "markdown_url": "https://bobbycheren.com/text/2016-02-19-west-virginia-v-epa-opening-core-legal-issues-13.md"
+    },
+    {
+     "part": 14,
+     "pages": "344-353",
+     "html_url": "https://bobbycheren.com/documents/2016-02-19-west-virginia-v-epa-opening-core-legal-issues/text/14/",
+     "markdown_url": "https://bobbycheren.com/text/2016-02-19-west-virginia-v-epa-opening-core-legal-issues-14.md"
+    }
+   ],
+   "pdf_pages": 353,
+   "words": 180680
+  },
+  {
+   "title": "Opening Brief of Petitioners on Procedural and Record-Based Issues",
+   "citation": "United States Court of Appeals for the D.C. Circuit, West Virginia v. EPA (Feb. 2016)",
+   "type": "Brief",
+   "date": "2016-02-19",
+   "collection": "litigation",
+   "section": "Appellate Practice",
+   "authors": null,
+   "contribution": {
+    "matter": "West Virginia v. EPA",
+    "matter_description": "Represented coal company in challenging U.S. EPA’s Clean Power Plan before the U.S. Court of Appeals for the D.C. Circuit sitting en banc."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2016-02-19-west-virginia-v-epa-opening-procedural-record-issues/",
+   "pdf_url": "https://bobbycheren.com/pdf/briefs/2016-02-19-west-virginia-v-epa-opening-procedural-record-issues.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-59",
+     "html_url": "https://bobbycheren.com/documents/2016-02-19-west-virginia-v-epa-opening-procedural-record-issues/text/",
+     "markdown_url": "https://bobbycheren.com/text/2016-02-19-west-virginia-v-epa-opening-procedural-record-issues.md"
+    },
+    {
+     "part": 2,
+     "pages": "60-103",
+     "html_url": "https://bobbycheren.com/documents/2016-02-19-west-virginia-v-epa-opening-procedural-record-issues/text/2/",
+     "markdown_url": "https://bobbycheren.com/text/2016-02-19-west-virginia-v-epa-opening-procedural-record-issues-2.md"
+    },
+    {
+     "part": 3,
+     "pages": "104-157",
+     "html_url": "https://bobbycheren.com/documents/2016-02-19-west-virginia-v-epa-opening-procedural-record-issues/text/3/",
+     "markdown_url": "https://bobbycheren.com/text/2016-02-19-west-virginia-v-epa-opening-procedural-record-issues-3.md"
+    },
+    {
+     "part": 4,
+     "pages": "158-197",
+     "html_url": "https://bobbycheren.com/documents/2016-02-19-west-virginia-v-epa-opening-procedural-record-issues/text/4/",
+     "markdown_url": "https://bobbycheren.com/text/2016-02-19-west-virginia-v-epa-opening-procedural-record-issues-4.md"
+    }
+   ],
+   "pdf_pages": 197,
+   "words": 44396
+  },
+  {
+   "title": "Order Granting Stay",
+   "citation": "Supreme Court of the United States, Murray Energy Corp. v. EPA, No. 15A778 (Feb. 9, 2016)",
+   "type": "Court decision",
+   "date": "2016-02-09",
+   "collection": "litigation",
+   "section": "Supreme Court",
+   "authors": null,
+   "contribution": {
+    "matter": "Murray Energy Corp. v. EPA",
+    "matter_description": "Obtained United States Supreme Court stay of U.S. EPA’s Clean Power Plan."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2016-02-09-supreme-court-stay-order/",
+   "pdf_url": "https://bobbycheren.com/pdf/outcomes/2016-02-09-supreme-court-stay-order.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-1",
+     "html_url": "https://bobbycheren.com/documents/2016-02-09-supreme-court-stay-order/text/",
+     "markdown_url": "https://bobbycheren.com/text/2016-02-09-supreme-court-stay-order.md"
+    }
+   ],
+   "pdf_pages": 1,
+   "words": 155
+  },
+  {
+   "title": "Coal Industry Reply in Support of Application for Immediate Stay of Final Agency Action",
+   "citation": "United States Supreme Court, Murray Energy v. EPA (Feb. 2016) (stay granted)",
+   "type": "Brief",
+   "date": "2016-02",
+   "collection": "litigation",
+   "section": "Supreme Court",
+   "authors": null,
+   "contribution": {
+    "matter": "Murray Energy Corp. v. EPA",
+    "matter_description": "Obtained United States Supreme Court stay of U.S. EPA’s Clean Power Plan."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2016-02-murray-energy-v-epa-stay-reply/",
+   "pdf_url": "https://bobbycheren.com/pdf/briefs/2016-02-murray-energy-v-epa-stay-reply.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-9",
+     "html_url": "https://bobbycheren.com/documents/2016-02-murray-energy-v-epa-stay-reply/text/",
+     "markdown_url": "https://bobbycheren.com/text/2016-02-murray-energy-v-epa-stay-reply.md"
+    }
+   ],
+   "pdf_pages": 9,
+   "words": 2102
+  },
+  {
+   "title": "Supplemental Finding That It Is Appropriate and Necessary to Regulate Hazardous Air Pollutants From Coal- and Oil-Fired Electric Utility Steam Generating Units",
+   "citation": "80 Fed. Reg. 75025 (2015)",
+   "type": "Regulatory comment",
+   "date": "2016-01-15",
+   "collection": "comments-and-policy",
+   "section": "Administrative Practice and Comments",
+   "authors": null,
+   "contribution": {
+    "matter": "Supplemental Finding That It Is Appropriate and Necessary to Regulate Hazardous Air Pollutants From Coal- and Oil-Fired Electric Utility Steam Generating Units",
+    "matter_description": "Drafted comments on U.S. EPA proposed finding."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2016-01-15-utility-mact-finding-comment/",
+   "pdf_url": "https://bobbycheren.com/pdf/comments/2016-01-15-utility-mact-finding-comment.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-25",
+     "html_url": "https://bobbycheren.com/documents/2016-01-15-utility-mact-finding-comment/text/",
+     "markdown_url": "https://bobbycheren.com/text/2016-01-15-utility-mact-finding-comment.md"
+    },
+    {
+     "part": 2,
+     "pages": "26-49",
+     "html_url": "https://bobbycheren.com/documents/2016-01-15-utility-mact-finding-comment/text/2/",
+     "markdown_url": "https://bobbycheren.com/text/2016-01-15-utility-mact-finding-comment-2.md"
+    },
+    {
+     "part": 3,
+     "pages": "50-51",
+     "html_url": "https://bobbycheren.com/documents/2016-01-15-utility-mact-finding-comment/text/3/",
+     "markdown_url": "https://bobbycheren.com/text/2016-01-15-utility-mact-finding-comment-3.md"
+    }
+   ],
+   "pdf_pages": 51,
+   "words": 28284
+  },
+  {
+   "title": "Coal Industry Application for Immediate Stay of Final Agency Action Pending Judicial Review",
+   "citation": "United States Supreme Court, Murray Energy v. EPA (Jan. 2016) (stay granted)",
+   "type": "Brief",
+   "date": "2016-01",
+   "collection": "litigation",
+   "section": "Supreme Court",
+   "authors": null,
+   "contribution": {
+    "matter": "Murray Energy Corp. v. EPA",
+    "matter_description": "Obtained United States Supreme Court stay of U.S. EPA’s Clean Power Plan."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2016-01-murray-energy-v-epa-stay-application/",
+   "pdf_url": "https://bobbycheren.com/pdf/briefs/2016-01-murray-energy-v-epa-stay-application.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-46",
+     "html_url": "https://bobbycheren.com/documents/2016-01-murray-energy-v-epa-stay-application/text/",
+     "markdown_url": "https://bobbycheren.com/text/2016-01-murray-energy-v-epa-stay-application.md"
+    }
+   ],
+   "pdf_pages": 46,
+   "words": 11787
+  },
+  {
+   "title": "Appellee’s Principal and Response Brief",
+   "citation": "United States Court of Appeals for the Sixth Circuit, United States v. Collins (Dec. 2015)",
+   "type": "Brief",
+   "date": "2015-12-09",
+   "collection": "litigation",
+   "section": "Appellate Practice",
+   "authors": null,
+   "contribution": {
+    "matter": "U.S. v. Collins",
+    "matter_description": "Court-appointed. Successfully briefed and orally argued before the U.S. Court of Appeals for the Sixth Circuit a novel federal sentencing case concerning a district court’s reliance on a poll of jurors to determine the appropriate criminal sentence."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2015-12-09-us-v-collins-appellee-brief/",
+   "pdf_url": "https://bobbycheren.com/pdf/briefs/2015-12-09-us-v-collins-appellee-brief.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-46",
+     "html_url": "https://bobbycheren.com/documents/2015-12-09-us-v-collins-appellee-brief/text/",
+     "markdown_url": "https://bobbycheren.com/text/2015-12-09-us-v-collins-appellee-brief.md"
+    }
+   ],
+   "pdf_pages": 46,
+   "words": 11115
+  },
+  {
+   "title": "Response to Second Petition for Writ of Mandamus",
+   "citation": "United States Court of Appeals for the Fourth Circuit, In re Gina McCarthy (Nov. 2015)",
+   "type": "Brief",
+   "date": "2015-11-20",
+   "collection": "litigation",
+   "section": "Extraordinary Writs",
+   "authors": null,
+   "contribution": {
+    "matter": "In re Gina McCarthy II",
+    "matter_description": "Defended district court order for U.S. EPA Administrator to be deposed in a Clean Air Act citizen suit case."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2015-11-20-in-re-mccarthy-second-mandamus-response/",
+   "pdf_url": "https://bobbycheren.com/pdf/briefs/2015-11-20-in-re-mccarthy-second-mandamus-response.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-53",
+     "html_url": "https://bobbycheren.com/documents/2015-11-20-in-re-mccarthy-second-mandamus-response/text/",
+     "markdown_url": "https://bobbycheren.com/text/2015-11-20-in-re-mccarthy-second-mandamus-response.md"
+    }
+   ],
+   "pdf_pages": 53,
+   "words": 12444
+  },
+  {
+   "title": "Petition for Rehearing or Rehearing En Banc",
+   "citation": "United States Court of Appeals for the D.C. Circuit, In re Murray Energy Corp. (July 2015)",
+   "type": "Brief",
+   "date": "2015-07-24",
+   "collection": "litigation",
+   "section": "Appellate Practice",
+   "authors": null,
+   "contribution": {
+    "matter": "In re Murray Energy Corp.",
+    "matter_description": "Filed novel petition for extraordinary writ and petition for judicial review challenging U.S. EPA’s authority to regulate coal power plants under Section 111(d) of the Clean Air Act after regulating them under Section 112 of the Clean Air Act."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2015-07-24-in-re-murray-energy-rehearing-petition/",
+   "pdf_url": "https://bobbycheren.com/pdf/briefs/2015-07-24-in-re-murray-energy-rehearing-petition.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-42",
+     "html_url": "https://bobbycheren.com/documents/2015-07-24-in-re-murray-energy-rehearing-petition/text/",
+     "markdown_url": "https://bobbycheren.com/text/2015-07-24-in-re-murray-energy-rehearing-petition.md"
+    }
+   ],
+   "pdf_pages": 42,
+   "words": 10232
+  },
+  {
+   "title": "Response to Petition for Writ of Mandamus",
+   "citation": "United States Court of Appeals for the Fourth Circuit, In re Gina McCarthy (June 2015)",
+   "type": "Brief",
+   "date": "2015-06-16",
+   "collection": "litigation",
+   "section": "Extraordinary Writs",
+   "authors": null,
+   "contribution": {
+    "matter": "In re Gina McCarthy I",
+    "matter_description": "Successfully defended order requiring U.S. EPA to produce more than 130,000 documents and submit to numerous depositions of key agency personnel in a Clean Air Act citizen suit case."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2015-06-16-in-re-mccarthy-mandamus-response/",
+   "pdf_url": "https://bobbycheren.com/pdf/briefs/2015-06-16-in-re-mccarthy-mandamus-response.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-29",
+     "html_url": "https://bobbycheren.com/documents/2015-06-16-in-re-mccarthy-mandamus-response/text/",
+     "markdown_url": "https://bobbycheren.com/text/2015-06-16-in-re-mccarthy-mandamus-response.md"
+    }
+   ],
+   "pdf_pages": 29,
+   "words": 7159
+  },
+  {
+   "title": "Opening Brief of Petitioner",
+   "citation": "United States Court of Appeals for the D.C. Circuit, In re Murray Energy Corp. (Dec. 2014)",
+   "type": "Brief",
+   "date": "2015-03-09",
+   "collection": "litigation",
+   "section": "Appellate Practice",
+   "authors": null,
+   "contribution": {
+    "matter": "In re Murray Energy Corp.",
+    "matter_description": "Filed novel petition for extraordinary writ and petition for judicial review challenging U.S. EPA’s authority to regulate coal power plants under Section 111(d) of the Clean Air Act after regulating them under Section 112 of the Clean Air Act."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2015-03-09-in-re-murray-energy-opening/",
+   "pdf_url": "https://bobbycheren.com/pdf/briefs/2015-03-09-in-re-murray-energy-opening.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-60",
+     "html_url": "https://bobbycheren.com/documents/2015-03-09-in-re-murray-energy-opening/text/",
+     "markdown_url": "https://bobbycheren.com/text/2015-03-09-in-re-murray-energy-opening.md"
+    },
+    {
+     "part": 2,
+     "pages": "61-88",
+     "html_url": "https://bobbycheren.com/documents/2015-03-09-in-re-murray-energy-opening/text/2/",
+     "markdown_url": "https://bobbycheren.com/text/2015-03-09-in-re-murray-energy-opening-2.md"
+    }
+   ],
+   "pdf_pages": 88,
+   "words": 18902
+  },
+  {
+   "title": "Reply Brief of Petitioner",
+   "citation": "United States Court of Appeals for the D.C. Circuit, In re Murray Energy Corp. (Feb. 2015)",
+   "type": "Brief",
+   "date": "2015-03-09",
+   "collection": "litigation",
+   "section": "Appellate Practice",
+   "authors": null,
+   "contribution": {
+    "matter": "In re Murray Energy Corp.",
+    "matter_description": "Filed novel petition for extraordinary writ and petition for judicial review challenging U.S. EPA’s authority to regulate coal power plants under Section 111(d) of the Clean Air Act after regulating them under Section 112 of the Clean Air Act."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2015-03-09-in-re-murray-energy-reply/",
+   "pdf_url": "https://bobbycheren.com/pdf/briefs/2015-03-09-in-re-murray-energy-reply.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-43",
+     "html_url": "https://bobbycheren.com/documents/2015-03-09-in-re-murray-energy-reply/text/",
+     "markdown_url": "https://bobbycheren.com/text/2015-03-09-in-re-murray-energy-reply.md"
+    }
+   ],
+   "pdf_pages": 43,
+   "words": 8838
+  },
+  {
+   "title": "Amicus Curiae Brief of Murray Energy Corporation in Support of Petitioners",
+   "citation": "United States Supreme Court, Michigan v. EPA (Jan. 2015)",
+   "type": "Brief",
+   "date": "2015-01",
+   "collection": "litigation",
+   "section": "Supreme Court",
+   "authors": null,
+   "contribution": {
+    "matter": "Michigan v. EPA",
+    "matter_description": "Filed successful amicus curiae briefs in the United States Supreme Court in support of petition for writ of certiorari and on the merits of case challenging U.S. EPA’s refusal to consider costs before issuing national emission standards for coal power plants."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2015-01-michigan-v-epa-murray-amicus-merits/",
+   "pdf_url": "https://bobbycheren.com/pdf/briefs/2015-01-michigan-v-epa-murray-amicus-merits.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-32",
+     "html_url": "https://bobbycheren.com/documents/2015-01-michigan-v-epa-murray-amicus-merits/text/",
+     "markdown_url": "https://bobbycheren.com/text/2015-01-michigan-v-epa-murray-amicus-merits.md"
+    }
+   ],
+   "pdf_pages": 32,
+   "words": 7174
+  },
+  {
+   "title": "Amicus Curiae Brief of Murray Energy Corporation in Support of Petition for Writ of Certiorari",
+   "citation": "United States Supreme Court, Michigan v. EPA (Aug. 2014) (cert. granted)",
+   "type": "Brief",
+   "date": "2014-08-15",
+   "collection": "litigation",
+   "section": "Supreme Court",
+   "authors": null,
+   "contribution": {
+    "matter": "Michigan v. EPA",
+    "matter_description": "Filed successful amicus curiae briefs in the United States Supreme Court in support of petition for writ of certiorari and on the merits of case challenging U.S. EPA’s refusal to consider costs before issuing national emission standards for coal power plants."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2014-08-15-michigan-v-epa-murray-amicus-cert/",
+   "pdf_url": "https://bobbycheren.com/pdf/briefs/2014-08-15-michigan-v-epa-murray-amicus-cert.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-21",
+     "html_url": "https://bobbycheren.com/documents/2014-08-15-michigan-v-epa-murray-amicus-cert/text/",
+     "markdown_url": "https://bobbycheren.com/text/2014-08-15-michigan-v-epa-murray-amicus-cert.md"
+    }
+   ],
+   "pdf_pages": 21,
+   "words": 4390
+  },
+  {
+   "title": "Petition for Extraordinary Writ",
+   "citation": "United States Court of Appeals for the D.C. Circuit, In re Murray Energy Corp. (June 2014)",
+   "type": "Brief",
+   "date": "2014-06-18",
+   "collection": "litigation",
+   "section": "Appellate Practice",
+   "authors": null,
+   "contribution": {
+    "matter": "In re Murray Energy Corp.",
+    "matter_description": "Filed novel petition for extraordinary writ and petition for judicial review challenging U.S. EPA’s authority to regulate coal power plants under Section 111(d) of the Clean Air Act after regulating them under Section 112 of the Clean Air Act."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2014-06-18-in-re-murray-energy-extraordinary-writ/",
+   "pdf_url": "https://bobbycheren.com/pdf/briefs/2014-06-18-in-re-murray-energy-extraordinary-writ.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-46",
+     "html_url": "https://bobbycheren.com/documents/2014-06-18-in-re-murray-energy-extraordinary-writ/text/",
+     "markdown_url": "https://bobbycheren.com/text/2014-06-18-in-re-murray-energy-extraordinary-writ.md"
+    }
+   ],
+   "pdf_pages": 46,
+   "words": 11051
+  },
+  {
+   "title": "Fracking Bans, Taxation, and Environmental Policy",
+   "citation": "64 Case W. Res. L. Rev. 1483 (2014)",
+   "type": "Law review article",
+   "date": "2014",
+   "collection": "scholarship",
+   "section": "Scholarship",
+   "authors": [
+    "Robert D. Cheren"
+   ],
+   "contribution": {
+    "summary": "An empirical look at local fracking bans. It asks whether communities that would collect little tax revenue from drilling are more likely to ban it."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2014-cheren-fracking-bans-taxation-and-environmental-policy/",
+   "pdf_url": "https://bobbycheren.com/pdf/articles/2014-cheren-fracking-bans-taxation-and-environmental-policy.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-24",
+     "html_url": "https://bobbycheren.com/documents/2014-cheren-fracking-bans-taxation-and-environmental-policy/text/",
+     "markdown_url": "https://bobbycheren.com/text/2014-cheren-fracking-bans-taxation-and-environmental-policy.md"
+    }
+   ],
+   "pdf_pages": 24,
+   "words": 8841
+  },
+  {
+   "title": "Environmental Controversies “Between Two or More States”",
+   "citation": "31 Pace Envtl L. Rev. 105 (2014)",
+   "type": "Law review article",
+   "date": "2014",
+   "collection": "scholarship",
+   "section": "Scholarship",
+   "authors": [
+    "Robert D. Cheren"
+   ],
+   "contribution": {
+    "summary": "Received the 2013 Stanley I. and Hope S. Adelstein Environmental Law Award for Best Paper on Environmental Law. The article explains how the Supreme Court resolves environmental disputes between States, and argues that the Clean Air Act displaces common law suits against individual polluters while leaving suits between States intact."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2014-cheren-environmental-controversies-between-two-or-more-states/",
+   "pdf_url": "https://bobbycheren.com/pdf/articles/2014-cheren-environmental-controversies-between-two-or-more-states.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-33",
+     "html_url": "https://bobbycheren.com/documents/2014-cheren-environmental-controversies-between-two-or-more-states/text/",
+     "markdown_url": "https://bobbycheren.com/text/2014-cheren-environmental-controversies-between-two-or-more-states.md"
+    },
+    {
+     "part": 2,
+     "pages": "34-63",
+     "html_url": "https://bobbycheren.com/documents/2014-cheren-environmental-controversies-between-two-or-more-states/text/2/",
+     "markdown_url": "https://bobbycheren.com/text/2014-cheren-environmental-controversies-between-two-or-more-states-2.md"
+    },
+    {
+     "part": 3,
+     "pages": "64-97",
+     "html_url": "https://bobbycheren.com/documents/2014-cheren-environmental-controversies-between-two-or-more-states/text/3/",
+     "markdown_url": "https://bobbycheren.com/text/2014-cheren-environmental-controversies-between-two-or-more-states-3.md"
+    },
+    {
+     "part": 4,
+     "pages": "98-121",
+     "html_url": "https://bobbycheren.com/documents/2014-cheren-environmental-controversies-between-two-or-more-states/text/4/",
+     "markdown_url": "https://bobbycheren.com/text/2014-cheren-environmental-controversies-between-two-or-more-states-4.md"
+    }
+   ],
+   "pdf_pages": 121,
+   "words": 52411
+  },
+  {
+   "title": "Recognizing the Shared Ownership of Subsurface Resource Pools",
+   "citation": "63 Case W. Res. L. Rev. 1041 (2013) (with Peter M. Gerhart)",
+   "type": "Law review article",
+   "date": "2013",
+   "collection": "scholarship",
+   "section": "Scholarship",
+   "authors": [
+    "Peter M. Gerhart",
+    "Robert D. Cheren"
+   ],
+   "contribution": {
+    "summary": "Argues that oil, gas and groundwater beneath neighboring tracts form shared pools, and that surface owners should hold them as tenants in common. Written with Peter M. Gerhart."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2013-gerhart-cheren-shared-ownership-of-subsurface-resource-pools/",
+   "pdf_url": "https://bobbycheren.com/pdf/articles/2013-gerhart-cheren-shared-ownership-of-subsurface-resource-pools.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-29",
+     "html_url": "https://bobbycheren.com/documents/2013-gerhart-cheren-shared-ownership-of-subsurface-resource-pools/text/",
+     "markdown_url": "https://bobbycheren.com/text/2013-gerhart-cheren-shared-ownership-of-subsurface-resource-pools.md"
+    },
+    {
+     "part": 2,
+     "pages": "30-58",
+     "html_url": "https://bobbycheren.com/documents/2013-gerhart-cheren-shared-ownership-of-subsurface-resource-pools/text/2/",
+     "markdown_url": "https://bobbycheren.com/text/2013-gerhart-cheren-shared-ownership-of-subsurface-resource-pools-2.md"
+    },
+    {
+     "part": 3,
+     "pages": "59-62",
+     "html_url": "https://bobbycheren.com/documents/2013-gerhart-cheren-shared-ownership-of-subsurface-resource-pools/text/3/",
+     "markdown_url": "https://bobbycheren.com/text/2013-gerhart-cheren-shared-ownership-of-subsurface-resource-pools-3.md"
+    }
+   ],
+   "pdf_pages": 62,
+   "words": 30638
+  },
+  {
+   "title": "Comment, An Alternative Citation Policy",
+   "citation": "2 Journal of Law 492 (2012)",
+   "type": "Law review article",
+   "date": "2012",
+   "collection": "scholarship",
+   "section": "Scholarship",
+   "authors": [
+    "Robert D. Cheren"
+   ],
+   "contribution": {
+    "summary": "A one-page comment on Orin Kerr’s “A Theory of Law,” setting out the Case Western Reserve Law Review’s policy, which I developed, of requiring a citation for every reference rather than for every claim."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2012-cheren-an-alternative-citation-policy/",
+   "pdf_url": "https://bobbycheren.com/pdf/articles/2012-cheren-an-alternative-citation-policy.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-1",
+     "html_url": "https://bobbycheren.com/documents/2012-cheren-an-alternative-citation-policy/text/",
+     "markdown_url": "https://bobbycheren.com/text/2012-cheren-an-alternative-citation-policy.md"
+    }
+   ],
+   "pdf_pages": 1,
+   "words": 190
+  },
+  {
+   "title": "Note, Tragic Parlor Pigs and Comedic Rascally Rabbits: Why Common Law Nuisance Exceptions Refute Coase’s Economic Analysis of the Law",
+   "citation": "63 Case W. Res. L. Rev. 555 (2012)",
+   "type": "Law review article",
+   "date": "2012",
+   "collection": "scholarship",
+   "section": "Scholarship",
+   "authors": [
+    "Robert D. Cheren"
+   ],
+   "contribution": {
+    "summary": "Uses two early English nuisance cases, Hamlyn v. More and Boulston v. Hardy, to argue that Coase’s economic account of nuisance law leaves out sympathy and misreads capacity."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2012-cheren-tragic-parlor-pigs-and-comedic-rascally-rabbits/",
+   "pdf_url": "https://bobbycheren.com/pdf/articles/2012-cheren-tragic-parlor-pigs-and-comedic-rascally-rabbits.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-30",
+     "html_url": "https://bobbycheren.com/documents/2012-cheren-tragic-parlor-pigs-and-comedic-rascally-rabbits/text/",
+     "markdown_url": "https://bobbycheren.com/text/2012-cheren-tragic-parlor-pigs-and-comedic-rascally-rabbits.md"
+    },
+    {
+     "part": 2,
+     "pages": "31-46",
+     "html_url": "https://bobbycheren.com/documents/2012-cheren-tragic-parlor-pigs-and-comedic-rascally-rabbits/text/2/",
+     "markdown_url": "https://bobbycheren.com/text/2012-cheren-tragic-parlor-pigs-and-comedic-rascally-rabbits-2.md"
+    }
+   ],
+   "pdf_pages": 46,
+   "words": 21028
+  }
+ ]
+}

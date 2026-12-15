@@ -1,0 +1,65 @@
+# Robert D. (Bobby) Cheren: Regulatory comments, letters and policy
+
+> Every document in this collection, with the full text of each as Markdown. Site guide: https://bobbycheren.com/llms.txt
+
+## Letter of Six State Attorneys General to President Biden
+
+- Citation: January 27, 2021
+- Type: Letter
+- Date: 2021-01-27
+- Matter: Letter of six State Attorneys General to President Biden. Drafted Attorney General Morrisey’s letter, joined by the Attorneys General of Arkansas, Indiana, Mississippi, Montana, and Texas, setting out the limits on executive power and the individual constitutional rights that the States expected the new administration to respect.
+- Document page: https://bobbycheren.com/documents/2021-01-27-letter-to-president-biden/
+- PDF: https://bobbycheren.com/pdf/letters/2021-01-27-letter-to-president-biden.pdf
+- Full text (PDF pages 1-6): https://bobbycheren.com/text/2021-01-27-letter-to-president-biden.md
+
+## Controlled Substances Quotas
+
+- Citation: 83 Fed. Reg. 17,329 (2018), Docket No. DEA-480
+- Type: Regulatory comment
+- Date: 2018-05-04
+- Matter: Controlled Substances Quotas. Drafted comments on DEA proposed rule.
+- Document page: https://bobbycheren.com/documents/2018-05-04-dea-quotas-comment/
+- PDF: https://bobbycheren.com/pdf/comments/2018-05-04-dea-quotas-comment.pdf
+- Full text (PDF pages 1-12): https://bobbycheren.com/text/2018-05-04-dea-quotas-comment.md
+
+## Modernizing the FCC Form 477 Data Program
+
+- Citation: WC Docket No. 11-10 (FCC 2017)
+- Type: Regulatory comment
+- Date: 2017-10-06
+- Matter: Modernizing the FCC Form 477 Data Program. Drafted comments for the West Virginia Broadband Enhancement Council on FCC proposal to modernize the Form 477 data program, urging the Commission to collect address-level broadband data.
+- Document page: https://bobbycheren.com/documents/2017-10-06-fcc-form-477-comment/
+- PDF: https://bobbycheren.com/pdf/comments/2017-10-06-fcc-form-477-comment.pdf
+- Full text (PDF pages 1-6): https://bobbycheren.com/text/2017-10-06-fcc-form-477-comment.md
+
+## Long Term Care Facilities: Arbitration Agreements
+
+- Citation: 82 Fed. Reg. 26,649 (2017)
+- Type: Regulatory comment
+- Date: 2017-08-07
+- Matter: Long Term Care Facilities: Arbitration Agreements. Drafted comments on CMS proposed rule.
+- Document page: https://bobbycheren.com/documents/2017-08-07-cms-arbitration-comment/
+- PDF: https://bobbycheren.com/pdf/comments/2017-08-07-cms-arbitration-comment.pdf
+- Full text (PDF pages 1-5): https://bobbycheren.com/text/2017-08-07-cms-arbitration-comment.md
+
+## Clean Energy Incentive Program Design Details
+
+- Citation: 81 Fed. Reg. 42,940 (2016)
+- Type: Regulatory comment
+- Date: 2016-11-01
+- Matter: Clean Energy Incentive Program Design Details. Drafted comments on U.S. EPA proposed rule.
+- Document page: https://bobbycheren.com/documents/2016-11-01-clean-energy-incentive-program-comment/
+- PDF: https://bobbycheren.com/pdf/comments/2016-11-01-clean-energy-incentive-program-comment.pdf
+- Full text (PDF pages 1-14): https://bobbycheren.com/text/2016-11-01-clean-energy-incentive-program-comment.md
+
+## Supplemental Finding That It Is Appropriate and Necessary to Regulate Hazardous Air Pollutants From Coal- and Oil-Fired Electric Utility Steam Generating Units
+
+- Citation: 80 Fed. Reg. 75025 (2015)
+- Type: Regulatory comment
+- Date: 2016-01-15
+- Matter: Supplemental Finding That It Is Appropriate and Necessary to Regulate Hazardous Air Pollutants From Coal- and Oil-Fired Electric Utility Steam Generating Units. Drafted comments on U.S. EPA proposed finding.
+- Document page: https://bobbycheren.com/documents/2016-01-15-utility-mact-finding-comment/
+- PDF: https://bobbycheren.com/pdf/comments/2016-01-15-utility-mact-finding-comment.pdf
+- Full text part 1 (PDF pages 1-25): https://bobbycheren.com/text/2016-01-15-utility-mact-finding-comment.md
+- Full text part 2 (PDF pages 26-49): https://bobbycheren.com/text/2016-01-15-utility-mact-finding-comment-2.md
+- Full text part 3 (PDF pages 50-51): https://bobbycheren.com/text/2016-01-15-utility-mact-finding-comment-3.md

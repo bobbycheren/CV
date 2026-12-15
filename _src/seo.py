@@ -15,6 +15,8 @@ import os
 import re
 import subprocess
 
+import fulltext
+
 GENRES = {
     "briefs": "Brief",
     "comments": "Regulatory comment",
@@ -55,11 +57,22 @@ def run(g):
     ROOT, BASE, NAME, esc, ex = g["ROOT"], g["BASE"], g["NAME"], g["esc"], g["ex"]
     cite_html, case_cite_html, page, COVERS = g["cite_html"], g["case_cite_html"], g["page"], g["COVERS"]
     catalog = g["CATALOG"]
+    FT = g["FT"]
     person = {"@type": "Person", "name": NAME, "alternateName": "Bobby Cheren", "url": BASE}
     sections = {"scotus": "Supreme Court", "writ": "Extraordinary Writs", "appellate": "Appellate Practice",
                 "trial": "Trial Practice", "administrative": "Administrative Practice and Comments",
                 "publications": "Scholarship", "whistleblower": "Whistleblower and Oversight Practice",
                 "legislation": "Legislation", "publicservice": "Policy"}
+
+    COLL = {"publications": "scholarship", "scotus": "litigation", "writ": "litigation", "appellate": "litigation",
+            "trial": "litigation", "administrative": "comments-and-policy", "legislation": "comments-and-policy",
+            "publicservice": "comments-and-policy", "whistleblower": "comments-and-policy"}
+    COLL_TITLE = {"scholarship": "Scholarship (law review articles and comments)",
+                  "litigation": "Litigation (briefs, petitions, motions, transcripts and court decisions)",
+                  "comments-and-policy": "Regulatory comments, letters and policy"}
+
+    def COLLECTION(d):
+        return COLL.get(d["section"], "other")
 
     # ---- enrich the catalog ----
     seen = set()
@@ -110,6 +123,27 @@ def run(g):
                                "description": m.get("desc", "")}
         return common
 
+    def ft_parts_note(d):
+        info = FT.get(d["pdf"])
+        n = len(info["parts"]) if info else 1
+        return f" in {n} parts" if n > 1 else ""
+
+    def contribution(d):
+        """What the site already says about the document and the matter. Nothing inferred."""
+        out = {}
+        m = d.get("matter")
+        if m and m.get("desc"):
+            out["matter"] = m.get("title", "")
+            out["matter_description"] = m["desc"]
+        if d.get("summary"):
+            out["summary"] = d["summary"]
+        return out
+
+    def stated_authors(d):
+        if d["genre"] != "Law review article":
+            return None
+        return ["Peter M. Gerhart", NAME] if "Gerhart" in d.get("cite", "") else [NAME]
+
     # ---- one page per document ----
     for d in docs:
         path = "documents/" + d["slug"] + "/"
@@ -143,7 +177,8 @@ def run(g):
 <p class="c">{cite_h}</p>
 <div class="docwrap">{img}<div>
 <p class="meta">{esc(meta_line)}</p>
-<p class="cta"><a class="button" href="{rel}{d["pdf"]}">Read the PDF</a></p>
+<p class="cta"><a class="button" href="{rel}{d["pdf"]}">Read the PDF</a> <a class="button ghost" href="text/">Read the full text</a></p>
+<p class="small">Full text as <a href="text/">a web page</a>{ft_parts_note(d)} or <a href="{rel}{fulltext.md_name(d["slug"], 1)}">Markdown</a>, extracted from the PDF.</p>
 {('<ul class="plain">' + others + '</ul>') if others else ''}
 {summ}{matter_html}
 <p><a href="{rel}{back}">See it on the {esc(back_name)} page</a> · <a href="{rel}documents/">Every document</a></p>
@@ -171,6 +206,109 @@ def run(g):
              og_type="article", image=(BASE + "assets/covers/" + d["key"] + ".webp") if d["key"] in COVERS else None,
              crumbs=crumbs, rel=rel)
 
+    # ---- full text of each document: HTML parts and Markdown parts ----
+    os.makedirs(os.path.join(ROOT, "text"), exist_ok=True)
+    for f in os.listdir(os.path.join(ROOT, "text")):
+        if f.endswith(".md"):
+            os.remove(os.path.join(ROOT, "text", f))
+    ft_pages = []
+    NOTE = ("This text was extracted by machine from the PDF so that it can be read, searched and quoted. "
+            "Page breaks follow the PDF, with the page number printed on each page where one could be read. "
+            "Footnotes appear where they fall on each page. Tables, figures and some formatting may be lost; "
+            "the PDF is the authoritative copy.")
+    for d in docs:
+        info = FT.get(d["pdf"])
+        if not info:
+            continue
+        d["ft"] = info
+        slug, parts, pages = d["slug"], info["parts"], info["pages"]
+        printed_all = fulltext.printed_pages(pages)
+        nparts = len(parts)
+        ranges = [f"PDF pages {p[0]}–{p[-1]}" if len(p) > 1 else f"PDF page {p[0]}" for p in parts]
+        for k, pnums in enumerate(parts, 1):
+            path = fulltext.part_url(slug, k)
+            rel = "../" * path.count("/")
+            md_url = BASE + fulltext.md_name(slug, k)
+            nav = ""
+            if nparts > 1:
+                nav = ('<nav class="parts" aria-label="Parts"><span>Part ' + str(k) + " of " + str(nparts) + ":</span> " + " · ".join(
+                    (f'<b>{j}</b>' if j == k else f'<a href="{rel}{fulltext.part_url(slug, j)}">{j}</a>')
+                    + f' <span class="dt">({ranges[j - 1].replace("PDF ", "")})</span>'
+                    for j in range(1, nparts + 1)) + "</nav>")
+            secs, md = [], []
+            for n in pnums:
+                pg = pages[n - 1]
+                printed = printed_all[n - 1]
+                label = f"PDF page {n}" + (f" (printed page {printed})" if printed else "")
+                ocr = " Text read by OCR from a scanned image." if pg["ocr"] else ""
+                paras = fulltext.paragraphs(pg["text"], printed)
+                body_p = "".join(f"<p>{esc(x)}</p>" for x in paras) or '<p class="dt">(No text on this page.)</p>'
+                secs.append(f'<section class="pg" id="p{n}"><h2 class="pgh"><a href="#p{n}">{esc(label)}</a>'
+                            f'{("<span class=dt>" + esc(ocr) + "</span>") if ocr else ""}</h2>{body_p}</section>')
+                md += [f"## {label}", ""] + ([f"_{ocr.strip()}_", ""] if ocr else []) + [x + "\n" for x in paras] + [""]
+            part_t = f" (part {k} of {nparts}, {ranges[k - 1]})" if nparts > 1 else ""
+            crumbs = [("Home", BASE), ("Every Document", BASE + "documents/"),
+                      (d["title"], BASE + "documents/" + slug + "/"), ("Full text", BASE + path)]
+            crumb_html = (f'<a href="{rel}">Home</a> › <a href="{rel}documents/">Every Document</a> › '
+                          f'<a href="{rel}documents/{slug}/">{esc(d["title"])}</a> › Full text')
+            body = f"""<nav class="crumbs" aria-label="Breadcrumb">{crumb_html}</nav>
+<article class="fulltext">
+<h1>{esc(d["title"])}</h1>
+<p class="c">{esc(plain(d["cite"]))}</p>
+<p class="meta">{esc(d["genre"])}{(" · " + esc(human_date(d["iso"]))) if d["iso"] else ""} · Full text{esc(part_t)}</p>
+<p class="small"><a href="{rel}{d["pdf"]}">PDF</a> · <a href="{rel}{fulltext.md_name(slug, k)}">Markdown</a> · <a href="{rel}documents/{slug}/">About this document</a></p>
+<p class="small note">{esc(NOTE)}</p>
+{nav}
+{"".join(secs)}
+{nav}
+</article>"""
+            ld = {"@context": "https://schema.org", "@type": "WebPage", "name": d["title"] + " (full text" + (f", part {k}" if nparts > 1 else "") + ")",
+                  "url": BASE + path, "isPartOf": {"@type": "WebSite", "name": "Robert D. Cheren", "url": BASE},
+                  "about": {"@id": BASE + "documents/" + slug + "/"}, "encoding": {"@type": "MediaObject", "contentUrl": md_url, "encodingFormat": "text/markdown"}}
+            extra = (f'<link rel="alternate" type="text/markdown" href="{md_url}">\n'
+                     '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>\n")
+            if nparts > 1 and k < nparts:
+                extra += f'<link rel="next" href="{BASE}{fulltext.part_url(slug, k + 1)}">\n'
+            if k > 1:
+                extra += f'<link rel="prev" href="{BASE}{fulltext.part_url(slug, k - 1)}">\n'
+            page(path, d["title"] + " · Full text" + (f", part {k}" if nparts > 1 else ""),
+                 f'Full text of {d["title"]}, {plain(d["cite"])}{part_t}.'[:300], body, extra_head=extra,
+                 og_type="article", crumbs=crumbs, rel=rel)
+            ft_pages.append(path)
+            head = ["---", f"title: {json.dumps(d['title'], ensure_ascii=False)}",
+                    f"citation: {json.dumps(plain(d['cite']), ensure_ascii=False)}",
+                    f"type: {d['genre']}"]
+            if d["iso"]:
+                head.append(f"date: {d['iso']}")
+            au = stated_authors(d)
+            if au:
+                head.append("authors: " + json.dumps(au, ensure_ascii=False))
+            head += [f"pdf: {BASE}{d['pdf']}", f"html: {BASE}{path}", f"document_page: {BASE}documents/{slug}/",
+                     f"part: {k} of {nparts}", f"pages: {json.dumps(ranges[k - 1], ensure_ascii=False)}"]
+            if k < nparts:
+                head.append(f"next_part: {BASE}{fulltext.md_name(slug, k + 1)}")
+            if k > 1:
+                head.append(f"previous_part: {BASE}{fulltext.md_name(slug, k - 1)}")
+            head += ["---", "", f"# {d['title']}", "", plain(d["cite"]), "", f"_{NOTE}_", ""]
+            tail = []
+            if k < nparts:
+                tail = ["", f"Continued in part {k + 1}: {BASE}{fulltext.md_name(slug, k + 1)}"]
+            open(os.path.join(ROOT, fulltext.md_name(slug, k)), "w").write("\n".join(head + md + tail).rstrip() + "\n")
+
+    # ---- machine-readable index of every document ----
+    def doc_record(d):
+        info = d.get("ft")
+        r = {"title": d["title"], "citation": plain(d["cite"]), "type": d["genre"], "date": d["iso"] or None,
+             "collection": COLLECTION(d), "section": sections.get(d["section"], d["section"]),
+             "authors": stated_authors(d), "contribution": contribution(d) or None,
+             "canonical_url": BASE + "documents/" + d["slug"] + "/", "pdf_url": BASE + d["pdf"]}
+        if info:
+            r["full_text"] = [{"part": k, "pages": f"{p[0]}-{p[-1]}", "html_url": BASE + fulltext.part_url(d["slug"], k),
+                               "markdown_url": BASE + fulltext.md_name(d["slug"], k)} for k, p in enumerate(info["parts"], 1)]
+            r["pdf_pages"] = info["quality"]["pages"]
+            r["words"] = info["quality"]["words"]
+        return r
+
     # ---- the index of every document ----
     groups = {}
     for d in docs:
@@ -184,7 +322,8 @@ def run(g):
         for d in groups[key]:
             when = f' <span class="dt">({esc(human_date(d["iso"]))})</span>' if d["iso"] else ""
             idx.append(f'<li><a href="{d["slug"]}/">{esc(d["title"])}</a>, <span class="c">{esc(plain(d["cite"]))}</span>{when} '
-                       f'<a class="lk pdf" href="../{d["pdf"]}">PDF</a></li>')
+                       f'<a class="lk pdf" href="../{d["pdf"]}">PDF</a>'
+                       + (f' <a class="lk txt" href="{d["slug"]}/text/">Full text</a>' if d.get("ft") else "") + "</li>")
         idx.append("</ul></section>")
     item_list = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Every document",
                  "url": BASE + "documents/",
@@ -215,7 +354,10 @@ def run(g):
                 pdfs.append(os.path.relpath(os.path.join(dp, f), ROOT))
     for p in sorted(pdfs):
         sm.append(f"<url><loc>{BASE}{p}</loc><lastmod>{today}</lastmod></url>")
-    for f in ("llms.txt", "llms-full.txt"):
+    for d in docs:
+        for k in range(1, len(d["ft"]["parts"]) + 1) if d.get("ft") else []:
+            sm.append(f"<url><loc>{BASE}{fulltext.part_url(d['slug'], k)}</loc><lastmod>{today}</lastmod></url>")
+    for f in ["llms.txt", "llms-full.txt", "documents.json"] + [f"llms-{c}.txt" for c in COLL_TITLE]:
         sm.append(f"<url><loc>{BASE}{f}</loc><lastmod>{today}</lastmod></url>")
     sm.append("</urlset>")
     open(os.path.join(ROOT, "sitemap.xml"), "w").write("\n".join(sm) + "\n")
@@ -250,15 +392,28 @@ def run(g):
           f"- [Recognition]({BASE}recognition/): honors, citations to his scholarship, coverage, appearances",
           f"- [Opportunity Engine]({BASE}opportunity-engine/): his free AI coach for finding a job, starting a business or going back to school; "
           "what it is built on, where it is being tested, and how to install it",
-          f"- [Every document]({BASE}documents/): one page per document, each linking to the PDF",
-          f"- [Full text for AI tools]({BASE}llms-full.txt): every entry on the site and the text of each document", ""]
+          f"- [Every document]({BASE}documents/): one page per document, each linking to the PDF and to its full text",
+          "", "## Full text of every document", "",
+          "Every PDF on this site also has its complete text as a plain web page and as Markdown, split into parts of "
+          "under 90,000 characters so a fetcher that cuts off long pages still gets whole parts. Each part is marked with "
+          "the PDF page and, where it could be read, the page number printed on the page.", "",
+          f"- [documents.json]({BASE}documents.json): machine-readable index of every document: title, citation, type, date, "
+          "collection, stated authors, the site's description of the matter, canonical URL, PDF URL and every full-text part",
+          f"- [llms-full.txt]({BASE}llms-full.txt): every entry on the site, then every full-text part in order"]
+    for c, t in COLL_TITLE.items():
+        L.append(f"- [llms-{c}.txt]({BASE}llms-{c}.txt): {t}, with links to the full text of each")
+    L += [f"- Markdown files: {BASE}text/<document>.md (part 1), <document>-2.md and so on for later parts", ""]
     for key in ("publications", "whistleblower", "legislation", "publicservice", "scotus", "writ", "appellate", "trial", "administrative"):
         if key not in groups:
             continue
         L += [f"## {sections[key]}", ""]
         for d in groups[key]:
             when = f" ({human_date(d['iso'])})" if d["iso"] and not re.search(r"\b(19|20)\d\d\b", d["cite"]) else ""
-            L.append(f"- [{d['title']}]({BASE}documents/{d['slug']}/): {d['genre']}, {plain(d['cite'])}{when}. PDF: {BASE}{d['pdf']}")
+            ftl = ""
+            if d.get("ft"):
+                ftl = f". Full text: {BASE}{fulltext.md_name(d['slug'], 1)}" + (
+                    f" ({len(d['ft']['parts'])} parts)" if len(d["ft"]["parts"]) > 1 else "")
+            L.append(f"- [{d['title']}]({BASE}documents/{d['slug']}/): {d['genre']}, {plain(d['cite'])}{when}. PDF: {BASE}{d['pdf']}{ftl}")
         L.append("")
     open(os.path.join(ROOT, "llms.txt"), "w").write("\n".join(L))
 
@@ -279,20 +434,52 @@ def run(g):
                 line += ". Watch: " + i["watch"]
             F.append(line)
         F.append("")
-    F += ["## Text of each document", "",
-          "Extracted from the PDFs on this site. Page layout, footnote placement and tables may be lost; the PDF is the authoritative copy.", ""]
-    for d in docs:
-        try:
-            txt = subprocess.run(["pdftotext", "-layout", os.path.join(ROOT, d["pdf"]), "-"],
-                                 capture_output=True, text=True, timeout=120).stdout
-        except Exception:
-            txt = ""
-        txt = re.sub(r"[ \t]+", " ", txt)
-        txt = re.sub(r"\n\s*\n\s*\n+", "\n\n", txt).strip()
-        F += [f"### {d['title']}", f"{d['genre']}, {plain(d['cite'])}", f"PDF: {BASE}{d['pdf']}", "", txt, "", "---", ""]
+    F += ["## Full text of each document", "",
+          "The complete text of every document is in the Markdown files below, one line per part, in reading order. "
+          "Each file is under 90,000 characters. The PDF is the authoritative copy.", ""]
+    for c, t in COLL_TITLE.items():
+        F += [f"### {t}", ""]
+        for d in docs:
+            if COLLECTION(d) != c or not d.get("ft"):
+                continue
+            n = len(d["ft"]["parts"])
+            for k in range(1, n + 1):
+                F.append(f"- {d['title']}, {plain(d['cite'])}" + (f", part {k} of {n}" if n > 1 else "")
+                         + f": {BASE}{fulltext.md_name(d['slug'], k)}")
+        F.append("")
+    # ---- one llms file per collection ----
+    for c, t in COLL_TITLE.items():
+        C = [f"# Robert D. (Bobby) Cheren: {t}", "",
+             f"> Every document in this collection, with the full text of each as Markdown. Site guide: {BASE}llms.txt", ""]
+        for d in docs:
+            if COLLECTION(d) != c:
+                continue
+            C += [f"## {d['title']}", "", f"- Citation: {plain(d['cite'])}", f"- Type: {d['genre']}"]
+            if d["iso"]:
+                C.append(f"- Date: {d['iso']}")
+            au = stated_authors(d)
+            if au:
+                C.append("- Authors: " + ", ".join(au))
+            m = d.get("matter")
+            if m and m.get("desc"):
+                C.append(f"- Matter: {m.get('title', '')}. {m['desc']}")
+            if d.get("summary"):
+                C.append(f"- Summary: {d['summary']}")
+            C += [f"- Document page: {BASE}documents/{d['slug']}/", f"- PDF: {BASE}{d['pdf']}"]
+            if d.get("ft"):
+                n = len(d["ft"]["parts"])
+                for k, p in enumerate(d["ft"]["parts"], 1):
+                    C.append(f"- Full text{(' part ' + str(k)) if n > 1 else ''} (PDF pages {p[0]}-{p[-1]}): {BASE}{fulltext.md_name(d['slug'], k)}")
+            C.append("")
+        open(os.path.join(ROOT, f"llms-{c}.txt"), "w").write("\n".join(C))
+    json.dump({"site": BASE, "person": NAME, "generated": today,
+               "note": "Every document hosted on this site. 'authors' is given only for the law review articles, whose bylines name them; for briefs and comments, the counsel listed on the PDF's cover are the record. "
+                       "'contribution' repeats what the site says about the matter and is not a claim of sole authorship.",
+               "collections": COLL_TITLE, "documents": [doc_record(d) for d in docs]},
+              open(os.path.join(ROOT, "documents.json"), "w"), ensure_ascii=False, indent=1)
     open(os.path.join(ROOT, "llms-full.txt"), "w").write("\n".join(F))
 
     # ---- catalog for the PDF metadata script ----
     json.dump([{k: v for k, v in d.items() if k in ("key", "title", "cite", "pdf", "genre", "iso", "section")}
                for d in docs], open(os.path.join(ROOT, "_src", "catalog.json"), "w"), ensure_ascii=False, indent=1)
-    return pages + ["documents/" + d["slug"] + "/" for d in docs]
+    return pages + ["documents/" + d["slug"] + "/" for d in docs] + ft_pages

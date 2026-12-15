@@ -14,6 +14,26 @@ NAME = "Robert D. Cheren"
 
 cv = {s["key"]: s for s in json.load(open(os.path.join(ROOT, "_src", "cv.json")))}
 ex = json.load(open(os.path.join(ROOT, "_src", "extras.json")))
+import sys  # noqa: E402
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import fulltext  # noqa: E402
+FT = fulltext.collect(ROOT)  # text of every PDF under pdf/, keyed by "pdf/..." path
+
+
+def ft_link(href, rel="../"):
+    """A Full text link for a PDF hosted on this site, or None."""
+    if not href or href.startswith("http"):
+        return None
+    info = FT.get(href.split("../")[-1])
+    if not info:
+        return None
+    return {"label": "Full text", "href": rel + fulltext.part_url(info["slug"], 1)}
+
+
+def lk(l):
+    h = l["href"]
+    kind = "txt" if l["label"] == "Full text" else ("pdf" if h.endswith(".pdf") else "ext")
+    return f'<a class="lk {kind}" href="{esc(h)}">{esc(l["label"])}</a>'
 LINKS = ex["links"]
 CATALOG = []  # every document shown on the site, for landing pages, llms.txt and structured data
 CUR = {}
@@ -56,11 +76,10 @@ def links_html(key):
     ls = LINKS.get(key, [])
     if not ls:
         return ""
-    parts = []
-    for l in ls:
-        href = l["href"]
-        kind = "pdf" if href.endswith(".pdf") else "ext"
-        parts.append(f'<a class="lk {kind}" href="{esc(href)}">{esc(l["label"])}</a>')
+    parts = [lk(l) for l in ls]
+    ft = ft_link(first_doc(key))
+    if ft:
+        parts.append(lk(ft))
     return '<span class="links">' + " ".join(parts) + "</span>"
 
 
@@ -84,10 +103,8 @@ def card_html(i, rel="../"):
     c = (case_cite_html if k[:2] in CASE_SECTIONS else cite_html)(i.get("cite", ""))
     alt = "First page of " + i.get("title", "") + (", " + i["cite"] if i.get("cite") else "")
     others = [l for l in LINKS.get(k, []) if l["href"] != href]
-    more = ""
-    if others:
-        more = '<span class="links">' + " ".join(
-            f'<a class="lk {"pdf" if l["href"].endswith(".pdf") else "ext"}" href="{esc(l["href"])}">{esc(l["label"])}</a>' for l in others) + "</span>"
+    shown = others + [x for x in [ft_link(href, rel)] if x]
+    more = ('<span class="links">' + " ".join(lk(l) for l in shown) + "</span>") if shown else ""
     summ = ex["summaries"].get(k)
     CATALOG.append({"key": k, "title": i.get("title", ""), "cite": i.get("cite", ""), "href": href,
                     "section": "publications", "summary": summ or "", "links": others})
@@ -274,10 +291,8 @@ DOC_INDEX = {i["id"]: i for k in ("briefs", "argument", "depositions", "administ
 
 def doc_card(key, title, cite_h, href, extra_links=(), rel="../"):
     alt = "First page of " + re.sub("<[^>]+>", "", title + ", " + cite_h)
-    more = ""
-    if extra_links:
-        more = '<span class="links">' + " ".join(
-            f'<a class="lk {"pdf" if l["href"].endswith(".pdf") else "ext"}" href="{esc(l["href"])}">{esc(l["label"])}</a>' for l in extra_links) + "</span>"
+    shown = list(extra_links) + [x for x in [ft_link(href, rel)] if x]
+    more = ('<span class="links">' + " ".join(lk(l) for l in shown) + "</span>") if shown else ""
     img = (f'<img src="{rel}assets/covers/{key}.webp" alt="{esc(alt)}" width="320" height="414" loading="lazy" decoding="async">'
            if key in COVERS else '<span class="nocover">Read on the court’s docket</span>')
     return (f'<li class="card" id="{esc(key)}"><a class="cover" href="{esc(href)}">{img}</a>'
