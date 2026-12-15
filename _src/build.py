@@ -470,7 +470,7 @@ rec = "<h1>Recognition</h1>" + "".join([
     section("press", "News Coverage"),
     section("quotes", "Quoted In"),
     section("television"),
-    section("personal", "Personal Interests"),
+    ('<section id="personal"><h2>Personal Interests</h2><p class="interests">' + " · ".join(f'<span id="{esc(i["id"])}">{esc(i["title"])}</span>' for i in cv["personal"]["items"]) + "</p></section>") if cv.get("personal") else "",
 ])
 page("recognition/", "Recognition",
      "Honors, citations to the scholarship of Robert D. Cheren, case coverage, quotes and appearances.",

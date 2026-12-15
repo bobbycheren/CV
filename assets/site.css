@@ -42,6 +42,8 @@ footer p{margin:0}
 li:target{background:#f1ede2;outline:6px solid #f1ede2}
 @media (max-width:520px){body{font-size:1.0625rem}.band .name{font-size:1.6rem}.bio p{text-align:left}}
 @media print{.band nav,.filter,.count,footer p:not(.disclaimer){display:none}.band{background:none;color:var(--ink)}.band .name{color:var(--ink)}}
+p.interests{text-wrap:balance;margin:.2rem 0 1rem}
+p.interests span{white-space:nowrap}
 /* Matters */
 .matter{margin:0 0 .8rem;padding-bottom:.6rem;border-bottom:1px dotted var(--rule)}
 .matter:last-child{border-bottom:0}
