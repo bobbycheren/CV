@@ -196,7 +196,7 @@ def run(g):
 
     # ---- sitemap with images ----
     today = datetime.date.today().isoformat()
-    pages = ["", "experience/", "filings/", "writing/", "recognition/", "documents/"]
+    pages = ["", "experience/", "filings/", "writing/", "recognition/", "opportunity-engine/", "documents/"]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
           'xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">']
@@ -243,6 +243,8 @@ def run(g):
           f"- [Matters & Briefs]({BASE}filings/): his cases, what he did in each, and the filed briefs and comments",
           f"- [Writing]({BASE}writing/): law review articles, Greenbrier Street Brief essays, articles, presentations",
           f"- [Recognition]({BASE}recognition/): honors, citations to his scholarship, coverage, appearances",
+          f"- [Opportunity Engine]({BASE}opportunity-engine/): his free AI coach for finding a job, starting a business or going back to school; "
+          "what it is built on, where it is being piloted, and how to install it",
           f"- [Every document]({BASE}documents/): one page per document, each linking to the PDF",
           f"- [Full text for AI tools]({BASE}llms-full.txt): every entry on the site and the text of each document", ""]
     for key in ("publications", "scotus", "writ", "appellate", "trial", "administrative"):

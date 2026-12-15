@@ -147,7 +147,8 @@ def section(key, title=None, show_desc=True, intro=""):
 
 
 NAV = [("", "Home"), ("experience/", "Experience"), ("filings/", "Matters &amp; Briefs"),
-       ("writing/", "Writing"), ("recognition/", "Recognition")]
+       ("writing/", "Writing"), ("recognition/", "Recognition"),
+       ("opportunity-engine/", "Opportunity Engine")]
 
 
 SOCIAL = [("substack", "Greenbrier Street Brief"), ("youtube", "YouTube"), ("x", "X"),
@@ -430,6 +431,23 @@ rec = "<h1>Recognition</h1>" + "".join([
 page("recognition/", "Recognition",
      "Honors, citations to the scholarship of Robert D. Cheren, case coverage, quotes and appearances.",
      rec)
+
+# ---------- Opportunity Engine ----------
+OE = os.path.join(ROOT, "_src", "opportunity-engine")
+oe_body = open(os.path.join(OE, "body.html")).read()
+for mark, f in (("{{WV}}", "wv.path"), ("{{KE}}", "ke.path")):
+    oe_body = oe_body.replace(mark, open(os.path.join(OE, f)).read().strip())
+oe_desc = ("A free AI coach that helps you find a job, start a business or go back to school. What it is, what it is built on, "
+           "where it is being piloted, and how to install it on a computer and use it on your phone.")
+oe_ld = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Opportunity Engine",
+         "url": BASE + "opportunity-engine/", "description": oe_desc, "applicationCategory": "EducationalApplication",
+         "operatingSystem": "Web, iOS, Android", "isAccessibleForFree": True,
+         "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+         "author": {"@type": "Person", "name": NAME, "url": BASE},
+         "sameAs": "https://github.com/bobbycheren/Opportunity-Engine"}
+page("opportunity-engine/", "Opportunity Engine", oe_desc, oe_body,
+     extra_head='<link rel="stylesheet" href="../assets/opportunity-engine.css">\n<script type="application/ld+json">'
+     + json.dumps(oe_ld, ensure_ascii=False) + "</script>\n", image=BASE + "assets/opportunity-engine-card.png")
 
 # ---------- 404 ----------
 page("404.html", "Page not found", "That page does not exist.",

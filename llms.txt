@@ -22,6 +22,7 @@ Before law school, I taught high school mathematics and computer science in Clev
 - [Matters & Briefs](https://bobbycheren.com/filings/): his cases, what he did in each, and the filed briefs and comments
 - [Writing](https://bobbycheren.com/writing/): law review articles, Greenbrier Street Brief essays, articles, presentations
 - [Recognition](https://bobbycheren.com/recognition/): honors, citations to his scholarship, coverage, appearances
+- [Opportunity Engine](https://bobbycheren.com/opportunity-engine/): his free AI coach for finding a job, starting a business or going back to school; what it is built on, where it is being piloted, and how to install it
 - [Every document](https://bobbycheren.com/documents/): one page per document, each linking to the PDF
 - [Full text for AI tools](https://bobbycheren.com/llms-full.txt): every entry on the site and the text of each document
 
