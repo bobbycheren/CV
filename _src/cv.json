@@ -1,0 +1,1245 @@
+[
+ {
+  "key": "employment",
+  "group": "Front matter",
+  "title": "Employment",
+  "items": [
+   {
+    "id": "em03",
+    "title": "Empower Oversight Whistleblowers & Research – Senior Counsel",
+    "date": "2025–present"
+   },
+   {
+    "id": "em02",
+    "title": "Partners for Care – Chief Strategy Officer",
+    "date": "2026–present"
+   },
+   {
+    "id": "em04",
+    "title": "West Virginia Health Care Authority – Chair",
+    "date": "2025–present"
+   },
+   {
+    "id": "em01",
+    "title": "Greenbrier Street Brief – Publisher",
+    "date": "2026–present"
+   },
+   {
+    "id": "em05",
+    "title": "West Virginia Attorney General Patrick Morrisey – Special Assistant",
+    "date": "2021–2025"
+   },
+   {
+    "id": "em06",
+    "title": "Angel Media Group – Founder",
+    "date": "2020–2021"
+   },
+   {
+    "id": "em07",
+    "title": "Baker & Hostetler LLP – Associate",
+    "date": "2018–2020"
+   },
+   {
+    "id": "em08",
+    "title": "West Virginia Attorney General Patrick Morrisey – Special Assistant",
+    "date": "2017–2018"
+   },
+   {
+    "id": "em09",
+    "title": "Squire Patton Boggs (US) LLP – Associate",
+    "date": "2013–2017"
+   },
+   {
+    "id": "em10",
+    "title": "Case Western Reserve Law Review – Publisher",
+    "date": "2012–2013"
+   },
+   {
+    "id": "em11",
+    "title": "Squire Sanders (US) LLP – Summer Associate",
+    "date": "Summer 2012"
+   },
+   {
+    "id": "em12",
+    "title": "Professor Peter M. Gerhart – Project Manager and Senior Research Assistant",
+    "date": "2011–2012"
+   },
+   {
+    "id": "em13",
+    "title": "Judge James S. Gwin, U.S. District Court, Ohio, Northern District – Extern",
+    "date": "Summer 2011"
+   },
+   {
+    "id": "em14",
+    "title": "Cleveland Metropolitan School District – High School Mathematics and Computer Science Teacher",
+    "date": "2008–2010"
+   }
+  ]
+ },
+ {
+  "key": "education",
+  "group": "Front matter",
+  "title": "Education",
+  "items": [
+   {
+    "id": "ed1",
+    "title": "Case Western Reserve University School of Law, J.D., magna cum laude",
+    "date": "2010–2013",
+    "desc": "3.818 GPA – Class Rank 6 of 233 · Order of the Coif – Dean’s Honor List All Semesters · Publisher, Law Review, Volume 63 – Associate Editor, Law Review, Volume 62"
+   },
+   {
+    "id": "ed2",
+    "title": "Case Western Reserve University, B.A.",
+    "date": "2005–2008",
+    "desc": "Major in Mathematics – Minor in History and Philosophy of Science · Charter Member, Ohio Sigma Chapter of Pi Mu Epsilon National Mathematics Honor Society"
+   }
+  ]
+ },
+ {
+  "key": "admissions",
+  "group": "Front matter",
+  "title": "Admissions",
+  "items": [
+   {
+    "id": "ad1",
+    "title": "Supreme Court of Ohio",
+    "date": "2013"
+   },
+   {
+    "id": "ad2",
+    "title": "United States Court of Appeals for the District of Columbia Circuit",
+    "date": "2014"
+   },
+   {
+    "id": "ad3",
+    "title": "United States Court of Appeals for the Sixth Circuit",
+    "date": "2015"
+   },
+   {
+    "id": "ad4",
+    "title": "United States Court of Appeals for the Fourth Circuit",
+    "date": "2015"
+   },
+   {
+    "id": "ad5",
+    "title": "United States Supreme Court",
+    "date": "2017"
+   }
+  ]
+ },
+ {
+  "key": "scotus",
+  "group": "Experience",
+  "title": "Supreme Court Practice",
+  "items": [
+   {
+    "id": "sc1",
+    "title": "West Virginia v. EPA",
+    "cite": "597 U.S. 697 (2022)",
+    "desc": "Filed successful petition for writ of certiorari to review the legality of EPA’s Clean Power Plan."
+   },
+   {
+    "id": "sc2",
+    "title": "Murray Energy Corp. v. EPA",
+    "cite": "136 S. Ct. 999 (2016)",
+    "desc": "Obtained United States Supreme Court stay of U.S. EPA’s Clean Power Plan."
+   },
+   {
+    "id": "sc3",
+    "title": "Michigan v. EPA",
+    "cite": "576 U.S. 743 (2015)",
+    "desc": "Filed successful amicus curiae briefs in the United States Supreme Court in support of petition for writ of certiorari and on the merits of case challenging U.S. EPA’s refusal to consider costs before issuing national emission standards for coal power plants."
+   },
+   {
+    "id": "sc4",
+    "title": "U.S. Army Corps of Engineers v. Hawkes Co.",
+    "cite": "578 U.S. 590 (2016)",
+    "desc": "Filed successful amicus curiae brief in the United States Supreme Court on the merits of a case addressing when federal administrative action can be challenged in court."
+   },
+   {
+    "id": "sc5",
+    "title": "American Municipal Power, Inc. v. EPA",
+    "cite": "Case No. 16-1168",
+    "desc": "Filed petition for writ of certiorari in the United States Supreme Court supported by three amici curiae briefs in case challenging U.S. EPA’s treatment of unavoidable malfunctions."
+   },
+   {
+    "id": "sc6",
+    "title": "McGirt v. Oklahoma",
+    "cite": "591 U.S. 894 (2020)",
+    "desc": "Filed amicus curiae brief in the United States Supreme Court on the merits of a case addressing whether half of the State of Oklahoma is Indian country. Cited by Chief Justice Roberts’s dissent joined by three justices."
+   },
+   {
+    "id": "sc7",
+    "title": "Minerva Dairy v. Pfaff",
+    "cite": "Case No. 18-1145",
+    "desc": "Filed amicus curiae brief in the United States Supreme Court in support of petition for writ of certiorari in a constitutional challenge to Wisconsin’s mandatory butter grading law."
+   },
+   {
+    "id": "sc8",
+    "title": "Royal v. Murphy",
+    "cite": "No. 17-1107, decided sub nom. Sharp v. Murphy, 591 U.S. 977 (2020)",
+    "desc": "Filed amicus curiae brief in the United States Supreme Court on the merits of a case addressing whether half of the State of Oklahoma is Indian country."
+   }
+  ]
+ },
+ {
+  "key": "writ",
+  "group": "Experience",
+  "title": "Writ Practice",
+  "items": [
+   {
+    "id": "wr1",
+    "title": "In re Gina McCarthy II",
+    "cite": "636 Fed. Appx. 142 (4th Cir. 2015)",
+    "desc": "Defended district court order for U.S. EPA Administrator to be deposed in a Clean Air Act citizen suit case."
+   },
+   {
+    "id": "wr2",
+    "title": "In re Gina McCarthy I",
+    "cite": "No. 15-1639 (4th Cir. 2015)",
+    "desc": "Successfully defended order requiring U.S. EPA to produce more than 130,000 documents and submit to numerous depositions of key agency personnel in a Clean Air Act citizen suit case."
+   }
+  ]
+ },
+ {
+  "key": "appellate",
+  "group": "Experience",
+  "title": "Appellate Practice",
+  "items": [
+   {
+    "id": "ap01",
+    "title": "Westmoreland Mining Holdings LLC v. EPA",
+    "cite": "No. 19-1176 (D.C. Cir. 2019)",
+    "desc": "Represented coal company in challenging U.S. EPA’s Affordable Clean Energy rule before the U.S. Court of Appeals for the D.C. Circuit."
+   },
+   {
+    "id": "ap02",
+    "title": "American Lung Association v. EPA",
+    "cite": "985 F.3d 914 (D.C. Cir. 2021), rev’d sub nom. West Virginia v. EPA, 597 U.S. 697 (2022)",
+    "desc": "Represented coal company in support of U.S. EPA’s repeal of the Clean Power Plan before the U.S. Court of Appeals for the D.C. Circuit."
+   },
+   {
+    "id": "ap03",
+    "title": "West Virginia v. DEA",
+    "cite": "No. 17-1256 (D.C. Cir. 2017)",
+    "desc": "Filed suit against Drug Enforcement Administration challenging controlled substance quotas for 2018 and successfully negotiated with Department of Justice leadership and DEA to obtain rulemaking proceeding that reformed the national drug quota system, reforms Congress later codified."
+   },
+   {
+    "id": "ap04",
+    "title": "West Virginia v. EPA",
+    "cite": "No. 15-1366 (D.C. Cir. 2016)",
+    "desc": "Represented coal company in challenging U.S. EPA’s Clean Power Plan before the U.S. Court of Appeals for the D.C. Circuit sitting en banc."
+   },
+   {
+    "id": "ap05",
+    "title": "U.S. v. Collins",
+    "cite": "828 F.3d 386 (6th Cir. 2016)",
+    "desc": "Court-appointed. Successfully briefed and orally argued before the U.S. Court of Appeals for the Sixth Circuit a novel federal sentencing case concerning a district court’s reliance on a poll of jurors to determine the appropriate criminal sentence."
+   },
+   {
+    "id": "ap06",
+    "title": "Sierra Club v. EPA",
+    "cite": "884 F.3d 1185 (D.C. Cir. 2018)",
+    "desc": "Successfully represented municipal power interests defending U.S. EPA’s work practice standards for starting and shutting down boilers and process heaters before the U.S. Court of Appeals for the D.C. Circuit."
+   },
+   {
+    "id": "ap07",
+    "title": "U.S. Sugar Corp. v. EPA",
+    "cite": "No. 11-1108 (D.C. Cir. 2017)",
+    "desc": "Petitioned the U.S. Court of Appeals for the D.C. Circuit for rehearing en banc of decision affirming the treatment of unavoidable malfunctions in U.S. EPA’s national emission standards for boilers and process heaters."
+   },
+   {
+    "id": "ap08",
+    "title": "Murray Energy Corp. v. Administrator of EPA",
+    "cite": "861 F.3d 529 (4th Cir. 2017)",
+    "desc": "Defended district court order before the U.S. Court of Appeals for the Fourth Circuit requiring U.S. EPA to evaluate economic dislocations of workers resulting from regulatory and enforcement actions under the Clean Air Act."
+   },
+   {
+    "id": "ap09",
+    "title": "Murray Energy Corp. v. EPA",
+    "cite": "No. 16-1127 (D.C. Cir.)",
+    "desc": "Challenged U.S. EPA’s reaffirmation of decision to issue national emission standards for coal power plants following the Supreme Court’s decision in Michigan v. EPA before the U.S. Court of Appeals for the D.C. Circuit."
+   },
+   {
+    "id": "ap10",
+    "title": "North Dakota v. EPA",
+    "cite": "No. 15-1396 (D.C. Cir.)",
+    "desc": "Challenged U.S. EPA’s standards for carbon dioxide emissions from new coal and natural gas power plants before the U.S. Court of Appeals for the D.C. Circuit."
+   },
+   {
+    "id": "ap11",
+    "title": "In re Murray Energy Corp.",
+    "cite": "788 F.3d 330 (D.C. Cir. 2015)",
+    "desc": "Filed novel petition for extraordinary writ and petition for judicial review challenging U.S. EPA’s authority to regulate coal power plants under Section 111(d) of the Clean Air Act after regulating them under Section 112 of the Clean Air Act."
+   }
+  ]
+ },
+ {
+  "key": "trial",
+  "group": "Experience",
+  "title": "Trial Practice",
+  "items": [
+   {
+    "id": "tr01",
+    "title": "Westmoreland Mining LLC v. Montana Department of Environmental Quality",
+    "cite": "No. 19-32 (Rosebud County Montana)",
+    "desc": "Challenged agency noncompliance with Montana Environmental Policy Act in connection with issuance of a certificate amendment allowing replacement of 7 million tons of local mine mouth coal with coal transported from out of state."
+   },
+   {
+    "id": "tr02",
+    "title": "In the Matter of the Application for an Amendment of a Major Facility Siting Act Certificate by Talen Montana, LLC",
+    "cite": "No. 19-04 (Mont. BER)",
+    "desc": "Challenged certificate amendment allowing replacement of 7 million tons of local mine mouth coal with coal transported from out of state in a contested case proceeding before Montana Board of Environmental Review, successfully obtaining settlement rescinding the amendment."
+   },
+   {
+    "id": "tr03",
+    "title": "People ex rel SCAQMD v. The Sherwin-Williams Co., LLC",
+    "cite": "No. 19-234 (C.D. Ca.)",
+    "desc": "Defended civil enforcement action demanding $30 million in penalties based on allegations of product distribution in noncompliance with local ambient air quality regulations."
+   },
+   {
+    "id": "tr04",
+    "title": "23 West Bacon Corp. v. The Hilsinger Co. LP",
+    "cite": "No. 17-1256 (Norfolk County Massachusetts)",
+    "desc": "Defended state law property damage claims based on allegations of accidental releases of chlorinated volatile organic compounds through groundwater."
+   },
+   {
+    "id": "tr05",
+    "title": "Oxford Mining Co., LLC v. Ohio Gathering Co., LLC",
+    "cite": "No. 17-418 (Belmont County Ohio)",
+    "desc": "Successfully obtained summary judgment on liability for trespass and a jury verdict for over $5.5 million against a gas pipeline company for preventing the mining of active coal reserves. Deposed defendant’s lead damages expert Jeffrey R. Kern, defendant’s land services company responsible for due diligence and right of way acquisition, and a key landowner and witness."
+   },
+   {
+    "id": "tr06",
+    "title": "Columbia Gas Transmission, LLC v. 171.54 Acres of Land",
+    "cite": "17-70 (S.D. Ohio)",
+    "desc": "Represented coal company in condemnation proceeding filed by interstate pipeline company to reach a favorable resolution on behalf of the client."
+   },
+   {
+    "id": "tr07",
+    "title": "Pharmacy Civil Enforcement Litigation",
+    "desc": "Successfully opposed a motion for judgment on the pleadings, opposed a motion to dismiss, and obtained a $550,000 settlement in three civil enforcement proceedings in state trial courts against pharmacies for failure to detect and refuse to fill suspicious opioid prescriptions."
+   },
+   {
+    "id": "tr08",
+    "title": "Frontier West Virginia Inc. v. Justice",
+    "cite": "No. 17-3560 (S.D. W. Va.)",
+    "desc": "Successfully moved to dismiss claims against governor and attorney general."
+   },
+   {
+    "id": "tr09",
+    "title": "United States v. Kostenko",
+    "cite": "No. 16-221 (S.D. W. Va.)",
+    "desc": "Successfully quashed subpoena requiring appearance at sentencing in federal district court."
+   },
+   {
+    "id": "tr10",
+    "title": "Iron and Steel Enforcement Litigation",
+    "desc": "Defended domestic integrated iron and steel manufacturer in enforcement litigation against claims by U.S. EPA involving blast furnaces."
+   },
+   {
+    "id": "tr11",
+    "title": "Murray Energy v. McCarthy",
+    "cite": "232 F. Supp. 3d 895 (N.D. W. Va. 2017)",
+    "desc": "Successfully briefed and argued to obtain district court injunction requiring U.S. EPA to evaluate economic dislocations of workers resulting from regulatory and enforcement actions under the Clean Air Act. Obtained and reviewed over 130,000 internal U.S. EPA documents. Deposed U.S. EPA’s director of the National Center for Environmental Economics, U.S. EPA’s expert witness on economics, a U.S. EPA labor economist, and former director of U.S. EPA’s Air Economics Group."
+   }
+  ]
+ },
+ {
+  "key": "administrative",
+  "group": "Experience",
+  "title": "Administrative Practice",
+  "items": [
+   {
+    "id": "am11",
+    "title": "Executive Compensation Disclosure Reform",
+    "cite": "Release No. 33-11455, File No. S7-2026-39 (SEC 2026)",
+    "date": "Dec. 8, 2026",
+    "desc": "Submitted comment on SEC proposed rule urging an instruction that compensation committees state what it would cost to fill the chief executive’s job, including what the best internal candidate would accept."
+   },
+   {
+    "id": "am01",
+    "title": "Emission Guidelines for Greenhouse Gas Emissions From Existing Electric Utility Generating Units; Revisions to Emission Guideline Implementing Regulations; Revisions to New Source Review Program",
+    "cite": "83 Fed. Reg. 44749 (2018)",
+    "desc": "Drafted comments on U.S. EPA proposed rule."
+   },
+   {
+    "id": "am02",
+    "title": "Applicability of RCRA to Distillation Units and Batch Chemical Manufacturing Units with Integrated Distillation",
+    "cite": "(U.S. EPA 2018)",
+    "desc": "Briefed law and factual issues in connection with enforcement investigation and subsequent policy review concerning applicability of the Resource Conservation and Recovery Act of 1976 resulting from strategic advocacy on behalf of the client."
+   },
+   {
+    "id": "am03",
+    "title": "Request for Temporary Variance",
+    "cite": "(Arkansas DEQ 2018)",
+    "desc": "Successfully obtained temporary variance from production limit in an environmental permit to prevent the shutdown of a large steel manufacturing facility in Arkansas."
+   },
+   {
+    "id": "am04",
+    "title": "Motions for Reconsideration",
+    "cite": "No. 17-6903 & No. 17-6904 (Ohio ERAC 2018)",
+    "desc": "Sought reconsideration in water permit appeal proceeding before administrative commission based on incomplete adjudication in order to perfect appellate rights."
+   },
+   {
+    "id": "am05",
+    "title": "Controlled Substances Quotas",
+    "cite": "83 Fed. Reg. 17,329 (2018), Docket No. DEA-480",
+    "date": "May 4, 2018",
+    "desc": "Drafted comments on DEA proposed rule."
+   },
+   {
+    "id": "am06",
+    "title": "Broadband Grant Appeal",
+    "desc": "Appealed U.S. Department of Commerce demand for return of $4.7 million in grant funds."
+   },
+   {
+    "id": "am12",
+    "title": "Modernizing the FCC Form 477 Data Program",
+    "cite": "WC Docket No. 11-10 (FCC 2017)",
+    "date": "Oct. 6, 2017",
+    "desc": "Drafted comments for the West Virginia Broadband Enhancement Council on FCC proposal to modernize the Form 477 data program, urging the Commission to collect address-level broadband data."
+   },
+   {
+    "id": "am07",
+    "title": "Long Term Care Facilities: Arbitration Agreements",
+    "cite": "82 Fed. Reg. 26,649 (2017)",
+    "desc": "Drafted comments on CMS proposed rule."
+   },
+   {
+    "id": "am08",
+    "title": "Startup, Shutdown, or Malfunction and Scheduled Maintenance Rules",
+    "cite": "(Ohio EPA 2016)",
+    "desc": "Drafted comments on state response to U.S. EPA call for amendments to implementation plan."
+   },
+   {
+    "id": "am09",
+    "title": "Clean Energy Incentive Program Design Details",
+    "cite": "81 Fed. Reg. 42,940 (2016)",
+    "desc": "Drafted comments on U.S. EPA proposed rule."
+   },
+   {
+    "id": "am10",
+    "title": "Supplemental Finding That It Is Appropriate and Necessary to Regulate Hazardous Air Pollutants From Coal- and Oil-Fired Electric Utility Steam Generating Units",
+    "cite": "80 Fed. Reg. 75025 (2015)",
+    "desc": "Drafted comments on U.S. EPA proposed finding."
+   }
+  ]
+ },
+ {
+  "key": "legislation",
+  "group": "Experience",
+  "title": "Legislation",
+  "items": [
+   {
+    "id": "lg1",
+    "title": "Right to Refuse Law",
+    "cite": "W. Va. Code § 60A-5-509 (S.B. 273, 2018)",
+    "desc": "Conceived, drafted, and successfully lobbied for enactment of West Virginia Code §60A-5-509 giving doctors and pharmacists an enforceable right to refuse to prescribe narcotics."
+   }
+  ]
+ },
+ {
+  "key": "publicservice",
+  "group": "Experience",
+  "title": "Public Service and Policy",
+  "items": [
+   {
+    "id": "ps1",
+    "title": "West Virginia Health Care Authority – Chair",
+    "cite": "Appointed by Governor Morrisey (2025)",
+    "desc": "Appointed by Governor Patrick Morrisey. Chair the board that administers West Virginia’s certificate of need program."
+   },
+   {
+    "id": "ps2",
+    "title": "Letter of six State Attorneys General to President Biden",
+    "cite": "(Jan. 27, 2021)",
+    "desc": "Drafted Attorney General Morrisey’s letter, joined by the Attorneys General of Arkansas, Indiana, Mississippi, Montana, and Texas, setting out the limits on executive power and the individual constitutional rights that the States expected the new administration to respect."
+   },
+   {
+    "id": "ps3",
+    "title": "Fentanyl portfolio, Office of the West Virginia Attorney General",
+    "desc": "Led the Attorney General’s fentanyl work, including the push for federal treatment of fentanyl as a weapon of mass destruction."
+   }
+  ]
+ },
+ {
+  "key": "briefs",
+  "group": "Filings",
+  "title": "Briefs",
+  "items": [
+   {
+    "id": "br00b",
+    "title": "Petition for Writ of Certiorari",
+    "cite": "United States Supreme Court, West Virginia v. EPA, No. 20-1530 (Apr. 2021)"
+   },
+   {
+    "id": "br01",
+    "title": "Coal Industry Petitioners Opening Brief",
+    "cite": "United States Court of Appeals for the D.C. Circuit, Am. Lung Assn. v. EPA (Apr. 2020)"
+   },
+   {
+    "id": "br02",
+    "title": "Amici Curiae Brief of Oklahoma District Attorneys, in Support of Respondent",
+    "cite": "United States Supreme Court, McGirt v. Oklahoma (March 2020)"
+   },
+   {
+    "id": "br03",
+    "title": "Amicus Curiae Brief of Competitive Enterprise Institute, in Support of Petitioner",
+    "cite": "United States Supreme Court, Minerva Dairy v. Pfaff (April 2019)"
+   },
+   {
+    "id": "br04",
+    "title": "Amici Curiae Brief of Oklahoma Sheriffs’ Association, et al., in Support of Petitioner",
+    "cite": "United States Supreme Court, Royal v. Murphy (July 2018)"
+   },
+   {
+    "id": "br05",
+    "title": "Reply Brief for Petitioner",
+    "cite": "United States Supreme Court, American Municipal Power, Inc. v. EPA (June 2017)"
+   },
+   {
+    "id": "br06",
+    "title": "Brief of Plaintiff-Appellees Murray Energy Corporation, et al.",
+    "cite": "United States Court of Appeals for the Fourth Circuit, Murray Energy v. EPA (Mar. 2017)"
+   },
+   {
+    "id": "br07",
+    "title": "Petition for Writ of Certiorari",
+    "cite": "United States Supreme Court, American Municipal Power, Inc. v. EPA (Mar. 2017)"
+   },
+   {
+    "id": "br08",
+    "title": "Reply Brief of State and Industry Petitioners",
+    "cite": "United States Court of Appeals for the D.C. Circuit, Murray Energy v. EPA (Feb. 2017)"
+   },
+   {
+    "id": "br09",
+    "title": "Reply Brief of Non-State Petitioners",
+    "cite": "United States Court of Appeals for the D.C. Circuit, North Dakota v. EPA (Jan. 2017)"
+   },
+   {
+    "id": "br10",
+    "title": "Brief of Industry Intervenor-Respondents",
+    "cite": "United States Court of Appeals for the D.C. Circuit, Sierra Club v. EPA (Nov. 2016)"
+   },
+   {
+    "id": "br11",
+    "title": "Opening Brief of State and Industry Petitioners",
+    "cite": "United States Court of Appeals for the D.C. Circuit, Murray Energy v. EPA (Nov. 2016)"
+   },
+   {
+    "id": "br12",
+    "title": "Opening Brief of Non-State Petitioners",
+    "cite": "United States Court of Appeals for the D.C. Circuit, North Dakota v. EPA (Oct. 2016)"
+   },
+   {
+    "id": "br13",
+    "title": "American Municipal Power, Inc.’s Petition for Rehearing or Rehearing En Banc",
+    "cite": "United States Court of Appeals for the D.C. Circuit, U.S. Sugar Corp. v. EPA (Sept. 2016)"
+   },
+   {
+    "id": "br14",
+    "title": "Reply Brief of Petitioners on Core Legal Issues",
+    "cite": "United States Court of Appeals for the D.C. Circuit, West Virginia v. EPA (April 2016)"
+   },
+   {
+    "id": "br15",
+    "title": "Reply Brief of Petitioners on Procedural and Record-Based Issues",
+    "cite": "United States Court of Appeals for the D.C. Circuit, West Virginia v. EPA (April 2016)"
+   },
+   {
+    "id": "br16",
+    "title": "Amici Curiae Brief of Ohio Chamber of Commerce, et al., in Support of Respondents",
+    "cite": "United States Supreme Court, Army Corps of Engineers v. Hawkes Co., Inc. (Mar. 2016)"
+   },
+   {
+    "id": "br17",
+    "title": "Opening Brief of Petitioners on Core Legal Issues",
+    "cite": "United States Court of Appeals for the D.C. Circuit, West Virginia v. EPA (Feb. 2016)"
+   },
+   {
+    "id": "br18",
+    "title": "Opening Brief of Petitioners on Procedural and Record-Based Issues",
+    "cite": "United States Court of Appeals for the D.C. Circuit, West Virginia v. EPA (Feb. 2016)"
+   },
+   {
+    "id": "br19",
+    "title": "Coal Industry Reply in Support of Application for Immediate Stay of Final Agency Action",
+    "cite": "United States Supreme Court, Murray Energy v. EPA (Feb. 2016) (stay granted)"
+   },
+   {
+    "id": "br20",
+    "title": "Coal Industry Application for Immediate Stay of Final Agency Action Pending Judicial Review",
+    "cite": "United States Supreme Court, Murray Energy v. EPA (Jan. 2016) (stay granted)"
+   },
+   {
+    "id": "br21",
+    "title": "Joint Reply of Utility, Coal, Labor, and Business Movants in Support of Motions for Stay",
+    "cite": "United States Court of Appeals for the D.C. Circuit, West Virginia v. EPA (Dec. 2015)"
+   },
+   {
+    "id": "br22",
+    "title": "Appellee’s Principal and Response Brief",
+    "cite": "United States Court of Appeals for the Sixth Circuit, United States v. Collins (Dec. 2015)"
+   },
+   {
+    "id": "br23",
+    "title": "Response to Second Petition for Writ of Mandamus",
+    "cite": "United States Court of Appeals for the Fourth Circuit, In re Gina McCarthy (Nov. 2015)"
+   },
+   {
+    "id": "br24",
+    "title": "Coal Industry Motion for Stay",
+    "cite": "United States Court of Appeals for the D.C. Circuit, West Virginia v. EPA (Oct. 2015)"
+   },
+   {
+    "id": "br25",
+    "title": "Petition for Rehearing or Rehearing En Banc",
+    "cite": "United States Court of Appeals for the D.C. Circuit, In re Murray Energy Corp. (July 2015)"
+   },
+   {
+    "id": "br26",
+    "title": "Response to Petition for Writ of Mandamus",
+    "cite": "United States Court of Appeals for the Fourth Circuit, In re Gina McCarthy (June 2015)"
+   },
+   {
+    "id": "br27",
+    "title": "Reply Brief of Petitioner",
+    "cite": "United States Court of Appeals for the D.C. Circuit, In re Murray Energy Corp. (Feb. 2015)"
+   },
+   {
+    "id": "br28",
+    "title": "Amicus Curiae Brief of Murray Energy Corporation in Support of Petitioners",
+    "cite": "United States Supreme Court, Michigan v. EPA (Jan. 2015)"
+   },
+   {
+    "id": "br29",
+    "title": "Opening Brief of Petitioner",
+    "cite": "United States Court of Appeals for the D.C. Circuit, In re Murray Energy Corp. (Dec. 2014)"
+   },
+   {
+    "id": "br30",
+    "title": "Murray Energy’s Opposition to EPA’s Motion to Dismiss",
+    "cite": "United States Court of Appeals for the D.C. Circuit, Murray Energy Corp. v. EPA (Nov. 2014)"
+   },
+   {
+    "id": "br31",
+    "title": "Amicus Curiae Brief of Murray Energy Corporation in Support of Petition for Writ of Certiorari",
+    "cite": "United States Supreme Court, Michigan v. EPA (Aug. 2014) (cert. granted)"
+   },
+   {
+    "id": "br32",
+    "title": "Petition for Extraordinary Writ",
+    "cite": "United States Court of Appeals for the D.C. Circuit, In re Murray Energy Corp. (June 2014)"
+   }
+  ]
+ },
+ {
+  "key": "argument",
+  "group": "Filings",
+  "title": "Oral Argument and Hearings",
+  "items": [
+   {
+    "id": "oa1",
+    "title": "Argument for Appellee",
+    "cite": "United States Court of Appeals for the Sixth Circuit, United States v. Collins (April 2016)"
+   }
+  ]
+ },
+ {
+  "key": "depositions",
+  "group": "Filings",
+  "title": "Depositions",
+  "items": [
+   {
+    "id": "dp01",
+    "title": "Eric Petritz, Senior Technical Services Manager, Talen Montana, LLC",
+    "cite": "Montana Board of Environmental Review, In re Talen Montana, LLC (Aug. 2020)"
+   },
+   {
+    "id": "dp02",
+    "title": "David E.B. Strohm II, Managing Consultant, Trinity Consultants",
+    "cite": "Montana Board of Environmental Review, In re Talen Montana, LLC (Aug. 2020)"
+   },
+   {
+    "id": "dp03",
+    "title": "Dr. Lisa Kirk, Principal Geochemist and President, Enviromin, Inc.",
+    "cite": "Montana Board of Environmental Review, In re Talen Montana, LLC (Aug. 2020)"
+   },
+   {
+    "id": "dp04",
+    "title": "David Klemp, Air Bureau Chief, Montana Department of Environmental Quality",
+    "cite": "Montana Board of Environmental Review, In re Talen Montana, LLC (Aug. 2020)"
+   },
+   {
+    "id": "dp05",
+    "title": "Jeffrey R. Kern, Resource Technologies Corporation",
+    "cite": "Common Pleas, Belmont County Ohio, Oxford Mining v. Ohio Gathering (Jan. 2019)"
+   },
+   {
+    "id": "dp06",
+    "title": "Robert A. Shugert",
+    "cite": "Common Pleas, Belmont County Ohio, Oxford Mining v. Ohio Gathering (Nov. 2018)"
+   },
+   {
+    "id": "dp07",
+    "title": "Randall K. Marshall, Martec Land Services, Inc.",
+    "cite": "Common Pleas, Belmont County Ohio, Oxford Mining v. Ohio Gathering (Jan. 2019)"
+   },
+   {
+    "id": "dp08",
+    "title": "Dr. Albert M. McGartland, Director, National Center for Environmental Economics, U.S. EPA",
+    "cite": "United States District Court, N.D.W.V., Murray Energy Corp. v. McCarthy (Aug. 2016)"
+   },
+   {
+    "id": "dp09",
+    "title": "Prof. Charles D. Kolstad, Senior Fellow, Stanford University Department of Economics",
+    "cite": "United States District Court, N.D.W.V., Murray Energy Corp. v. McCarthy (June 2016)"
+   },
+   {
+    "id": "dp10",
+    "title": "Dr. Ann Ferris, Economist, National Center for Environmental Economics, U.S. EPA",
+    "cite": "United States District Court, N.D.W.V., Murray Energy Corp. v. McCarthy (Nov. 2015)"
+   },
+   {
+    "id": "dp11",
+    "title": "Ronald C. Evans, Former Director, Air Economics Group, U.S. EPA",
+    "cite": "United States District Court, N.D.W.V., Murray Energy Corp. v. McCarthy (Oct. 2015)"
+   }
+  ]
+ },
+ {
+  "key": "publications",
+  "group": "Writing",
+  "title": "Publications",
+  "items": [
+   {
+    "id": "pb1",
+    "title": "Fracking Bans, Taxation, and Environmental Protection",
+    "cite": "64 Case W. Res. L. Rev. 1483 (2014)"
+   },
+   {
+    "id": "pb2",
+    "title": "Environmental Controversies “Between Two or More States”",
+    "cite": "31 Pace Envtl L. Rev. 105 (2014)"
+   },
+   {
+    "id": "pb3",
+    "title": "Recognizing the Shared Ownership of Subsurface Resource Pools",
+    "cite": "63 Case W. Res. L. Rev. 1041 (2013) (with Peter M. Gerhart)"
+   },
+   {
+    "id": "pb4",
+    "title": "Comment, An Alternative Citation Policy",
+    "cite": "2 Journal of Law 493 (2012)"
+   },
+   {
+    "id": "pb5",
+    "title": "Note, Tragic Parlor Pigs and Comedic Rascally Rabbits: Why Common Law Nuisance Exceptions Refute Coase’s Economic Analysis of the Law",
+    "cite": "63 Case W. Res. L. Rev. 555 (2012)"
+   }
+  ]
+ },
+ {
+  "key": "articles",
+  "group": "Writing",
+  "title": "Articles",
+  "items": [
+   {
+    "id": "ar0",
+    "title": "West Virginia wins major rural health funding",
+    "cite": "WEST VIRGINIA RECORD (Jan. 22, 2026)"
+   },
+   {
+    "id": "ar1",
+    "title": "DC Circuit Vacates EPA’s 100-Hour Emergency Demand Response Exemptions",
+    "cite": "NATIONAL LAW REVIEW (May 18, 2015) (with Katy M. Franz)"
+   },
+   {
+    "id": "ar2",
+    "title": "Contrary to SG’s Claim, Ample Legislative History Contradicts EPA’s Position in Michigan v. EPA",
+    "cite": "NATIONAL REVIEW (Mar. 26, 2015)"
+   },
+   {
+    "id": "ar3",
+    "title": "Using Cost-Shifting to Ensure Proportional Discovery of Electronically Stored Information",
+    "cite": "SIDEBAR (2014) (with Amy Cadle Hocevar)"
+   },
+   {
+    "id": "ar4",
+    "title": "The Difference Between Soto’s Finger and Cohen’s Jacket: Location, Location, Location",
+    "cite": "The Docket (Feb. 2013)"
+   },
+   {
+    "id": "ar5",
+    "title": "Typography for Law Reviews",
+    "cite": "Case Western Reserve Law Review Blog (2012)"
+   }
+  ]
+ },
+ {
+  "key": "presentations",
+  "group": "Writing",
+  "title": "Presentations",
+  "items": [
+   {
+    "id": "pr1",
+    "title": "Fracking Bans, Taxation, and Environmental Protection",
+    "cite": "LEC-PERC Workshop on Environmental Federalism, Case Western Reserve University School of Law, October 2013"
+   },
+   {
+    "id": "pr2",
+    "title": "The Original Plain Meaning of “Direct Taxes”",
+    "cite": "Case Western Reserve University School of Law, April 2013"
+   }
+  ]
+ },
+ {
+  "key": "citations",
+  "group": "Recognition",
+  "title": "Citations",
+  "items": [
+   {
+    "id": "ci01",
+    "title": "Small Tract Owners and Shale Gas Drilling in Texas",
+    "cite": "Emeka Duruigbo, 70 BAYLOR L. REV. 522 (2018)"
+   },
+   {
+    "id": "ci02",
+    "title": "No Fracking Way: An Empirical Investigation of Local Shale Development Bans in New York",
+    "cite": "Caroline Cecot, 48 ENVTL. L. 761 (2018)"
+   },
+   {
+    "id": "ci03",
+    "title": "Regulatory Obsolescence through Technological Change in Oil and Gas Extraction",
+    "cite": "Timothy Fitzgerald, 43 WM. & MARY ENVTL. L. & POL’Y REV. 137 (2018)"
+   },
+   {
+    "id": "ci04",
+    "title": "Owning Groundwater",
+    "cite": "Christine A. Klein, 35 VIRGINIA ENVTL. L. J. 474 (2017)"
+   },
+   {
+    "id": "ci05",
+    "title": "Corporate Social Responsibility in the Shale Patch?",
+    "cite": "David B. Spence, 21 LEWIS & CLARK L. REV. 387 (2017)"
+   },
+   {
+    "id": "ci06",
+    "title": "One Toke Too Far",
+    "cite": "Chad DeVeaux, 58 B.C. L. REV. 953 (2017)"
+   },
+   {
+    "id": "ci07",
+    "title": "When States’ Legislation and Constitutions Collide with Angry Locals",
+    "cite": "Heidi Gorovitz Robertson, 41 WM. & MARY ENVTL. L. & POL’Y REV. 55 (2016)"
+   },
+   {
+    "id": "ci08",
+    "title": "The Modification of Decrees in the Original Jurisdiction of the Supreme Court",
+    "cite": "James G. Mandilk, 125 YALE L. J. 1880 (2016)"
+   },
+   {
+    "id": "ci09",
+    "title": "The Illusion of Fiscal Illusion in Regulatory Takings",
+    "cite": "Bethany R. Berger, 66 AM. U. L. REV. 1 (2016)"
+   },
+   {
+    "id": "ci10",
+    "title": "Rethinking Original Ownership",
+    "cite": "Yael R. Lifshitz, 66 U. TORONTO L.J. 513 (2016)"
+   },
+   {
+    "id": "ci11",
+    "title": "Fracking: Unconventional Energy Response to Climate Change",
+    "cite": "Celeste M. Hammond, 50 J. MARSHALL L. REV. 449 (2016)"
+   },
+   {
+    "id": "ci12",
+    "title": "Fracker in the Rye",
+    "cite": "Curtis L. Morrison, 37 WHITTIER L. REV. 87 (2015)"
+   },
+   {
+    "id": "ci13",
+    "title": "Soundscape History and Environmental Law in the Supreme Court",
+    "cite": "Brian S. Tomasovic, 45 ENVTL. L. REV. 895 (2015)"
+   },
+   {
+    "id": "ci14",
+    "title": "Fear and Loathing in Colorado",
+    "cite": "Chad DeVeaux, 56 B.C. L. REV. 1829 (2015)"
+   },
+   {
+    "id": "ci15",
+    "title": "THE LAW OF ENERGY UNDERGROUND",
+    "cite": "Donald N. Zillman, et al., Oxford University Press (2014)"
+   },
+   {
+    "id": "ci16",
+    "title": "The Political Economy of Local Vetoes",
+    "cite": "David B. Spence, 93 TEX. L. REV. 351 (2014)"
+   },
+   {
+    "id": "ci17",
+    "title": "Implications for the Scots Law of Nuisance: Coventry v. Lawrence",
+    "cite": "18 EDINBURGH L. REV. 383 (2014)"
+   },
+   {
+    "id": "ci18",
+    "title": "Does Unconventional Gas Require Unconventional Ownership",
+    "cite": "Samantha Hepburn, 8 PITT. J. ENVTL. PUB. HEALTH L. 1 (2013)"
+   },
+   {
+    "id": "ci19",
+    "title": "Four Questions About Fracking",
+    "cite": "Thomas W. Merrill, 63 CASE W. RES. L. REV. 971 (2013)"
+   },
+   {
+    "id": "ci20",
+    "title": "Common Law Aspects of Shale Oil and Gas Development",
+    "cite": "Christopher S. Kulander, 49 IDAHO L. REV. 367 (2013)"
+   }
+  ]
+ },
+ {
+  "key": "coverage",
+  "group": "Recognition",
+  "title": "Selected Case Coverage",
+  "items": [
+   {
+    "id": "cv1",
+    "title": "Federal Practice & Procedure",
+    "cite": "(4th ed. April 2018 update)"
+   },
+   {
+    "id": "cv2",
+    "title": "Federal Trial Handbook: Criminal",
+    "cite": "(4th ed. Dec. 2017 update)"
+   },
+   {
+    "id": "cv3",
+    "title": "Punishment Without Purpose",
+    "cite": "Brittany N. Lowe, 65 CLEV. ST. L. REV. 231 (2017)"
+   },
+   {
+    "id": "cv4",
+    "title": "First Impressions",
+    "cite": "13 SETON HALL CIR. REV. 39 (2016)"
+   },
+   {
+    "id": "cv5",
+    "title": "Recent Case",
+    "cite": "130 HARV. L. REV. 793 (2016)"
+   },
+   {
+    "id": "cv6",
+    "title": "The Supreme Court's Clean-Power Power Grab",
+    "cite": "Lisa Heinzerling, 28 GEO. ENVTL. L. REV. 425 (2016)"
+   }
+  ]
+ },
+ {
+  "key": "quotes",
+  "group": "Recognition",
+  "title": "Quotes",
+  "items": [
+   {
+    "id": "qt1",
+    "title": "W.Va. AG demands EPA help for steel, coal",
+    "cite": "GREENWIRE (April 28, 2018)"
+   },
+   {
+    "id": "qt2",
+    "title": "Federal appeals court upholds judge’s lowest possible sentence",
+    "cite": "THE PLAIN DEALER (June 29, 2016)"
+   },
+   {
+    "id": "qt3",
+    "title": "6th Cir. Says Judge Can Poll Jury on Sentencing Guidelines",
+    "cite": "LAW360 (June 29, 2016)"
+   }
+  ]
+ },
+ {
+  "key": "television",
+  "group": "Recognition",
+  "title": "Television Appearances",
+  "items": [
+   {
+    "id": "tv1",
+    "title": "National Constitution Center Review of Supreme Court Oral Argument in McGirt v. Oklahoma",
+    "cite": "C-SPAN (May 11, 2020)"
+   }
+  ]
+ },
+ {
+  "key": "podcasts",
+  "group": "Recognition",
+  "title": "Podcast Productions",
+  "items": [
+   {
+    "id": "pd1",
+    "title": "Lawrence Goldstone — Birdmen: The Wright Brothers, Glenn Curtiss, and the Battle to Control the Skies",
+    "cite": "NEW BOOKS IN LAW (May 18, 2014)"
+   },
+   {
+    "id": "pd2",
+    "title": "Jay Wexler — The Odd Clauses: Understanding the Constitution Through Ten of Its Most Curious Provisions",
+    "cite": "NEW BOOKS IN LAW (Jan. 23, 2014)"
+   },
+   {
+    "id": "pd3",
+    "title": "Lisa Milot, with commentary by Paul Edelman and Jay Wexler — Illuminating Innumeracy",
+    "cite": "CASE W. RES. L. REV., BELOW THE LINE 63:3 (Apr. 8, 2013)"
+   },
+   {
+    "id": "pd4",
+    "title": "Carol Rice Andrews, with commentary by Monroe H. Freedman and W. Bradley Wendel — Ethical Limits on Civil Litigation Advocacy: A Historical Perspective",
+    "cite": "CASE W. RES. L. REV., BELOW THE LINE 63:2 (Jan. 7, 2013)"
+   },
+   {
+    "id": "pd5",
+    "title": "Clay Calvert, with commentary by Mark Tushnet and Steve Shiffrin — To Defer or Not to Defer? Deference and Its Differential Impact on First Amendment Rights",
+    "cite": "CASE W. RES. L. REV., BELOW THE LINE 63:1 (Nov. 5, 2012)"
+   },
+   {
+    "id": "pd6",
+    "title": "Daniel P. Tokaji, with commentary by Rick Hasen and Brad Smith — Baker, Bush, and Ballot Boards: The Federalization of Election Administration",
+    "cite": "CASE W. RES. L. REV., BELOW THE LINE 62:4 (Oct. 1, 2012)"
+   }
+  ]
+ },
+ {
+  "key": "honors",
+  "group": "Recognition",
+  "title": "Honors",
+  "items": [
+   {
+    "id": "hn1",
+    "title": "Dean’s Scholar",
+    "cite": "Full Tuition Merit Scholarship"
+   },
+   {
+    "id": "hn2",
+    "title": "Stanley I. and Hope S. Adelstein Environmental Law Award",
+    "cite": "Best Paper on Environmental Law (2013)"
+   },
+   {
+    "id": "hn3",
+    "title": "Stanley I. and Hope S. Adelstein Environmental Law Award",
+    "cite": "Third-Best Paper on Environmental Law (2012)"
+   },
+   {
+    "id": "hn4",
+    "title": "Sidney H. Moss Award",
+    "cite": "Highest Grade in Evidence"
+   },
+   {
+    "id": "hn5",
+    "title": "Five CALI Excellence for the Future Awards for Highest Grades",
+    "cite": "Federal Courts, Evidence, Secured Transactions, Sales, and Strategic Representation of Clients"
+   }
+  ]
+ },
+ {
+  "key": "research",
+  "group": "Back matter",
+  "title": "Research Interests",
+  "items": [
+   {
+    "id": "ri1",
+    "title": "Environmental Law"
+   },
+   {
+    "id": "ri2",
+    "title": "Federalism"
+   },
+   {
+    "id": "ri3",
+    "title": "Legal History"
+   },
+   {
+    "id": "ri4",
+    "title": "Taxation History"
+   }
+  ]
+ },
+ {
+  "key": "personal",
+  "group": "Back matter",
+  "title": "Personal Interests",
+  "items": [
+   {
+    "id": "pi1",
+    "title": "Cycling"
+   },
+   {
+    "id": "pi2",
+    "title": "Film"
+   },
+   {
+    "id": "pi3",
+    "title": "Cichlids"
+   },
+   {
+    "id": "pi4",
+    "title": "Sporting Clays"
+   }
+  ]
+ },
+ {
+  "key": "gsb",
+  "group": "Back matter",
+  "title": "Greenbrier Street Brief",
+  "items": [
+   {
+    "id": "gn01",
+    "title": "Invest in Ourselves: Paying for the Last 20 Miles",
+    "cite": "GREENBRIER STREET BRIEF (Nov. 16, 2026)",
+    "date": "Nov. 16, 2026",
+    "url": "https://greenbrierstreetbrief.substack.com/p/invest-in-ourselves-paying-for-the"
+   },
+   {
+    "id": "gn02",
+    "title": "Who Gets Disarmed in West Virginia",
+    "cite": "GREENBRIER STREET BRIEF (Nov. 14, 2026)",
+    "date": "Nov. 14, 2026",
+    "url": "https://greenbrierstreetbrief.substack.com/p/who-gets-disarmed-in-west-virginia"
+   },
+   {
+    "id": "gn03",
+    "title": "The Half I Skipped",
+    "cite": "GREENBRIER STREET BRIEF (Nov. 12, 2026)",
+    "date": "Nov. 12, 2026",
+    "url": "https://greenbrierstreetbrief.substack.com/p/the-half-i-skipped"
+   },
+   {
+    "id": "gn04",
+    "title": "A Shipping Law You’ve Never Heard Of Raises Your Costs",
+    "cite": "GREENBRIER STREET BRIEF (Nov. 10, 2026)",
+    "date": "Nov. 10, 2026",
+    "url": "https://greenbrierstreetbrief.substack.com/p/a-shipping-law-youve-never-heard"
+   },
+   {
+    "id": "gn05",
+    "title": "Three Years, If You Want Them",
+    "cite": "GREENBRIER STREET BRIEF (Nov. 7, 2026)",
+    "date": "Nov. 7, 2026",
+    "url": "https://greenbrierstreetbrief.substack.com/p/three-years-if-you-want-them"
+   },
+   {
+    "id": "gn06",
+    "title": "The General Who Told",
+    "cite": "GREENBRIER STREET BRIEF (Nov. 5, 2026)",
+    "date": "Nov. 5, 2026",
+    "url": "https://greenbrierstreetbrief.substack.com/p/the-general-who-told"
+   },
+   {
+    "id": "gn07",
+    "title": "The Seventeenth State, Eventually",
+    "cite": "GREENBRIER STREET BRIEF (Nov. 3, 2026)",
+    "date": "Nov. 3, 2026",
+    "url": "https://greenbrierstreetbrief.substack.com/p/the-seventeenth-state-eventually"
+   },
+   {
+    "id": "gn08",
+    "title": "Unstack the Deck",
+    "cite": "GREENBRIER STREET BRIEF (Oct. 31, 2026)",
+    "date": "Oct. 31, 2026",
+    "url": "https://greenbrierstreetbrief.substack.com/p/unstack-the-deck"
+   },
+   {
+    "id": "gn09",
+    "title": "I Have Never Been to Kenya",
+    "cite": "GREENBRIER STREET BRIEF (Oct. 29, 2026)",
+    "date": "Oct. 29, 2026",
+    "url": "https://greenbrierstreetbrief.substack.com/p/i-have-never-been-to-kenya"
+   },
+   {
+    "id": "gs01",
+    "title": "Sign This and You Can Go Home",
+    "cite": "GREENBRIER STREET BRIEF (Oct. 27, 2026)",
+    "date": "Oct. 27, 2026",
+    "url": "https://greenbrierstreetbrief.substack.com/p/sign-this-and-you-can-go-home"
+   },
+   {
+    "id": "gs02",
+    "title": "Walk, Don’t Run",
+    "cite": "GREENBRIER STREET BRIEF (Oct. 24, 2026)",
+    "date": "Oct. 24, 2026",
+    "url": "https://greenbrierstreetbrief.substack.com/p/walk-dont-run"
+   },
+   {
+    "id": "gs03",
+    "title": "“Secession in Favor of the Constitution”",
+    "cite": "GREENBRIER STREET BRIEF (Oct. 21, 2026)",
+    "date": "Oct. 21, 2026",
+    "url": "https://greenbrierstreetbrief.substack.com/p/secession-in-favor-of-the-constitution"
+   },
+   {
+    "id": "gs04",
+    "title": "“Go for a Walk With Him”",
+    "cite": "GREENBRIER STREET BRIEF (Oct. 20, 2026)",
+    "date": "Oct. 20, 2026",
+    "url": "https://greenbrierstreetbrief.substack.com/p/go-for-a-walk-with-him"
+   },
+   {
+    "id": "gs05",
+    "title": "Moneyball for the Mountain State",
+    "cite": "GREENBRIER STREET BRIEF (Oct. 17, 2026)",
+    "date": "Oct. 17, 2026",
+    "url": "https://greenbrierstreetbrief.substack.com/p/moneyball-for-the-mountain-state"
+   },
+   {
+    "id": "gs06",
+    "title": "The Judge Booker T. Washington Picked",
+    "cite": "GREENBRIER STREET BRIEF (Oct. 15, 2026)",
+    "date": "Oct. 15, 2026",
+    "url": "https://greenbrierstreetbrief.substack.com/p/the-judge-booker-t-washington-picked"
+   },
+   {
+    "id": "gs07",
+    "title": "The Marijuana Meeting: What Nixon Said After His Own Drug Policy Commission Disagreed",
+    "cite": "GREENBRIER STREET BRIEF (Oct. 13, 2026)",
+    "date": "Oct. 13, 2026",
+    "url": "https://greenbrierstreetbrief.substack.com/p/the-marijuana-meeting-what-nixon"
+   },
+   {
+    "id": "gs08",
+    "title": "The Twenty-Dollar Jury",
+    "cite": "GREENBRIER STREET BRIEF (Oct. 10, 2026)",
+    "date": "Oct. 10, 2026",
+    "url": "https://greenbrierstreetbrief.substack.com/p/the-twenty-dollar-jury"
+   },
+   {
+    "id": "gs09",
+    "title": "How Big Could West Virginia Tourism Get?",
+    "cite": "GREENBRIER STREET BRIEF (Oct. 3, 2026)",
+    "date": "Oct. 3, 2026",
+    "url": "https://greenbrierstreetbrief.substack.com/p/how-big-could-west-virginia-tourism"
+   },
+   {
+    "id": "gs10",
+    "title": "Let’s Count the Words We Give Students to Read",
+    "cite": "GREENBRIER STREET BRIEF (Sept. 26, 2026)",
+    "date": "Sept. 26, 2026",
+    "url": "https://greenbrierstreetbrief.substack.com/p/lets-count-the-words-we-give-students"
+   },
+   {
+    "id": "gs11",
+    "title": "Permission to Work",
+    "cite": "GREENBRIER STREET BRIEF (Sept. 19, 2026)",
+    "date": "Sept. 19, 2026",
+    "url": "https://greenbrierstreetbrief.substack.com/p/permission-to-work"
+   },
+   {
+    "id": "gs12",
+    "title": "The Clock That Existed Only in the Booth",
+    "cite": "GREENBRIER STREET BRIEF (Sept. 12, 2026)",
+    "date": "Sept. 12, 2026",
+    "url": "https://greenbrierstreetbrief.substack.com/p/the-clock-that-existed-only-in-the"
+   }
+  ]
+ }
+]
