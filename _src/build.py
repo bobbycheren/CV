@@ -338,6 +338,13 @@ def matter_html(m):
                             "href": href, "section": CUR["section"], "matter": m, "links": others})
         else:
             plain.append(f'<li id="{d}"><span class="t">{esc(title)}</span>, <span class="c">{cite_h}</span></li>')
+    if k == "ap05":
+        cards.append('<li class="card" id="oa-collins"><a class="cover" href="collins-oral-argument/">'
+                     '<img src="../assets/covers/oa-collins.webp" alt="Play the oral argument in United States v. Collins, Sixth Circuit, April 28, 2016" '
+                     'width="320" height="414" loading="lazy" decoding="async"></a><span class="cap">'
+                     '<a class="t" href="collins-oral-argument/">Oral Argument (audio)</a>'
+                     '<span class="c">Argued April 28, 2016. My argument begins at 12:48.</span>'
+                     '<span class="links"><a class="lk ext" href="collins-oral-argument/">Listen</a></span></span></li>')
     body = ""
     if cards:
         body += '<ul class="grid">' + "".join(cards) + "</ul>"
@@ -518,15 +525,16 @@ collins_desc = ("Audio of the oral argument in United States v. Collins, Nos. 15
 collins_ld = {"@context": "https://schema.org", "@type": "AudioObject",
               "name": "United States v. Collins, oral argument (6th Cir. Apr. 28, 2016)",
               "description": collins_desc, "contentUrl": BASE + AUDIO_COLLINS, "encodingFormat": "audio/mpeg",
-              "duration": "PT31M17S", "hasPart": {"@type": "Clip", "name": "Argument of Robert D. Cheren", "startOffset": 768, "url": BASE + "filings/collins-oral-argument/"}, "uploadDate": "2026-12-15", "inLanguage": "en",
+              "duration": "PT31M17S", "thumbnailUrl": BASE + "assets/covers/oa-collins.webp", "hasPart": {"@type": "Clip", "name": "Argument of Robert D. Cheren", "startOffset": 768, "url": BASE + "filings/collins-oral-argument/"}, "uploadDate": "2026-12-15", "inLanguage": "en",
               "url": BASE + "filings/collins-oral-argument/",
               "creator": {"@type": "Organization", "name": "United States Court of Appeals for the Sixth Circuit"},
               "contributor": {"@type": "Person", "name": NAME, "url": BASE}}
 collins_body = f"""<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> › <a href="../">Matters &amp; Briefs</a> › <a href="../#ap05"><i>United States v. Collins</i></a></nav>
 <article class="listen">
+<div class="hero"><img class="tile" src="../../assets/covers/oa-collins.webp" alt="" width="320" height="414"><div>
 <h1><i>United States v. Collins</i>: Oral Argument</h1>
 <p class="c">United States Court of Appeals for the Sixth Circuit, Nos. 15-3263/15-3309. Argued April 28, 2016, before Judges Guy, Batchelder and Cook. Decided June 29, 2016, 828 F.3d 386.</p>
-<p>My argument begins at 12:48, and the player starts there.</p>
+<p>My argument begins at 12:48, and the player starts there.</p></div></div>
 <audio id="oa" controls preload="metadata" src="../../{AUDIO_COLLINS}#t=768">Your browser cannot play this recording. <a href="../../{AUDIO_COLLINS}">Download the MP3.</a></audio>
 <p class="seek"><button type="button" data-t="768">Play from my argument (12:48)</button> <button type="button" data-t="0">Play from the beginning</button></p>
 <script>(function(){{var a=document.getElementById("oa"),S=768;a.addEventListener("loadedmetadata",function(){{if(a.currentTime<1)a.currentTime=S;}},{{once:true}});document.querySelectorAll(".seek button").forEach(function(b){{b.addEventListener("click",function(){{a.currentTime=+b.dataset.t;a.play();}});}});}})();</script>
@@ -536,7 +544,7 @@ collins_body = f"""<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">
 <p>Analyzed in <a href="{_hlr}">Recent Case, <i>United States v. Collins</i>, 130 Harv. L. Rev. 793 (2016)</a>.</p>
 <p class="small">Recording made by the Sixth Circuit.</p>
 </article>"""
-page("filings/collins-oral-argument/", "United States v. Collins: Oral Argument", collins_desc, collins_body,
+page("filings/collins-oral-argument/", "United States v. Collins: Oral Argument", collins_desc, collins_body, image=BASE + "assets/covers/oa-collins.webp",
      extra_head='<script type="application/ld+json">' + json.dumps(collins_ld, ensure_ascii=False) + "</script>\n",
      crumbs=[("Home", BASE), ("Matters & Briefs", BASE + "filings/"), ("United States v. Collins", BASE + "filings/#ap05"),
              ("Oral argument", BASE + "filings/collins-oral-argument/")])
