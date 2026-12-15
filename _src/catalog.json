@@ -99,6 +99,15 @@
   "iso": "2017-03-24"
  },
  {
+  "key": "br07",
+  "title": "Petition for Writ of Certiorari",
+  "cite": "United States Supreme Court, American Municipal Power, Inc. v. EPA (Mar. 2017)",
+  "section": "scotus",
+  "pdf": "pdf/briefs/2017-03-23-american-municipal-power-v-epa-cert-petition.pdf",
+  "genre": "Brief",
+  "iso": "2017-03-23"
+ },
+ {
   "key": "br10",
   "title": "Brief of Industry Intervenor-Respondents",
   "cite": "United States Court of Appeals for the D.C. Circuit, Sierra Club v. EPA (Nov. 2016)",
