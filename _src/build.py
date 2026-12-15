@@ -405,7 +405,7 @@ page("", NAME + ", Lawyer in Charleston, West Virginia",
 # ---------- About ----------
 about = f"""<h1>About</h1>
 <section class="bio">{bio}</section>
-"""
+""" + "".join(f'<section class="bio"><h2>{s["heading"]}</h2><p>{s["html"]}</p></section>' for s in ex.get("about_more", []))
 page("about/", "About",
      "About Robert D. (Bobby) Cheren, a lawyer in Charleston, West Virginia.",
      about, person_ld(), og_type="profile")
