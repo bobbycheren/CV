@@ -59,7 +59,7 @@ Before law school, I taught high school mathematics and computer science in Clev
 - [Opening Brief of Non-State Petitioners](https://bobbycheren.com/documents/2017-02-03-north-dakota-v-epa-opening/): Brief, United States Court of Appeals for the D.C. Circuit, North Dakota v. EPA (Oct. 2016). PDF: https://bobbycheren.com/pdf/briefs/2017-02-03-north-dakota-v-epa-opening.pdf
 - [Reply Brief of Non-State Petitioners](https://bobbycheren.com/documents/2017-02-03-north-dakota-v-epa-reply/): Brief, United States Court of Appeals for the D.C. Circuit, North Dakota v. EPA (Jan. 2017). PDF: https://bobbycheren.com/pdf/briefs/2017-02-03-north-dakota-v-epa-reply.pdf
 - [American Municipal Power, Inc.’s Petition for Rehearing or Rehearing En Banc](https://bobbycheren.com/documents/2016-09-12-us-sugar-v-epa-rehearing-petition/): Brief, United States Court of Appeals for the D.C. Circuit, U.S. Sugar Corp. v. EPA (Sept. 2016). PDF: https://bobbycheren.com/pdf/briefs/2016-09-12-us-sugar-v-epa-rehearing-petition.pdf
-- [Argument for Appellee](https://bobbycheren.com/documents/2016-06-29-us-v-collins-sixth-circuit-opinion/): Court decision, United States Court of Appeals for the Sixth Circuit, United States v. Collins (April 2016). PDF: https://bobbycheren.com/pdf/outcomes/2016-06-29-us-v-collins-sixth-circuit-opinion.pdf
+- [Opinion and Judgment](https://bobbycheren.com/documents/2016-06-29-us-v-collins-sixth-circuit-opinion/): Court decision, United States Court of Appeals for the Sixth Circuit, United States v. Collins, 828 F.3d 386 (June 29, 2016). PDF: https://bobbycheren.com/pdf/outcomes/2016-06-29-us-v-collins-sixth-circuit-opinion.pdf
 - [Reply Brief of Petitioners on Core Legal Issues](https://bobbycheren.com/documents/2016-04-15-west-virginia-v-epa-reply-core-legal-issues/): Brief, United States Court of Appeals for the D.C. Circuit, West Virginia v. EPA (April 2016). PDF: https://bobbycheren.com/pdf/briefs/2016-04-15-west-virginia-v-epa-reply-core-legal-issues.pdf
 - [Reply Brief of Petitioners on Procedural and Record-Based Issues](https://bobbycheren.com/documents/2016-04-15-west-virginia-v-epa-reply-procedural-record-issues/): Brief, United States Court of Appeals for the D.C. Circuit, West Virginia v. EPA (April 2016). PDF: https://bobbycheren.com/pdf/briefs/2016-04-15-west-virginia-v-epa-reply-procedural-record-issues.pdf
 - [Opening Brief of Petitioners on Core Legal Issues](https://bobbycheren.com/documents/2016-02-19-west-virginia-v-epa-opening-core-legal-issues/): Brief, United States Court of Appeals for the D.C. Circuit, West Virginia v. EPA (Feb. 2016). PDF: https://bobbycheren.com/pdf/briefs/2016-02-19-west-virginia-v-epa-opening-core-legal-issues.pdf
@@ -25383,8 +25383,8 @@ the foregoing document by overnight mail to the following non-CM/ECF participant
 
 ---
 
-### Argument for Appellee
-Court decision, United States Court of Appeals for the Sixth Circuit, United States v. Collins (April 2016)
+### Opinion and Judgment
+Court decision, United States Court of Appeals for the Sixth Circuit, United States v. Collins, 828 F.3d 386 (June 29, 2016)
 PDF: https://bobbycheren.com/pdf/outcomes/2016-06-29-us-v-collins-sixth-circuit-opinion.pdf
 
 Case: 15-3263 Document: 28-1 Filed: 06/29/2016 Page: 1 (1 of 8)

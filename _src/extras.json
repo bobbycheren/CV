@@ -296,12 +296,6 @@
     "href": "../pdf/briefs/2014-06-18-in-re-murray-energy-extraordinary-writ.pdf"
    }
   ],
-  "oa1": [
-   {
-    "label": "Opinion (PDF)",
-    "href": "../pdf/outcomes/2016-06-29-us-v-collins-sixth-circuit-opinion.pdf"
-   }
-  ],
   "am05": [
    {
     "label": "Read (PDF)",
@@ -450,7 +444,6 @@
   ],
   "ap05": [
    "br22",
-   "oa1",
    {
     "key": "doc-collins-opinion",
     "title": "Opinion and Judgment",
