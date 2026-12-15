@@ -379,6 +379,7 @@ home = f"""
 <p class="kicker">Watch</p>
 <h2 class="fh"><a href="{ex['contact']['youtube']}">On YouTube</a></h2>
 <p>{esc(ex['yt_blurb'])}</p>
+{''.join('<p>'+esc(t)+'</p>' for t in ex.get('yt_more',[]))}
 <p class="cta"><a class="button ghost" href="{ex['contact']['youtube']}">Watch on YouTube</a></p>
 </section>
 <p class="social">{social_html()}</p>
