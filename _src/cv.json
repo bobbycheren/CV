@@ -280,6 +280,12 @@
   "title": "Trial Practice",
   "items": [
    {
+    "id": "tr00",
+    "title": "Fitzig v. Department of Homeland Security",
+    "cite": "MSPB No. DC-1221-20-0502-B-3",
+    "desc": "Counsel for appellant in an individual right of action appeal concerning the Secret Service polygraph program. At a four-day hearing, conducted the principal direct and cross-examinations for appellant. Led preparation of the closing argument brief."
+   },
+   {
     "id": "tr01",
     "title": "Westmoreland Mining LLC v. Montana Department of Environmental Quality",
     "cite": "No. 19-32 (Rosebud County Montana)",
