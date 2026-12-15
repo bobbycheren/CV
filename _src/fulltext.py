@@ -93,6 +93,10 @@ def _candidates(text):
             arabic.append(int(m.group(1)))
         elif len(l) <= 6 and ROMAN.match(l):
             roman.append(l)
+    for l in lines[:3] + lines[-3:]:
+        m = re.match(r"^\d{1,3}\s+[A-Z][A-Z .’'&]{4,}\s(\d{1,4})$", l)
+        if m:
+            return [int(m.group(1))] * 3, roman
     for l in lines[:3]:
         m = re.match(r"^\d{4}\]\s.*?\s(\d{1,4})$", l) or re.match(r"^(\d{1,4})\s+\S.*\[Vol\.", l)
         if m:

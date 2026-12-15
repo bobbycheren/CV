@@ -295,6 +295,29 @@ def run(g):
                 tail = ["", f"Continued in part {k + 1}: {BASE}{fulltext.md_name(slug, k + 1)}"]
             open(os.path.join(ROOT, fulltext.md_name(slug, k)), "w").write("\n".join(head + md + tail).rstrip() + "\n")
 
+    # ---- check: every hosted PDF has complete text, within fetcher limits ----
+    problems = []
+    for rel_pdf, info in FT.items():
+        if not any(d["pdf"] == rel_pdf for d in docs):
+            problems.append(f"{rel_pdf}: hosted but not listed on any page, so it has no text page")
+            continue
+        covered = sorted(n for part in info["parts"] for n in part)
+        if covered != list(range(1, info["quality"]["pages"] + 1)):
+            problems.append(f"{rel_pdf}: text parts do not cover every page")
+        for k in range(1, len(info["parts"]) + 1):
+            fp = os.path.join(ROOT, fulltext.md_name(info["slug"], k))
+            if not os.path.exists(fp):
+                problems.append(f"{rel_pdf}: missing {fulltext.md_name(info['slug'], k)}")
+            elif len(open(fp).read()) > 100000:
+                problems.append(f"{rel_pdf}: part {k} is over 100,000 characters")
+        if info["quality"]["words"] < 100:
+            problems.append(f"{rel_pdf}: only {info['quality']['words']} words of text")
+        if info["quality"]["replacement_chars"]:
+            problems.append(f"{rel_pdf}: {info['quality']['replacement_chars']} unreadable characters")
+    print(f"full text check: {len(FT)} PDFs, {len(problems)} problems")
+    for p_ in problems:
+        print("  - " + p_)
+
     # ---- machine-readable index of every document ----
     def doc_record(d):
         info = d.get("ft")

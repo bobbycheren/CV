@@ -17,7 +17,7 @@ pages: "PDF page 1"
 
 _This text was extracted by machine from the PDF so that it can be read, searched and quoted. Page breaks follow the PDF, with the page number printed on each page where one could be read. Footnotes appear where they fall on each page. Tables, figures and some formatting may be lost; the PDF is the authoritative copy._
 
-## PDF page 1 (printed page 1)
+## PDF page 1 (printed page 492)
 
 A COMMENT ON ORIN KERR’S “A THEORY OF LAW”
 
@@ -39,6 +39,6 @@ Publisher, Volume 63, Case Western Reserve Law Review. Orin S. Kerr, A Theory of
 
 Id.
 
-3 This and every sentence except for the text accompanying notes 1 and 2 have no references and therefore require no citations.
+3 This and every sentence except for the text accompanying notes 1 and 2 have no references and therefore require no citations. 1
 
 2 JOURNAL OF LAW 492
