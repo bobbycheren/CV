@@ -217,6 +217,7 @@ def page(path, title, desc, body, extra_head="", og_type="website", image=None, 
 <p>{social_html()}</p>
 <p>{ex['contact']['place']} · <a href="mailto:{ex['contact']['email']}">{ex['contact']['email']}</a></p>
 <p class="small"><a href="{rel}documents/">Every document on this site</a></p>
+<p class="small disclaimer">Not admitted to practice in West Virginia.</p>
 </footer>
 <script src="{rel}assets/site.js" defer></script>
 </body>
@@ -254,8 +255,14 @@ def website_ld():
 
 
 def gsb_all():
-    return ([{"id": f"gx{n}", "title": t, "date": d, "cite": f"GREENBRIER STREET BRIEF ({d})", "url": u}
-             for n, (t, d, u) in enumerate(ex["gsb_new"])] + cv["gsb"]["items"])
+    items = ([{"id": f"gx{n}", "title": t, "date": d, "cite": f"GREENBRIER STREET BRIEF ({d})", "url": u}
+              for n, (t, d, u) in enumerate(ex["gsb_new"])] + cv["gsb"]["items"])
+    subs = ex.get("gsb_subtitles", {})
+    for i in items:
+        sub = subs.get(i["url"].rstrip("/").rsplit("/", 1)[-1])
+        if sub:
+            i["desc"] = sub
+    return items
 
 
 DOC_INDEX = {i["id"]: i for k in ("briefs", "argument", "depositions", "administrative") for i in cv.get(k, {"items": []})["items"]}
@@ -333,7 +340,8 @@ now = "\n".join(f"<li>{esc(t)}</li>" for t in ex["now"])
 sel = "\n".join(
     f'<li><a href="{esc(h)}">{esc(t)}</a><span class="d">{esc(d)}</span></li>' for t, d, h in ex["selected"])
 latest = gsb_all()[:5]
-latest_html = "\n".join(f'<li><a href="{esc(i["url"])}">{esc(i["title"])}</a> <span class="dt">{esc(i["date"])}</span></li>' for i in latest)
+latest_html = "\n".join(f'<li><a href="{esc(i["url"])}">{esc(i["title"])}</a> <span class="dt">{esc(i["date"])}</span>'
+                        + (f'<span class="d">{esc(i["desc"])}</span>' if i.get("desc") else "") + '</li>' for i in latest)
 home = f"""
 <h1 class="vh">Robert D. Cheren</h1>
 <section class="feature brief">
@@ -395,7 +403,7 @@ page("filings/", "Matters & Briefs",
 # ---------- Writing ----------
 pub_sec = grid_section("publications", "Scholarship", rest_title="Also published")
 gsb_items = gsb_all()
-gsb = "\n".join(item_html(i, show_desc=False) for i in gsb_items)
+gsb = "\n".join(item_html(i) for i in gsb_items)
 wr = f"""<h1>Writing</h1>
 {pub_sec}
 <section id="gsb"><h2>Greenbrier Street Brief</h2><p class="intro">{esc(ex['gsb_blurb'])} <a class="button small" href="{ex['contact']['substack']}">Subscribe</a> The full archive is at <a href="{ex['contact']['substack']}">greenbrierstreetbrief.substack.com</a>.</p><ul class="entries">{gsb}</ul></section>
@@ -410,6 +418,7 @@ page("writing/", "Writing",
      wr)
 
 # ---------- Recognition ----------
+cv["television"]["items"] = ex.get("tv_new", []) + cv["television"]["items"]
 rec = "<h1>Recognition</h1>" + "".join([
     section("honors"),
     section("citations", "Scholarship Cited", intro="Articles and books that cite my scholarship."),

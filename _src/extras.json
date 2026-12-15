@@ -48,9 +48,9 @@
    "filings/#sc6"
   ],
   [
-   "Recognizing the Shared Ownership of Subsurface Resource Pools (2013)",
-   "With Peter M. Gerhart, in the Case Western Reserve Law Review.",
-   "writing/#pb3"
+   "West Virginia v. EPA (2022)",
+   "The State’s successful petition for certiorari in the Clean Power Plan case.",
+   "filings/#sc1"
   ]
  ],
  "summaries": {
@@ -365,6 +365,18 @@
     "label": "The article",
     "href": "../writing/#pb2"
    }
+  ],
+  "tvj2": [
+   {
+    "label": "Watch on YouTube",
+    "href": "https://youtu.be/3QkD0jjPB_4"
+   }
+  ],
+  "tvj1": [
+   {
+    "label": "Clip on X",
+    "href": "https://x.com/RealAmVoice/status/2041649740664742084"
+   }
   ]
  },
  "gsb_blurb": "Essays on conservative laws, policies and court cases that help people on the bottom rung of the economic ladder, and on West Virginia history.",
@@ -500,5 +512,45 @@
   "am12": [
    "am12"
   ]
- }
+ },
+ "gsb_subtitles": {
+  "a-moments-notice": "West Virginia put two rifles on its seal in 1863. On April 19, our schools should tell children why.",
+  "the-sims-channel": "A lieutenant told Theodore Roosevelt the Navy could not shoot straight. Every leader needs a way to get that letter.",
+  "two-programs-one-important-mission": "A Morgantown nonprofit and a state jobs program work at opposite ends of the road from overdose to a paycheck.",
+  "conservatism-for-the-bottom-rung": "How and why our side should be judged by what we do for the least of us.",
+  "the-other-switch-in-time": "Another Roosevelt, another threat, another switch in time",
+  "nineteen-days-to-wheeling": "The Soviet spies were real. So was the damage done in the name of catching them.",
+  "invest-in-ourselves-paying-for-the": "Alabama bet its pension on golf. West Virginia can make a smaller, safer bet on the last 20 miles of the Parkersburg to Morgantown trail.",
+  "who-gets-disarmed-in-west-virginia": "In June the Supreme Court took apart the habitual-drunkard argument. Our Code still has a drunkard law of its own, and three other lines in the code deserve the same hard look.",
+  "the-half-i-skipped": "A supply-sider goes back to school on the other half of the drug fight.",
+  "a-shipping-law-youve-never-heard": "A 1920 law decides which boats may carry American goods between American places. It raises prices, it touches West Virginia’s rivers, Congress can repeal it, and our Legislature can ask it to.",
+  "three-years-if-you-want-them": "No West Virginia law requires a four-year degree. A short bill would find out which students could finish in three.",
+  "the-general-who-told": "Lieutenant General Nelson Miles, the water cure, and the best example of a whistleblower at the top",
+  "the-seventeenth-state-eventually": "A teleprompter slip, a 150-year-old paperwork problem and the Senate’s best joke of 1953",
+  "unstack-the-deck": "An environmental lawyer on why West Virginia needs Senator Capito’s permitting bill, compromises and all",
+  "i-have-never-been-to-kenya": "My mother has worked there since 2007. I asked a filmmaker to help us clip some videos for social media. He came back and said it should be a documentary.",
+  "sign-this-and-you-can-go-home": "Mario Evans was told he could go home if he signed. That was twenty-five years ago.",
+  "walk-dont-run": "The long way to Greenbrier Street, and the only way to get to Mason City",
+  "secession-in-favor-of-the-constitution": "West Virginia began with a meeting called on forty-eight hours’ notice. The people who built it argued hardest among themselves over one question: how to do it lawfully.",
+  "the-judge-booker-t-washington-picked": "Let’s take a look at a fascinating figure: A Confederate Army officer and Southern Democrat who became a lawyer and was appointed by Republican President Teddy Roosevelt as his first judge.",
+  "the-twenty-dollar-jury": "West Virginians have twice chosen to keep a six-person jury within reach of a twenty-dollar dispute. Widely available AI assistance tools may finally let them use it in many more cases.",
+  "how-big-could-west-virginia-tourism": "We can’t add waterfalls. We can add almost everything else and show the world the entire unique Appalachian experience only we can truly offer.",
+  "lets-count-the-words-we-give-students": "The least expensive meaningful reform available for West Virginia public schools is also the one thing nobody has measured: how much reading we actually ask of a child in a year.",
+  "permission-to-work": "West Virginia moved from 11th to 5th in the country on labor policy last year. One line on one page explains it, and the people who spent a decade blocking it were not who you would guess.",
+  "moneyball-for-the-mountain-state": "Billy Beane, Apple Grove, and the one deal West Virginia shouldn’t make",
+  "the-marijuana-meeting-what-nixon": "A new look at a 1972 Oval Office tape shows what happens when a President’s own experts give him an answer he doesn’t want.",
+  "the-clock-that-existed-only-in-the": "Almost every fact-finding deliberation in America happens behind a closed door. This one shouldn't be anymore."
+ },
+ "tv_new": [
+  {
+   "id": "tvj2",
+   "title": "Just the News, No Noise: Medicaid billing data and the psychoeducation code",
+   "cite": "REAL AMERICA’S VOICE (Nov. 5, 2026)"
+  },
+  {
+   "id": "tvj1",
+   "title": "Just the News, No Noise, with Scott Dexter: Minnesota daycare fraud",
+   "cite": "REAL AMERICA’S VOICE (Apr. 2026)"
+  }
+ ]
 }
