@@ -382,6 +382,15 @@ home = f"""
 {''.join('<p>'+esc(t)+'</p>' for t in ex.get('yt_more',[]))}
 <p class="cta"><a class="button ghost" href="{ex['contact']['youtube']}">Watch on YouTube</a></p>
 </section>
+<section class="feature oe">
+<svg class="oe-ladder" viewBox="0 0 48 64" aria-hidden="true"><rect x="8" y="2" width="5" height="60" rx="1.5" fill="#0a304e"/><rect x="35" y="2" width="5" height="60" rx="1.5" fill="#0a304e"/><rect x="11" y="9" width="26" height="4" rx="1" fill="#0a304e"/><rect x="11" y="21" width="26" height="4" rx="1" fill="#0a304e"/><rect x="11" y="33" width="26" height="4" rx="1" fill="#0a304e"/><rect x="11" y="49" width="26" height="6" rx="1" fill="#e0b84a"/></svg>
+<div>
+<p class="kicker">Build</p>
+<h2 class="fh"><a href="opportunity-engine/">Opportunity Engine</a></h2>
+<p>A free AI coach that helps you find a job, start a business or go back to school. Piloted in West Virginia, and in Kenya starting January 2027.</p>
+<p class="more"><a href="opportunity-engine/">What it is and how to install it</a></p>
+</div>
+</section>
 <p class="social">{social_html()}</p>
 <section><h2>Now</h2><ul class="plain">{now}</ul></section>
 <section><h2>Selected Work</h2><ul class="entries">{sel}</ul></section>
