@@ -415,7 +415,7 @@ exp = "".join([
     section("employment", "Positions", show_desc=False),
     section("education"),
     section("admissions", "Bar Admissions", show_desc=False),
-])  + '<p class="intro">My oversight work, legislation, policy and cases, with the briefs, comments and letters themselves, are on <a href="../filings/">Matters &amp; Briefs</a>.</p>'
+])  + '<p class="intro pointer">My oversight work, legislation, policy and cases, with the briefs, comments and letters themselves, are on <a href="../filings/">Matters &amp; Briefs</a>.</p>'
 page("experience/", "Experience",
      "Positions, education and bar admissions of Robert D. Cheren.",
      "<h1>Experience</h1>" + exp)
