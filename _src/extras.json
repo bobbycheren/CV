@@ -18,10 +18,10 @@
   "I am a lawyer in Charleston, West Virginia. I chair the West Virginia Health Care Authority, serve as Senior Counsel at Empower Oversight Whistleblowers &amp; Research, and serve as Chief Strategy Officer of Partners for Care, which runs computer and sewing schools in Kenya. I also publish the <a href=\"https://greenbrierstreetbrief.substack.com\">Greenbrier Street Brief</a>, my essays on West Virginia.",
   "Most of my career has been appellate and regulatory litigation. At Squire Patton Boggs and BakerHostetler, I represented coal companies, utilities and manufacturers in cases against federal regulators, and I helped win the Supreme Court’s 2016 stay of the Clean Power Plan. As a special assistant to Attorney General Patrick Morrisey, I worked on West Virginia’s certiorari petition in <i>West Virginia v. EPA</i> and wrote the State’s Right to Refuse law, W. Va. Code § 60A-5-509.",
   "Attorney General Morrisey had identified the national drug quota system as a root of the opioid crisis. I saw that a petition for review against that year’s quotas would put the question before a court, and I filed it for the State. The case led to a rulemaking that reformed the quota system, and Congress later wrote those reforms into law.",
-  "Before law school, I taught high school mathematics and computer science in Cleveland. I studied mathematics at Case Western Reserve University and earned my law degree there, magna cum laude, with membership in the Order of the Coif. My scholarship covers shared ownership of underground resources, environmental disputes between States, and the history of nuisance law."
+  "Before law school, I taught high school mathematics and computer science in Cleveland. I studied mathematics at Case Western Reserve University and earned my law degree there, magna cum laude, with membership in the Order of the Coif. My scholarship in law school covered shared ownership of underground resources, environmental disputes between States, and the history of nuisance law. The summer after law school, I followed with an article on local fracking bans and taxation."
  ],
  "now": [
-  "Chair, West Virginia Health Care Authority (appointed by Governor Patrick Morrisey, 2025)",
+  "Chair, West Virginia Health Care Authority",
   "Senior Counsel, Empower Oversight Whistleblowers & Research",
   "Chief Strategy Officer, Partners for Care",
   "Publisher, Greenbrier Street Brief"
@@ -94,42 +94,42 @@
  "links": {
   "pb1": [
    {
-    "label": "Article",
-    "href": "https://scholarlycommons.law.case.edu/caselrev/vol64/iss4/5"
+    "label": "PDF",
+    "href": "../pdf/articles/2014-cheren-fracking-bans-taxation-and-environmental-policy.pdf"
    },
    {
-    "label": "PDF",
-    "href": "https://scholarlycommons.law.case.edu/cgi/viewcontent.cgi?article=1158&context=caselrev"
+    "label": "Journal page",
+    "href": "https://scholarlycommons.law.case.edu/caselrev/vol64/iss4/5"
    }
   ],
   "pb2": [
    {
-    "label": "Article",
-    "href": "https://digitalcommons.pace.edu/pelr/vol31/iss1/2/"
+    "label": "PDF",
+    "href": "../pdf/articles/2014-cheren-environmental-controversies-between-two-or-more-states.pdf"
    },
    {
-    "label": "PDF",
-    "href": "https://digitalcommons.pace.edu/cgi/viewcontent.cgi?article=1738&context=pelr"
+    "label": "Journal page",
+    "href": "https://digitalcommons.pace.edu/pelr/vol31/iss1/2/"
    }
   ],
   "pb3": [
    {
-    "label": "Article",
-    "href": "https://scholarlycommons.law.case.edu/caselrev/vol63/iss4/6"
+    "label": "PDF",
+    "href": "../pdf/articles/2013-gerhart-cheren-shared-ownership-of-subsurface-resource-pools.pdf"
    },
    {
-    "label": "PDF",
-    "href": "https://scholarlycommons.law.case.edu/cgi/viewcontent.cgi?article=1224&context=caselrev"
+    "label": "Journal page",
+    "href": "https://scholarlycommons.law.case.edu/caselrev/vol63/iss4/6"
    }
   ],
   "pb5": [
    {
-    "label": "Note",
-    "href": "https://scholarlycommons.law.case.edu/caselrev/vol63/iss2/10"
+    "label": "PDF",
+    "href": "../pdf/articles/2012-cheren-tragic-parlor-pigs-and-comedic-rascally-rabbits.pdf"
    },
    {
-    "label": "PDF",
-    "href": "https://scholarlycommons.law.case.edu/cgi/viewcontent.cgi?article=1207&context=caselrev"
+    "label": "Journal page",
+    "href": "https://scholarlycommons.law.case.edu/caselrev/vol63/iss2/10"
    },
    {
     "label": "Legal History Blog",
