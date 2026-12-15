@@ -67,3 +67,5 @@ main p,main li span{text-wrap:pretty}
 .phone{max-width:17rem;margin:0 auto;width:100%}.screen{min-height:22rem}
 }
 @media print{.oe-copy button{display:none}}
+.oe-hero{margin:0 0 2rem}
+.oe-hero img{display:block;width:100%;height:auto;border-radius:8px}

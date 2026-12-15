@@ -444,7 +444,8 @@ oe_ld = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name
          "operatingSystem": "Web, iOS, Android", "isAccessibleForFree": True,
          "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
          "author": {"@type": "Person", "name": NAME, "url": BASE},
-         "sameAs": "https://github.com/bobbycheren/Opportunity-Engine"}
+         "sameAs": "https://github.com/bobbycheren/Opportunity-Engine",
+         "image": [BASE + "assets/opportunity-engine-card.png", BASE + "assets/oe/logo.png"]}
 page("opportunity-engine/", "Opportunity Engine", oe_desc, oe_body,
      extra_head='<link rel="stylesheet" href="../assets/opportunity-engine.css">\n<script type="application/ld+json">'
      + json.dumps(oe_ld, ensure_ascii=False) + "</script>\n", image=BASE + "assets/opportunity-engine-card.png")
