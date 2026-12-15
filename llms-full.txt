@@ -21,8 +21,8 @@ Before law school, I taught high school mathematics and computer science in Clev
 
 - [Home](https://bobbycheren.com/): the Greenbrier Street Brief, his videos, his current roles, and selected Supreme Court and appellate work
 - [About](https://bobbycheren.com/about/): biography
-- [Experience](https://bobbycheren.com/experience/): positions, education, bar admissions, legislation, public service
-- [Matters & Briefs](https://bobbycheren.com/filings/): his cases, what he did in each, and the filed briefs and comments
+- [Experience](https://bobbycheren.com/experience/): positions, education, bar admissions
+- [Matters & Briefs](https://bobbycheren.com/filings/): legislation and policy work, his cases, what he did in each, and the filed briefs and comments
 - [Writing](https://bobbycheren.com/writing/): law review articles, Greenbrier Street Brief essays, articles, presentations
 - [Recognition](https://bobbycheren.com/recognition/): honors, citations to his scholarship, coverage, appearances
 - [Opportunity Engine](https://bobbycheren.com/opportunity-engine/): his free AI coach for finding a job, starting a business or going back to school; what it is built on, where it is being tested, and how to install it
@@ -189,15 +189,15 @@ Before law school, I taught high school mathematics and computer science in Clev
 
 - Right to Refuse Law; W. Va. Code § 60A-5-509 (S.B. 273, 2018). Conceived, drafted, and successfully lobbied for enactment of West Virginia Code §60A-5-509 giving doctors and pharmacists an enforceable right to refuse to prescribe narcotics.
 
-### Public Service and Policy
+### Policy
 
-- West Virginia Health Care Authority – Chair; Appointed by Governor Morrisey (2025). Appointed by Governor Patrick Morrisey. Chair the board that administers West Virginia’s certificate of need program.
 - Letter of six State Attorneys General to President Biden; (Jan. 27, 2021). Drafted Attorney General Morrisey’s letter, joined by the Attorneys General of Arkansas, Indiana, Mississippi, Montana, and Texas, setting out the limits on executive power and the individual constitutional rights that the States expected the new administration to respect.
 - Fentanyl portfolio, Office of the West Virginia Attorney General. Led the Attorney General’s fentanyl work, including the push for federal treatment of fentanyl as a weapon of mass destruction.
 
 ### Briefs
 
 - Petition for Writ of Certiorari; United States Supreme Court, West Virginia v. EPA, No. 20-1530 (Apr. 2021)
+- Reply Brief for Petitioners; United States Supreme Court, West Virginia v. EPA, No. 20-1530 (Aug. 24, 2021)
 - Coal Industry Petitioners Opening Brief; United States Court of Appeals for the D.C. Circuit, Am. Lung Assn. v. EPA (Apr. 2020)
 - Amici Curiae Brief of Oklahoma District Attorneys, in Support of Respondent; United States Supreme Court, McGirt v. Oklahoma (March 2020)
 - Amicus Curiae Brief of Competitive Enterprise Institute, in Support of Petitioner; United States Supreme Court, Minerva Dairy v. Pfaff (April 2019)

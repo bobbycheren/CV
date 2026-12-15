@@ -242,8 +242,8 @@ def run(g):
           "## Pages", "",
           f"- [Home]({BASE}): the Greenbrier Street Brief, his videos, his current roles, and selected Supreme Court and appellate work",
           f"- [About]({BASE}about/): biography",
-          f"- [Experience]({BASE}experience/): positions, education, bar admissions, legislation, public service",
-          f"- [Matters & Briefs]({BASE}filings/): his cases, what he did in each, and the filed briefs and comments",
+          f"- [Experience]({BASE}experience/): positions, education, bar admissions",
+          f"- [Matters & Briefs]({BASE}filings/): legislation and policy work, his cases, what he did in each, and the filed briefs and comments",
           f"- [Writing]({BASE}writing/): law review articles, Greenbrier Street Brief essays, articles, presentations",
           f"- [Recognition]({BASE}recognition/): honors, citations to his scholarship, coverage, appearances",
           f"- [Opportunity Engine]({BASE}opportunity-engine/): his free AI coach for finding a job, starting a business or going back to school; "

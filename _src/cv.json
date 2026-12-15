@@ -467,14 +467,8 @@
  {
   "key": "publicservice",
   "group": "Experience",
-  "title": "Public Service and Policy",
+  "title": "Policy",
   "items": [
-   {
-    "id": "ps1",
-    "title": "West Virginia Health Care Authority – Chair",
-    "cite": "Appointed by Governor Morrisey (2025)",
-    "desc": "Appointed by Governor Patrick Morrisey. Chair the board that administers West Virginia’s certificate of need program."
-   },
    {
     "id": "ps2",
     "title": "Letter of six State Attorneys General to President Biden",
@@ -497,6 +491,11 @@
     "id": "br00b",
     "title": "Petition for Writ of Certiorari",
     "cite": "United States Supreme Court, West Virginia v. EPA, No. 20-1530 (Apr. 2021)"
+   },
+   {
+    "id": "br00c",
+    "title": "Reply Brief for Petitioners",
+    "cite": "United States Supreme Court, West Virginia v. EPA, No. 20-1530 (Aug. 24, 2021)"
    },
    {
     "id": "br01",

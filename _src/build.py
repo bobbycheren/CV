@@ -415,11 +415,9 @@ exp = "".join([
     section("employment", "Positions", show_desc=False),
     section("education"),
     section("admissions", "Bar Admissions", show_desc=False),
-    section("legislation"),
-    section("publicservice"),
-]) + '<p class="intro">My cases and filings, with the briefs themselves, are on <a href="../filings/">Matters &amp; Briefs</a>.</p>'
+])  + '<p class="intro">My cases and filings, with the briefs themselves, are on <a href="../filings/">Matters &amp; Briefs</a>.</p>'
 page("experience/", "Experience",
-     "Positions, education, bar admissions, legislation and public service of Robert D. Cheren.",
+     "Positions, education and bar admissions of Robert D. Cheren.",
      "<h1>Experience</h1>" + exp)
 
 # ---------- Filings ----------
@@ -430,6 +428,8 @@ fil = f"""<h1>Matters &amp; Briefs</h1>
 <label class="filter"><span>Filter</span><input type="search" id="q" placeholder="e.g. Supreme Court, EPA, 2016" autocomplete="off"></label>
 <p class="count" id="count" aria-live="polite"></p>
 """ + "".join([
+    section("legislation"),
+    section("publicservice", "Policy"),
     matter_section("scotus"),
     matter_section("writ"),
     matter_section("appellate"),

@@ -404,13 +404,24 @@
     "label": "Read at E&E News",
     "href": "https://www.eenews.net/articles/epic-battle-looms-as-epa-prepares-to-revive-air-toxics-rule/"
    }
+  ],
+  "br00c": [
+   {
+    "label": "Docket copy",
+    "href": "https://www.supremecourt.gov/DocketPDF/20/20-1530/188427/20210824150513324_20-1530%20Reply.pdf"
+   },
+   {
+    "label": "Supreme Court docket",
+    "href": "https://www.supremecourt.gov/docket/docketfiles/html/public/20-1530.html"
+   }
   ]
  },
  "gsb_blurb": "Essays on conservative laws, policies and court cases that help people on the bottom rung of the economic ladder, and on West Virginia history.",
  "yt_blurb": "Three things: Six Moments walks through Supreme Court oral arguments, briefs, and rulings. Then there are videos on flagship Greenbrier Street Brief articles on Saturdays. Finally, other breaking news, particularly when matters are relevant to West Virginians.",
  "matter_docs": {
   "sc1": [
-   "br00b"
+   "br00b",
+   "br00c"
   ],
   "sc2": [
    "br20",
