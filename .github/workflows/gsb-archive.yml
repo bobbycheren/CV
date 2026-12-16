@@ -1,13 +1,16 @@
 # Keeps the Greenbrier Street Brief archive on bobbycheren.com current.
-# Every two hours it asks Substack for new or edited posts, saves them in
-# _src/gsb/, rebuilds the site and commits the result. GitHub Pages then
-# publishes the commit. It can also be run by hand from the Actions tab.
+# Substack refuses requests from GitHub's servers, so the posts are read by a
+# free Cloudflare Worker ("gsb-feed", source in _src/worker/gsb-feed.js). Every
+# two hours it saves any new or edited post as _src/gsb/<slug>.json in this
+# repository. That push starts this workflow, which rebuilds the site and
+# commits the result for GitHub Pages to publish. It can also be run by hand
+# from the Actions tab, for example after importing a Substack export.
 name: Greenbrier Street Brief archive
 
 on:
-  # The schedule is off for now: Substack refuses requests from GitHub's servers (HTTP 403).
-  # schedule:
-  #   - cron: "23 */2 * * *"
+  push:
+    branches: [main]
+    paths: ["_src/gsb/**"]
   workflow_dispatch:
 
 permissions:
@@ -31,23 +34,20 @@ jobs:
       - name: Install PDF tools used by the build
         run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
 
-      - name: Fetch new and edited posts from Substack
-        run: python3 _src/gsb_archive.py
-
-      - name: Rebuild and commit if anything changed
+      - name: Rebuild and commit if the pages changed
         id: commit
         run: |
-          if git status --porcelain -- _src/gsb | grep -q .; then
-            python3 _src/build.py
-            git checkout -- _src/__pycache__/ 2>/dev/null || true
+          python3 _src/build.py
+          git checkout -- _src/__pycache__/ 2>/dev/null || true
+          if git status --porcelain -- . ':(exclude)_src/__pycache__' | grep -q .; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add -A && git reset -q -- _src/__pycache__ || true
-            git commit -m "Archive new or edited Greenbrier Street Brief posts"
+            git commit -m "Rebuild the site for new or edited Greenbrier Street Brief posts"
             for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 10; done
             echo "pushed=yes" >> "$GITHUB_OUTPUT"
           else
-            echo "No new or edited posts."
+            echo "The site is already current."
           fi
 
       - name: Ask GitHub Pages to publish
