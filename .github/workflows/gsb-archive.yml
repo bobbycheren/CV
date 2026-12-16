@@ -5,8 +5,9 @@
 name: Greenbrier Street Brief archive
 
 on:
-  schedule:
-    - cron: "23 */2 * * *"
+  # The schedule is off for now: Substack refuses requests from GitHub's servers (HTTP 403).
+  # schedule:
+  #   - cron: "23 */2 * * *"
   workflow_dispatch:
 
 permissions:
