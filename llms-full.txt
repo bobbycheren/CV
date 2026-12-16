@@ -61,11 +61,16 @@ The transcript covers his argument, from 12:48 to 26:09 of the recording. The re
 
 ## Scholarship
 
+- [The Relationships We Have No Words For](https://bobbycheren.com/documents/2026-11-cheren-the-relationships-we-have-no-words-for/): Paper, Self-published (Nov. 2026). PDF: https://bobbycheren.com/pdf/papers/2026-11-cheren-the-relationships-we-have-no-words-for.pdf. Full text: https://bobbycheren.com/text/2026-11-cheren-the-relationships-we-have-no-words-for.md
 - [Fracking Bans, Taxation, and Environmental Policy](https://bobbycheren.com/documents/2014-cheren-fracking-bans-taxation-and-environmental-policy/): Law review article, 64 Case W. Res. L. Rev. 1483 (2014). PDF: https://bobbycheren.com/pdf/articles/2014-cheren-fracking-bans-taxation-and-environmental-policy.pdf. Full text: https://bobbycheren.com/text/2014-cheren-fracking-bans-taxation-and-environmental-policy.md
 - [Environmental Controversies “Between Two or More States”](https://bobbycheren.com/documents/2014-cheren-environmental-controversies-between-two-or-more-states/): Law review article, 31 Pace Envtl L. Rev. 105 (2014). PDF: https://bobbycheren.com/pdf/articles/2014-cheren-environmental-controversies-between-two-or-more-states.pdf. Full text: https://bobbycheren.com/text/2014-cheren-environmental-controversies-between-two-or-more-states.md (4 parts)
 - [Recognizing the Shared Ownership of Subsurface Resource Pools](https://bobbycheren.com/documents/2013-gerhart-cheren-shared-ownership-of-subsurface-resource-pools/): Law review article, 63 Case W. Res. L. Rev. 1041 (2013) (with Peter M. Gerhart). PDF: https://bobbycheren.com/pdf/articles/2013-gerhart-cheren-shared-ownership-of-subsurface-resource-pools.pdf. Full text: https://bobbycheren.com/text/2013-gerhart-cheren-shared-ownership-of-subsurface-resource-pools.md (3 parts)
 - [Comment, An Alternative Citation Policy](https://bobbycheren.com/documents/2012-cheren-an-alternative-citation-policy/): Law review article, 2 Journal of Law 492 (2012). PDF: https://bobbycheren.com/pdf/articles/2012-cheren-an-alternative-citation-policy.pdf. Full text: https://bobbycheren.com/text/2012-cheren-an-alternative-citation-policy.md
 - [Note, Tragic Parlor Pigs and Comedic Rascally Rabbits: Why Common Law Nuisance Exceptions Refute Coase’s Economic Analysis of the Law](https://bobbycheren.com/documents/2012-cheren-tragic-parlor-pigs-and-comedic-rascally-rabbits/): Law review article, 63 Case W. Res. L. Rev. 555 (2012). PDF: https://bobbycheren.com/pdf/articles/2012-cheren-tragic-parlor-pigs-and-comedic-rascally-rabbits.pdf. Full text: https://bobbycheren.com/text/2012-cheren-tragic-parlor-pigs-and-comedic-rascally-rabbits.md (2 parts)
+
+## Resources
+
+- [BAAJA for West Virginians](https://bobbycheren.com/documents/2026-11-19-cheren-baaja-for-west-virginians/): Guide, Greenbrier Street Brief (Nov. 2026). PDF: https://bobbycheren.com/pdf/resources/2026-11-19-cheren-baaja-for-west-virginians.pdf. Full text: https://bobbycheren.com/text/2026-11-19-cheren-baaja-for-west-virginians.md
 
 ## Policy
 
@@ -287,6 +292,7 @@ The transcript covers his argument, from 12:48 to 26:09 of the recording. The re
 
 ### Publications
 
+- The Relationships We Have No Words For; Self-published (Nov. 2026)
 - Fracking Bans, Taxation, and Environmental Policy; 64 Case W. Res. L. Rev. 1483 (2014)
 - Environmental Controversies “Between Two or More States”; 31 Pace Envtl L. Rev. 105 (2014)
 - Recognizing the Shared Ownership of Subsurface Resource Pools; 63 Case W. Res. L. Rev. 1041 (2013) (with Peter M. Gerhart)
@@ -416,6 +422,7 @@ The complete text of every document is in the Markdown files below, one line per
 
 ### Scholarship (law review articles and comments)
 
+- The Relationships We Have No Words For, Self-published (Nov. 2026): https://bobbycheren.com/text/2026-11-cheren-the-relationships-we-have-no-words-for.md
 - Fracking Bans, Taxation, and Environmental Policy, 64 Case W. Res. L. Rev. 1483 (2014): https://bobbycheren.com/text/2014-cheren-fracking-bans-taxation-and-environmental-policy.md
 - Environmental Controversies “Between Two or More States”, 31 Pace Envtl L. Rev. 105 (2014), part 1 of 4: https://bobbycheren.com/text/2014-cheren-environmental-controversies-between-two-or-more-states.md
 - Environmental Controversies “Between Two or More States”, 31 Pace Envtl L. Rev. 105 (2014), part 2 of 4: https://bobbycheren.com/text/2014-cheren-environmental-controversies-between-two-or-more-states-2.md
@@ -496,6 +503,7 @@ The complete text of every document is in the Markdown files below, one line per
 
 ### Regulatory comments, letters and policy
 
+- BAAJA for West Virginians, Greenbrier Street Brief (Nov. 2026): https://bobbycheren.com/text/2026-11-19-cheren-baaja-for-west-virginians.md
 - Letter of Six State Attorneys General to President Biden, January 27, 2021: https://bobbycheren.com/text/2021-01-27-letter-to-president-biden.md
 - Controlled Substances Quotas, 83 Fed. Reg. 17,329 (2018), Docket No. DEA-480: https://bobbycheren.com/text/2018-05-04-dea-quotas-comment.md
 - Modernizing the FCC Form 477 Data Program, WC Docket No. 11-10 (FCC 2017): https://bobbycheren.com/text/2017-10-06-fcc-form-477-comment.md

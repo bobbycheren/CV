@@ -1,5 +1,23 @@
 [
  {
+  "key": "rs1",
+  "title": "BAAJA for West Virginians",
+  "cite": "Greenbrier Street Brief (Nov. 2026)",
+  "section": "resources",
+  "pdf": "pdf/resources/2026-11-19-cheren-baaja-for-west-virginians.pdf",
+  "genre": "Guide",
+  "iso": "2026-11-19"
+ },
+ {
+  "key": "pb6",
+  "title": "The Relationships We Have No Words For",
+  "cite": "Self-published (Nov. 2026)",
+  "section": "publications",
+  "pdf": "pdf/papers/2026-11-cheren-the-relationships-we-have-no-words-for.pdf",
+  "genre": "Paper",
+  "iso": "2026-11"
+ },
+ {
   "key": "br00c",
   "title": "Reply Brief for Petitioners",
   "cite": "United States Supreme Court, West Virginia v. EPA, No. 20-1530 (Aug. 24, 2021)",

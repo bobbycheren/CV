@@ -61,7 +61,9 @@
   "pb2": "Received the 2013 Stanley I. and Hope S. Adelstein Environmental Law Award for Best Paper on Environmental Law. The article explains how the Supreme Court resolves environmental disputes between States, and argues that the Clean Air Act displaces common law suits against individual polluters while leaving suits between States intact.",
   "pb3": "Argues that oil, gas and groundwater beneath neighboring tracts form shared pools, and that surface owners should hold them as tenants in common. Written with Peter M. Gerhart.",
   "pb5": "Uses two early English nuisance cases, Hamlyn v. More and Boulston v. Hardy, to argue that Coase’s economic account of nuisance law leaves out sympathy and misreads capacity.",
-  "pb4": "A one-page comment on Orin Kerr’s “A Theory of Law,” setting out the Case Western Reserve Law Review’s policy, which I developed, of requiring a citation for every reference rather than for every claim."
+  "pb4": "A one-page comment on Orin Kerr’s “A Theory of Law,” setting out the Case Western Reserve Law Review’s policy, which I developed, of requiring a citation for every reference rather than for every claim.",
+  "pb6": "Finishes my 2008 senior capstone in mathematics. It counts every yes-or-no relationship among three things, finds 80, and shows that English has single words for almost none of them. It argues that the levers policy needs most can hide in relationships no single factor reveals, that AI has not solved the problem, and that small, reversible experiments in the States are how we find them.",
+  "rs1": "A section-by-section guide to Senator Capito’s permitting reform bill, the Bipartisan American Affordability and Jobs Act of 2026, as passed by the United States Senate on November 19, 2026, with what each section means for West Virginia."
  },
  "gsb_new": [
   [
@@ -445,6 +447,18 @@
     "label": "Full issue",
     "href": "https://greenbag.org/journaloflaw/0%20JoL/2-3/JoL2-3.pdf"
    }
+  ],
+  "pb6": [
+   {
+    "label": "PDF",
+    "href": "../pdf/papers/2026-11-cheren-the-relationships-we-have-no-words-for.pdf"
+   }
+  ],
+  "rs1": [
+   {
+    "label": "PDF",
+    "href": "../pdf/resources/2026-11-19-cheren-baaja-for-west-virginians.pdf"
+   }
   ]
  },
  "gsb_blurb": "Essays on conservative laws, policies and court cases that help people on the bottom rung of the economic ladder, and on West Virginia history.",
@@ -697,6 +711,13 @@
    "duration": "PT46S",
    "caption_html": "The video for my Greenbrier Street Brief essay <a href=\"https://greenbrierstreetbrief.substack.com/p/a-moments-notice\">A Moment’s Notice</a>.",
    "desc": "Robert D. (Bobby) Cheren on Firearms Appreciation Day, the video for his Greenbrier Street Brief essay “A Moment’s Notice.”"
+  }
+ ],
+ "resources": [
+  {
+   "id": "rs1",
+   "title": "BAAJA for West Virginians",
+   "cite": "Greenbrier Street Brief (Nov. 2026)"
   }
  ]
 }

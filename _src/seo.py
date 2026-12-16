@@ -24,6 +24,8 @@ GENRES = {
     "hearings": "Hearing transcript",
     "articles": "Law review article",
     "letters": "Letter",
+    "papers": "Paper",
+    "resources": "Guide",
 }
 AI_BOTS = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-User", "Claude-SearchBot",
            "anthropic-ai", "PerplexityBot", "Perplexity-User", "Google-Extended", "Applebot-Extended",
@@ -62,11 +64,11 @@ def run(g):
     sections = {"scotus": "Supreme Court", "writ": "Extraordinary Writs", "appellate": "Appellate Practice",
                 "trial": "Trial Practice", "administrative": "Administrative Practice and Comments",
                 "publications": "Scholarship", "whistleblower": "Whistleblower and Oversight Practice",
-                "legislation": "Legislation", "publicservice": "Policy"}
+                "legislation": "Legislation", "publicservice": "Policy", "resources": "Resources"}
 
     COLL = {"publications": "scholarship", "scotus": "litigation", "writ": "litigation", "appellate": "litigation",
             "trial": "litigation", "administrative": "comments-and-policy", "legislation": "comments-and-policy",
-            "publicservice": "comments-and-policy", "whistleblower": "comments-and-policy"}
+            "publicservice": "comments-and-policy", "whistleblower": "comments-and-policy", "resources": "comments-and-policy"}
     COLL_TITLE = {"scholarship": "Scholarship (law review articles and comments)",
                   "litigation": "Litigation (briefs, petitions, motions, transcripts and court decisions)",
                   "comments-and-policy": "Regulatory comments, letters and policy"}
@@ -94,7 +96,7 @@ def run(g):
     docs.sort(key=lambda d: d["iso"], reverse=True)
 
     def back_link(d):
-        if d["section"] == "publications":
+        if d["section"] in ("publications", "resources"):
             return "writing/#" + d["key"], "Writing"
         return "filings/#" + d["matter"]["id"], "Matters & Briefs"
 
@@ -107,7 +109,7 @@ def run(g):
             common["datePublished"] = d["iso"]
         if d["key"] in COVERS:
             common["image"] = BASE + "assets/covers/" + d["key"] + ".webp"
-        if d["genre"] == "Law review article":
+        if d["genre"] in ("Law review article", "Paper"):
             authors = [person]
             if "Gerhart" in d.get("cite", ""):
                 authors = [{"@type": "Person", "name": "Peter M. Gerhart"}, person]
@@ -115,7 +117,7 @@ def run(g):
                            "citation": plain(d["cite"]), "abstract": d.get("summary", "")})
             return common
         common.update({"@type": "DigitalDocument", "genre": d["genre"], "description": plain(d["cite"])})
-        if d["genre"] in ("Brief", "Regulatory comment"):
+        if d["genre"] in ("Brief", "Regulatory comment", "Guide"):
             common["author"] = person
         m = d.get("matter")
         if m:
@@ -140,7 +142,7 @@ def run(g):
         return out
 
     def stated_authors(d):
-        if d["genre"] != "Law review article":
+        if d["genre"] not in ("Law review article", "Paper", "Guide"):
             return None
         return ["Peter M. Gerhart", NAME] if "Gerhart" in d.get("cite", "") else [NAME]
 
@@ -185,7 +187,7 @@ def run(g):
 </div></div>
 </article>"""
         extra = ""
-        if d["genre"] == "Law review article":
+        if d["genre"] in ("Law review article", "Paper"):
             cm = re.match(r"(\d+) (.+?) (\d+) \((\d{4})\)", d["cite"])
             tags = [("citation_title", d["title"]), ("citation_publication_date", d["iso"][:4]),
                     ("citation_pdf_url", BASE + d["pdf"])]
@@ -200,7 +202,7 @@ def run(g):
             extra = "".join(f'<meta name="{k}" content="{esc(v)}">\n' for k, v in tags)
         extra += '<script type="application/ld+json">' + json.dumps(doc_ld(d), ensure_ascii=False) + "</script>\n"
         desc = f'{d["genre"]}: {d["title"]}, {plain(d["cite"])}. Filed copy to read and download.'
-        if d["genre"] == "Law review article":
+        if d["genre"] in ("Law review article", "Paper", "Guide"):
             desc = f'{d["title"]}, {plain(d["cite"])}. ' + (d.get("summary") or "")
         page(path, d["title"], desc[:300], body, extra_head=extra,
              og_type="article", image=(BASE + "assets/covers/" + d["key"] + ".webp") if d["key"] in COVERS else None,
@@ -338,7 +340,7 @@ def run(g):
         groups.setdefault(d["section"], []).append(d)
     idx = ['<h1>Every Document</h1><p class="intro">Every brief, comment, letter, article and court record on this site, '
            'newest first within each group. Each title opens a page about the document; each PDF link opens the document itself.</p>']
-    for key in ("publications", "whistleblower", "legislation", "publicservice", "scotus", "writ", "appellate", "trial", "administrative"):
+    for key in ("publications", "resources", "whistleblower", "legislation", "publicservice", "scotus", "writ", "appellate", "trial", "administrative"):
         if key not in groups:
             continue
         idx.append(f'<section id="{key}"><h2>{esc(sections[key])}</h2><ul class="entries">')
@@ -441,7 +443,7 @@ def run(g):
         L += ["## Short-form video", ""]
         L += [f"- [{v['title']}]({BASE}{v['file']}): {v['desc']}" for v in vids]
         L += [""]
-    for key in ("publications", "whistleblower", "legislation", "publicservice", "scotus", "writ", "appellate", "trial", "administrative"):
+    for key in ("publications", "resources", "whistleblower", "legislation", "publicservice", "scotus", "writ", "appellate", "trial", "administrative"):
         if key not in groups:
             continue
         L += [f"## {sections[key]}", ""]

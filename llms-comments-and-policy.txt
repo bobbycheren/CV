@@ -2,6 +2,17 @@
 
 > Every document in this collection, with the full text of each as Markdown. Site guide: https://bobbycheren.com/llms.txt
 
+## BAAJA for West Virginians
+
+- Citation: Greenbrier Street Brief (Nov. 2026)
+- Type: Guide
+- Date: 2026-11-19
+- Authors: Robert D. Cheren
+- Summary: A section-by-section guide to Senator Capito’s permitting reform bill, the Bipartisan American Affordability and Jobs Act of 2026, as passed by the United States Senate on November 19, 2026, with what each section means for West Virginia.
+- Document page: https://bobbycheren.com/documents/2026-11-19-cheren-baaja-for-west-virginians/
+- PDF: https://bobbycheren.com/pdf/resources/2026-11-19-cheren-baaja-for-west-virginians.pdf
+- Full text (PDF pages 1-34): https://bobbycheren.com/text/2026-11-19-cheren-baaja-for-west-virginians.md
+
 ## Letter of Six State Attorneys General to President Biden
 
 - Citation: January 27, 2021

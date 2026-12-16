@@ -20,6 +20,8 @@ for d in cat:
     info = {"/Title": d["title"], "/Subject": f'{d["genre"]}: {cite}', "/Keywords": f'{d["genre"]}; {KW}'}
     if d["genre"] == "Law review article":
         info["/Author"] = "Peter M. Gerhart; Robert D. Cheren" if "Gerhart" in cite else "Robert D. Cheren"
+    elif d["genre"] in ("Paper", "Guide"):
+        info["/Author"] = "Robert D. Cheren"
     elif d["genre"] in ("Brief", "Regulatory comment"):
         info["/Author"] = "Robert D. Cheren, et al."
     tmp = path + ".tmp"

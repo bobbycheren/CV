@@ -96,7 +96,7 @@ def first_doc(key):
     return None
 
 
-def card_html(i, rel="../"):
+def card_html(i, rel="../", sec="publications"):
     """A clickable cover with its caption, for an entry that has a document."""
     k = i["id"]
     href = first_doc(k)
@@ -107,7 +107,7 @@ def card_html(i, rel="../"):
     more = ('<span class="links">' + " ".join(lk(l) for l in shown) + "</span>") if shown else ""
     summ = ex["summaries"].get(k)
     CATALOG.append({"key": k, "title": i.get("title", ""), "cite": i.get("cite", ""), "href": href,
-                    "section": "publications", "summary": summ or "", "links": others})
+                    "section": sec, "summary": summ or "", "links": others})
     summ_html = f'<span class="d">{esc(summ)}</span>' if summ else ""
     return (f'<li class="card" id="{esc(k)}"><a class="cover" href="{esc(href)}">'
             f'<img src="{rel}assets/covers/{k}.webp" alt="{esc(alt)}" width="320" height="414" loading="lazy" decoding="async"></a>'
@@ -489,9 +489,13 @@ page("filings/", "Matters & Briefs",
 pub_sec = grid_section("publications", "Scholarship", rest_title="Also published")
 gsb_items = gsb_all()
 gsb = "\n".join(item_html(i) for i in gsb_items)
+res_items = ex.get("resources", [])
+res_sec = ('<section id="resources"><h2>Resources</h2><ul class="grid">'
+           + "\n".join(card_html(i, sec="resources") for i in res_items) + "</ul></section>") if res_items else ""
 wr = f"""<h1>Writing</h1>
 {pub_sec}
 <section id="gsb"><h2>Greenbrier Street Brief</h2><p class="intro">{esc(ex['gsb_blurb'])} {esc(ex['gsb_audience'])} The full archive is at <a href="{ex['contact']['substack']}">greenbrierstreetbrief.substack.com</a>.</p><ul class="entries">{gsb}</ul></section>
+{res_sec}
 """ + "".join([
     section("articles"),
     section("presentations"),
@@ -499,7 +503,7 @@ wr = f"""<h1>Writing</h1>
     ('<section id="research"><h2>Research Interests</h2><p class="interests">' + " · ".join(f'<span id="{esc(i["id"])}">{esc(i["title"])}</span>' for i in cv["research"]["items"]) + "</p></section>") if cv.get("research") else "",
 ])
 page("writing/", "Writing",
-     "Law review articles, essays from the Greenbrier Street Brief, articles and presentations by Robert D. Cheren.",
+     "Law review articles and papers, essays from the Greenbrier Street Brief, guides, articles and presentations by Robert D. Cheren.",
      wr)
 
 # ---------- Recognition ----------

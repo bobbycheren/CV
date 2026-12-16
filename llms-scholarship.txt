@@ -2,6 +2,17 @@
 
 > Every document in this collection, with the full text of each as Markdown. Site guide: https://bobbycheren.com/llms.txt
 
+## The Relationships We Have No Words For
+
+- Citation: Self-published (Nov. 2026)
+- Type: Paper
+- Date: 2026-11
+- Authors: Robert D. Cheren
+- Summary: Finishes my 2008 senior capstone in mathematics. It counts every yes-or-no relationship among three things, finds 80, and shows that English has single words for almost none of them. It argues that the levers policy needs most can hide in relationships no single factor reveals, that AI has not solved the problem, and that small, reversible experiments in the States are how we find them.
+- Document page: https://bobbycheren.com/documents/2026-11-cheren-the-relationships-we-have-no-words-for/
+- PDF: https://bobbycheren.com/pdf/papers/2026-11-cheren-the-relationships-we-have-no-words-for.pdf
+- Full text (PDF pages 1-17): https://bobbycheren.com/text/2026-11-cheren-the-relationships-we-have-no-words-for.md
+
 ## Fracking Bans, Taxation, and Environmental Policy
 
 - Citation: 64 Case W. Res. L. Rev. 1483 (2014)
