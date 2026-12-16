@@ -383,6 +383,12 @@ def run(g):
     for d in docs:
         for k in range(1, len(d["ft"]["parts"]) + 1) if d.get("ft") else []:
             sm.append(f"<url><loc>{BASE}{fulltext.part_url(d['slug'], k)}</loc><lastmod>{today}</lastmod></url>")
+    for r in [r for r in g.get("GSB_ARCH", []) if r.get("md")]:
+        sm.append(f"<url><loc>{BASE}writing/gsb/{r['slug']}/</loc><lastmod>{r['date']}</lastmod></url>")
+        sm.append(f"<url><loc>{BASE}text/gsb/{r['slug']}.md</loc><lastmod>{r['date']}</lastmod></url>")
+    if g.get("GSB_ARCH"):
+        sm.append(f"<url><loc>{BASE}writing/gsb/</loc><lastmod>{today}</lastmod></url>")
+        sm.append(f"<url><loc>{BASE}llms-gsb.txt</loc><lastmod>{today}</lastmod></url>")
     for f in ["llms.txt", "llms-full.txt", "documents.json"] + [f"llms-{c}.txt" for c in COLL_TITLE]:
         sm.append(f"<url><loc>{BASE}{f}</loc><lastmod>{today}</lastmod></url>")
     sm.append("</urlset>")
@@ -443,6 +449,17 @@ def run(g):
         L += ["## Short-form video", ""]
         L += [f"- [{v['title']}]({BASE}{v['file']}): {v['desc']}" for v in vids]
         L += [""]
+    GA = [r for r in g.get("GSB_ARCH", []) if r.get("md")]
+    if GA:
+        L += ["## Greenbrier Street Brief: full text of every free piece", "",
+              "His Substack newsletter on West Virginia policy. Each piece below has a full-text page on this site and a plain "
+              "Markdown copy; the Substack post is the original. New pieces are added automatically within a few hours of publication.", "",
+              f"- [llms-gsb.txt]({BASE}llms-gsb.txt): the complete text of every piece, newest first, in one file",
+              f"- [Archive page]({BASE}writing/gsb/): every piece with links", ""]
+        for r in GA:
+            sub = f" {r['subtitle']}" if r.get("subtitle") else ""
+            L.append(f"- [{r['title']}]({BASE}text/gsb/{r['slug']}.md) ({r['date']}).{sub} Original: {r['url']}")
+        L.append("")
     for key in ("publications", "resources", "whistleblower", "legislation", "publicservice", "scotus", "writ", "appellate", "trial", "administrative"):
         if key not in groups:
             continue
@@ -456,6 +473,18 @@ def run(g):
             L.append(f"- [{d['title']}]({BASE}documents/{d['slug']}/): {d['genre']}, {plain(d['cite'])}{when}. PDF: {BASE}{d['pdf']}{ftl}")
         L.append("")
     open(os.path.join(ROOT, "llms.txt"), "w").write("\n".join(L))
+
+    # ---- llms-gsb.txt: the full text of every free Greenbrier Street Brief piece ----
+    if GA:
+        GX = [f"# Greenbrier Street Brief: full text, by {NAME}", "",
+              f"> Every free piece {NAME} has published in the Greenbrier Street Brief ({ex['contact']['substack']}), newest first. "
+              "Each piece gives its date and the address of the Substack original, which is the authoritative copy.", ""]
+        for r in GA:
+            GX += ["", "---", "", f"## {r['title']}", ""]
+            if r.get("subtitle"):
+                GX += [f"*{r['subtitle']}*", ""]
+            GX += [f"Published {r['date']}. Original: {r['url']}", "", r["md"].strip(), ""]
+        open(os.path.join(ROOT, "llms-gsb.txt"), "w").write("\n".join(GX) + "\n")
 
     # ---- llms-full.txt: every CV entry, then the text of each document ----
     cv = g["cv"]

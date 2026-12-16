@@ -137,3 +137,16 @@ footer .small{font-size:.85rem}
 .vid video { display: block; width: 100%; aspect-ratio: 9 / 16; object-fit: cover; background: #0a304e; border-radius: 6px; box-shadow: 0 2px 10px rgba(10, 48, 78, .18); }
 .vid figcaption { font-size: .88rem; line-height: 1.4; margin-top: .5rem; }
 .vid figcaption b { display: block; font-weight: 600; }
+
+/* Greenbrier Street Brief full-text pages */
+.gsbpost h1 { margin-bottom: .3rem; }
+.gsbpost .dek { font-size: 1.15rem; font-style: italic; margin: 0 0 .6rem; }
+.gsbpost .byline { font-size: .9rem; color: #555; }
+.gsbpost .note { font-size: .85rem; color: #555; border-left: 3px solid #e0b84a; padding-left: .7rem; }
+.gsbpost .post { margin-top: 1.4rem; }
+.gsbpost .post img { max-width: 100%; height: auto; display: block; margin: 0 auto; }
+.gsbpost .post figure { margin: 1.4rem 0; }
+.gsbpost .post figcaption { font-size: .85rem; color: #555; text-align: center; margin-top: .4rem; }
+.gsbpost .post blockquote { margin: 1.2rem 0; padding-left: 1rem; border-left: 3px solid #0a304e; }
+.gsbpost .post .fn { font-size: .85rem; }
+.gsbpost .post .fn p { display: inline; }

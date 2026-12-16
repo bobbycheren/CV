@@ -187,13 +187,13 @@ def crumbs_ld(path, title, crumbs):
     return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + "</script>"
 
 
-def page(path, title, desc, body, extra_head="", og_type="website", image=None, crumbs=None, rel=None):
+def page(path, title, desc, body, extra_head="", og_type="website", image=None, crumbs=None, rel=None, canonical=None):
     depth = path.count("/")
     if rel is None:
         rel = "/" if path == "404.html" else "../" * depth
     nav = " ".join(
         f'<a href="{rel}{p}"{" aria-current=\"page\"" if p == path else ""}>{label}</a>' for p, label in NAV)
-    canonical = BASE + path
+    canonical = canonical or BASE + path
     full_title = title if path == "" else f"{title} · {NAME}"
     doc = f"""<!DOCTYPE html>
 <html lang="en">
@@ -275,15 +275,64 @@ def website_ld():
     return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + "</script>\n"
 
 
+# ---------- Greenbrier Street Brief archive (filled by _src/gsb_archive.py) ----------
+import gsb_render  # noqa: E402
+MONTHS = ["Jan.", "Feb.", "March", "April", "May", "June", "July", "Aug.", "Sept.", "Oct.", "Nov.", "Dec."]
+
+
+def ap_date(iso):
+    y, m, d = iso.split("-")
+    return f"{MONTHS[int(m) - 1]} {int(d)}, {y}"
+
+
+def gsb_slug(url):
+    return url.rstrip("/").rsplit("/", 1)[-1]
+
+
+GSB_ARCH = []
+_gdir = os.path.join(ROOT, "_src", "gsb")
+if os.path.isdir(_gdir):
+    for _f in sorted(os.listdir(_gdir)):
+        if _f.endswith(".json"):
+            _r = json.load(open(os.path.join(_gdir, _f)))
+            if _r.get("date"):
+                if _r.get("body_html"):
+                    _r["html"], _r["md"], _r["words"] = gsb_render.clean(_r["body_html"])
+                GSB_ARCH.append(_r)
+GSB_ARCH.sort(key=lambda r: (r["date"], r["slug"]), reverse=True)
+GSB_BY_SLUG = {r["slug"]: r for r in GSB_ARCH}
+
+
+def gsb_page(slug):
+    """Site path of an archived article's full-text page, or None."""
+    r = GSB_BY_SLUG.get(slug)
+    return f"writing/gsb/{slug}/" if r and r.get("html") else None
+
+
 def gsb_all():
     items = ([{"id": f"gx{n}", "title": t, "date": d, "cite": f"GREENBRIER STREET BRIEF ({d})", "url": u}
               for n, (t, d, u) in enumerate(ex["gsb_new"])] + cv["gsb"]["items"])
-    subs = ex.get("gsb_subtitles", {})
+    listed = {gsb_slug(i["url"]) for i in items}
+    extra = [r for r in GSB_ARCH if r["slug"] not in listed]  # posts the archive found that the list lacks
+    merged = []
     for i in items:
-        sub = subs.get(i["url"].rstrip("/").rsplit("/", 1)[-1])
+        r = GSB_BY_SLUG.get(gsb_slug(i["url"]))
+        while extra and r and extra[0]["date"] > r["date"]:
+            e = extra.pop(0)
+            merged.append({"id": "ga-" + e["slug"], "title": e["title"], "date": ap_date(e["date"]),
+                           "cite": f"GREENBRIER STREET BRIEF ({ap_date(e['date'])})", "url": e["url"]})
+        merged.append(i)
+    for e in extra:
+        merged.append({"id": "ga-" + e["slug"], "title": e["title"], "date": ap_date(e["date"]),
+                       "cite": f"GREENBRIER STREET BRIEF ({ap_date(e['date'])})", "url": e["url"]})
+    subs = ex.get("gsb_subtitles", {})
+    for i in merged:
+        sl = gsb_slug(i["url"])
+        sub = subs.get(sl) or (GSB_BY_SLUG.get(sl) or {}).get("subtitle")
         if sub:
             i["desc"] = sub
-    return items
+        i["fulltext"] = gsb_page(sl)
+    return merged
 
 
 DOC_INDEX = {i["id"]: i for k in ("briefs", "argument", "depositions", "administrative") for i in cv.get(k, {"items": []})["items"]}
@@ -488,13 +537,22 @@ page("filings/", "Matters & Briefs",
 # ---------- Writing ----------
 pub_sec = grid_section("publications", "Scholarship", rest_title="Also published")
 gsb_items = gsb_all()
-gsb = "\n".join(item_html(i) for i in gsb_items)
+def gsb_item_html(i):
+    h = item_html(i)
+    if i.get("fulltext"):
+        h = h[:-5] + '<span class="links">' + lk({"label": "Full text", "href": "../" + i["fulltext"]}) + "</span></li>"
+    return h
+
+
+gsb = "\n".join(gsb_item_html(i) for i in gsb_items)
+gsb_kept = sum(1 for r in GSB_ARCH if r.get("html"))
+gsb_kept_html = (f' I keep the full text of every free piece on this site too, in the <a href="gsb/">Brief archive</a>.' if gsb_kept else "")
 res_items = ex.get("resources", [])
 res_sec = ('<section id="resources"><h2>Resources</h2><ul class="grid">'
            + "\n".join(card_html(i, sec="resources") for i in res_items) + "</ul></section>") if res_items else ""
 wr = f"""<h1>Writing</h1>
 {pub_sec}
-<section id="gsb"><h2>Greenbrier Street Brief</h2><p class="intro">{esc(ex['gsb_blurb'])} {esc(ex['gsb_audience'])} The full archive is at <a href="{ex['contact']['substack']}">greenbrierstreetbrief.substack.com</a>.</p><ul class="entries">{gsb}</ul></section>
+<section id="gsb"><h2>Greenbrier Street Brief</h2><p class="intro">{esc(ex['gsb_blurb'])} {esc(ex['gsb_audience'])} The full archive is at <a href="{ex['contact']['substack']}">greenbrierstreetbrief.substack.com</a>.{gsb_kept_html}</p><ul class="entries">{gsb}</ul></section>
 {res_sec}
 """ + "".join([
     section("articles"),
@@ -505,6 +563,82 @@ wr = f"""<h1>Writing</h1>
 page("writing/", "Writing",
      "Law review articles and papers, essays from the Greenbrier Street Brief, guides, articles and presentations by Robert D. Cheren.",
      wr)
+
+# ---------- Greenbrier Street Brief full-text pages ----------
+GSB_NOTE = ("This is the full text of a piece I published in the Greenbrier Street Brief on Substack, kept here so that it can be read, "
+            "searched and quoted. The Substack post is the original, with its images and comments.")
+
+
+def gsb_md(r):
+    head = ["---", f"title: {json.dumps(r['title'], ensure_ascii=False)}"]
+    if r.get("subtitle"):
+        head.append(f"subtitle: {json.dumps(r['subtitle'], ensure_ascii=False)}")
+    head += [f"author: {NAME}", "publication: Greenbrier Street Brief", f"date: {r['date']}",
+             f"original: {r['url']}", f"page: {BASE}writing/gsb/{r['slug']}/", "---", "",
+             f"# {r['title']}", ""]
+    if r.get("subtitle"):
+        head += [f"*{r['subtitle']}*", ""]
+    head += [f"By {NAME} · {ap_date(r['date'])} · Original: {r['url']}", ""]
+    return "\n".join(head) + "\n" + r["md"]
+
+
+os.makedirs(os.path.join(ROOT, "text", "gsb"), exist_ok=True)
+for _f in os.listdir(os.path.join(ROOT, "text", "gsb")):
+    if _f.endswith(".md"):
+        os.remove(os.path.join(ROOT, "text", "gsb", _f))
+_gp = os.path.join(ROOT, "writing", "gsb")
+if os.path.isdir(_gp):
+    import shutil  # noqa: E402
+    for _d in os.listdir(_gp):
+        if os.path.isdir(os.path.join(_gp, _d)) and not gsb_page(_d):
+            shutil.rmtree(os.path.join(_gp, _d))
+for r in GSB_ARCH:
+    if not r.get("html"):
+        continue
+    path = f"writing/gsb/{r['slug']}/"
+    md_rel = f"text/gsb/{r['slug']}.md"
+    open(os.path.join(ROOT, md_rel), "w").write(gsb_md(r))
+    sub = f'<p class="dek">{esc(r["subtitle"])}</p>' if r.get("subtitle") else ""
+    body = f"""<article class="gsbpost">
+<p class="kicker"><a href="../">Greenbrier Street Brief</a></p>
+<h1>{esc(r['title'])}</h1>
+{sub}
+<p class="byline">{NAME} · <time datetime="{r['date']}">{ap_date(r['date'])}</time> · <a href="{esc(r['url'])}">Read it on Substack</a> · <a href="../../../{md_rel}">Markdown</a></p>
+<p class="note">{GSB_NOTE}</p>
+<div class="post">{r['html']}</div>
+<p class="more"><a href="{esc(r['url'])}">The original on Substack</a> · <a href="../">Every piece in the archive</a></p>
+</article>"""
+    ld = {"@context": "https://schema.org", "@type": "Article", "headline": r["title"], "datePublished": r["date"],
+          "author": {"@type": "Person", "name": NAME, "url": BASE},
+          "publisher": {"@type": "Organization", "name": "Greenbrier Street Brief", "url": ex["contact"]["substack"]},
+          "url": BASE + path, "mainEntityOfPage": r["url"], "isBasedOn": r["url"], "wordCount": r["words"],
+          "inLanguage": "en-US"}
+    if r.get("subtitle"):
+        ld["description"] = r["subtitle"]
+    extra = ('<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>\n"
+             f'<link rel="alternate" type="text/markdown" href="{BASE}{md_rel}">\n')
+    page(path, r["title"], (r.get("subtitle") or r["title"]) + " Full text of a Greenbrier Street Brief piece by Robert D. (Bobby) Cheren.",
+         body, extra_head=extra, og_type="article", canonical=r["url"],
+         crumbs=[("Home", BASE), ("Writing", BASE + "writing/"), ("Brief archive", BASE + "writing/gsb/"), (r["title"], BASE + path)])
+
+_kept = [r for r in GSB_ARCH if r.get("html")]
+if GSB_ARCH:
+    rows = []
+    for r in GSB_ARCH:
+        if r.get("html"):
+            rows.append(f'<li><a href="{r["slug"]}/">{esc(r["title"])}</a> <span class="dt">{esc(ap_date(r["date"]))}</span>'
+                        + (f'<span class="d">{esc(r["subtitle"])}</span>' if r.get("subtitle") else "")
+                        + f'<span class="links">{lk({"label": "Substack", "href": r["url"]})} {lk({"label": "Markdown", "href": "../../text/gsb/" + r["slug"] + ".md"})}</span></li>')
+        else:
+            rows.append(f'<li><a href="{esc(r["url"])}">{esc(r["title"])}</a> <span class="dt">{esc(ap_date(r["date"]))}</span>'
+                        '<span class="d">For paid subscribers; read it on Substack.</span></li>')
+    arch = (f'<h1>Greenbrier Street Brief Archive</h1><p class="intro">The full text of every free piece I have published in the '
+            f'Greenbrier Street Brief, newest first. Each page links to the original on <a href="{ex["contact"]["substack"]}">Substack</a>, '
+            f'and each has a plain Markdown copy for AI tools. New pieces are added automatically.</p><ul class="entries">'
+            + "\n".join(rows) + "</ul>")
+    page("writing/gsb/", "Greenbrier Street Brief Archive",
+         "The full text of every Greenbrier Street Brief piece by Robert D. (Bobby) Cheren, with links to the Substack originals.",
+         arch, crumbs=[("Home", BASE), ("Writing", BASE + "writing/"), ("Brief archive", BASE + "writing/gsb/")])
 
 # ---------- Recognition ----------
 cv["television"]["items"] = ex.get("tv_new", []) + cv["television"]["items"]
