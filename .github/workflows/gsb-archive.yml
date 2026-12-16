@@ -41,7 +41,7 @@ jobs:
             git checkout -- _src/__pycache__/ 2>/dev/null || true
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add -A -- . ':!_src/__pycache__'
+            git add -A && git reset -q -- _src/__pycache__ || true
             git commit -m "Archive new or edited Greenbrier Street Brief posts"
             for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 10; done
             echo "pushed=yes" >> "$GITHUB_OUTPUT"
