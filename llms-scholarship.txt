@@ -8,7 +8,7 @@
 - Type: Paper
 - Date: 2026-11
 - Authors: Robert D. Cheren
-- Summary: Finishes my 2008 senior capstone in mathematics. It counts every yes-or-no relationship among three things, finds 80, and shows that English has single words for almost none of them. It argues that the levers policy needs most can hide in relationships no single factor reveals, that AI has not solved the problem, and that small, reversible experiments in the States are how we find them.
+- Summary: The outcomes we most want to change, like jobs and incomes, depend on how many things combine, and our language wasn’t built to describe that. This paper revisits my 2008 senior capstone in mathematics. Among just three factors there are 80 possible relationships, and English has single words for just a handful of them. The levers policy needs most may hide there, and small, reversible experiments in the States are how we find them.
 - Document page: https://bobbycheren.com/documents/2026-11-cheren-the-relationships-we-have-no-words-for/
 - PDF: https://bobbycheren.com/pdf/papers/2026-11-cheren-the-relationships-we-have-no-words-for.pdf
 - Full text (PDF pages 1-17): https://bobbycheren.com/text/2026-11-cheren-the-relationships-we-have-no-words-for.md
