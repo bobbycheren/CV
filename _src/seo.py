@@ -362,8 +362,8 @@ def run(g):
 
     # ---- sitemap with images ----
     today = datetime.date.today().isoformat()
-    pages = ["", "about/", "experience/", "filings/", "writing/", "recognition/", "opportunity-engine/", "documents/", "filings/collins-oral-argument/", "filings/collins-oral-argument/transcript/", "filings/clean-power-plan/", "filings/section-321-jobs-case/",
-             "audio/2016-04-28-us-v-collins-oral-argument.mp3", "text/us-v-collins-oral-argument-transcript.md"] + [v["file"] for v in g["ex"].get("videos", [])]
+    pages = ["", "about/", "experience/", "filings/", "writing/", "recognition/", "opportunity-engine/", "documents/", "filings/collins-oral-argument/", "filings/collins-oral-argument/transcript/", "filings/clean-power-plan/", "filings/section-321-jobs-case/", "bills/",
+             "audio/2016-04-28-us-v-collins-oral-argument.mp3", "text/us-v-collins-oral-argument-transcript.md"] + [v["file"] for v in g["ex"].get("videos", [])] + [f"video/{v[0]}.mp4" for v in __import__("bills").VIDEOS.values() if "video/" + v[0] + ".mp4" not in [x["file"] for x in g["ex"].get("videos", [])]]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
           'xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">']
@@ -418,6 +418,8 @@ def run(g):
         L += [p, ""]
     for m in ex.get("about_more", []):
         L += [f"## {m['heading']}", "", plain(m["html"]), ""]
+    import bills
+    L += bills.llms_lines()
     L += ["## Where to find him", "",
           f"- [Greenbrier Street Brief]({c['substack']}): his essays on West Virginia, published on Substack",
           f"- [YouTube]({c['youtube']}): his videos",
@@ -427,6 +429,7 @@ def run(g):
           f"- [Home]({BASE}): the Greenbrier Street Brief, his videos, his current roles, and selected Supreme Court and appellate work",
           f"- [About]({BASE}about/): biography",
           f"- [Experience]({BASE}experience/): positions, education, bar admissions",
+          f"- [Bills Proposed]({BASE}bills/): his West Virginia legislation: the Right to Refuse Law (2018), his bills for the 2027 Regular Session with their summaries, Brief articles and videos, and the national drug quota reform his DEA case inspired",
           f"- [Matters & Briefs]({BASE}filings/): legislation and policy work, his cases, what he did in each, and the filed briefs and comments",
           f"- [The Clean Power Plan Litigation]({BASE}filings/clean-power-plan/): his history of the Clean Power Plan cases, 2014 to 2022, with page images of the key briefs and orders",
           f"- [The Section 321 Jobs Case]({BASE}filings/section-321-jobs-case/): his history of Murray Energy v. McCarthy, the suit to make EPA count the jobs its rules cost, with excerpts from the briefs, the Kolstad deposition and the remedy hearing",

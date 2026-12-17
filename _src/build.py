@@ -531,7 +531,7 @@ fil = f"""<h1>Matters &amp; Briefs</h1>
 <p class="count" id="count" aria-live="polite"></p>
 """ + "".join([
     matter_section("whistleblower"),
-    matter_section("legislation"),
+    matter_section("legislation", intro='The Right to Refuse Law and my bills for the 2027 session, each with its Greenbrier Street Brief article, are on <a href="../bills/">Bills Proposed</a>.'),
     matter_section("publicservice", "Policy"),
     matter_section("scotus"),
     matter_section("writ"),
@@ -809,6 +809,16 @@ for hist in (cpp, jobs):
          f'<meta property="article:modified_time" content="{datetime.date.today().isoformat()}">\n'
          f'<meta property="article:author" content="{BASE}about/">\n<meta name="author" content="{NAME}">\n',
          crumbs=[("Home", BASE), ("Matters & Briefs", BASE + "filings/"), (hist.TITLE, BASE + hist.PATH)])
+
+import bills  # noqa: E402
+page(bills.PATH, bills.TITLE, bills.DESC, bills.body("../"), og_type="article", image=BASE + bills.IMAGE,
+     extra_head=bills.STYLE + '<script type="application/ld+json">' + json.dumps(bills.ld(), ensure_ascii=False) + "</script>\n"
+     f'<meta property="article:published_time" content="{bills.PUBLISHED}">\n'
+     f'<meta property="article:modified_time" content="{datetime.date.today().isoformat()}">\n'
+     f'<meta property="article:author" content="{BASE}about/">\n'
+     '<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n'
+     '<meta property="og:image:alt" content="Bills Proposed: West Virginia legislation, with a still of Bobby Cheren and State Senator Lance Wheeler from the Firearms Appreciation Day video">\n',
+     crumbs=[("Home", BASE), (bills.TITLE, BASE + bills.PATH)])
 
 page("404.html", "Page not found", "That page does not exist.",
      '<h1>Page not found</h1><p>That page does not exist. <a href="/">Go to the home page.</a></p>')

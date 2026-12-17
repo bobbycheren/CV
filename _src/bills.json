@@ -1,0 +1,53 @@
+{
+ "agenda_version": "Version of Nov. 8, 2026",
+ "bills": [
+  {
+   "section": "Open Government & Accountability",
+   "title": "Study Public Service Commission Staffing",
+   "summary": "Ratepayers are only as protected as the regulators reviewing utility rate cases. Utilities earn a guaranteed return on capital, which rewards gold-plated projects, and the Commission’s staff faces teams of utility lawyers and consultants in every major case. Before adding positions or rearranging offices, the Legislature should know what the problem actually is. This bill calls for a study of whether the Commission’s staff needs more resources, a different structure, or both to scrutinize utility spending and press for investments that would lower bills over time.",
+   "gsb": "more-cops-on-the-beat"
+  },
+  {
+   "section": "Privacy & Liberty",
+   "title": "Protect Self-Represented Litigants’ AI Case Preparation",
+   "summary": "Thousands of West Virginians go to magistrate court without a lawyer, and AI tools can now help them organize facts, understand procedure, and prepare their cases. A lawyer’s preparation is protected from the other side; a self-represented person’s conversations with an AI tool are not. This bill extends work-product protection to the AI conversations a self-represented party uses to prepare their own case, so the other side cannot demand them in discovery. It levels the playing field for people who can’t afford counsel.",
+   "gsb": "the-twenty-dollar-jury"
+  },
+  {
+   "section": "Privacy & Liberty",
+   "title": "Designate Firearms Appreciation Day",
+   "summary": "Firearms are woven into West Virginia’s history, its hunting and sporting traditions, and the right to self-defense our state constitution guarantees. This bill designates an annual Firearms Appreciation Day to recognize that heritage and the responsible gun owners, hunters, and sportsmen who carry it forward.",
+   "gsb": "a-moments-notice"
+  },
+  {
+   "section": "Privacy & Liberty",
+   "title": "Repeal Unjustified State Firearms Prohibitors",
+   "summary": "West Virginia law bars some people from possessing firearms in circumstances that go beyond federal law and have no clear public safety justification. This legislation repeals state-law prohibitors that disarm otherwise law-abiding West Virginians, restoring their constitutional rights while leaving in place the prohibitions that protect the public.",
+   "gsb": "who-gets-disarmed-in-west-virginia"
+  },
+  {
+   "section": "Education & Families",
+   "title": "Count the Words: Measure Assigned Reading",
+   "summary": "Students become strong readers by reading a lot, yet no one in West Virginia measures how much reading students are actually assigned. This bill directs the Department of Education to measure the words of assigned reading a typical student receives each year, by grade and subject, and then to set a reading-volume expectation in the state standards, met across all subjects rather than English class alone. It costs little, and it gives parents and policymakers a number they can hold schools to.",
+   "gsb": "lets-count-the-words-we-give-students"
+  },
+  {
+   "section": "Education & Families",
+   "title": "Study Three-Year Bachelor’s Degrees",
+   "summary": "Four years is the custom for a bachelor’s degree, not a law of nature. Many students arrive with college credit already earned, and some would gladly carry a heavier load to start working a year sooner and skip a year of tuition and living costs. Today a bachelor’s degree means 120 credit hours. This bill requires West Virginia’s public colleges and universities to study offering 90-credit-hour bachelor’s degrees that can be finished in three years, and to report what it would take to offer them. The idea is voluntary: students who want the faster path get the choice, and nothing changes for those who don’t.",
+   "gsb": "three-years-if-you-want-them"
+  },
+  {
+   "section": "Jobs & Communities",
+   "title": "Complete the Parkersburg–Morgantown Rail-Trail",
+   "summary": "A continuous trail from Parkersburg to Morgantown would link mid-sized cities through the small towns of north-central West Virginia, a region that has seen too little investment. This bill directs the state to plan, complete, and fund that connection, joining existing trails such as the North Bend Rail Trail into a single destination route that brings visitors, spending, and new business to the towns along the way.",
+   "gsb": "invest-in-ourselves-paying-for-the"
+  },
+  {
+   "section": "Resolutions",
+   "title": "Call on Congress to Repeal the Jones Act",
+   "summary": "The Jones Act’s century-old restrictions on shipping between American ports drive up the cost of moving goods, including the energy West Virginia produces. This resolution calls on Congress and our congressional delegation to repeal it.",
+   "gsb": "a-shipping-law-youve-never-heard"
+  }
+ ]
+}
