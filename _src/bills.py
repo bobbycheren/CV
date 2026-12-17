@@ -153,7 +153,7 @@ def ld():
         videos.append({"@type": "VideoObject", "name": label,
                        "description": f"{label}: a short video by {NAME} for his Greenbrier Street Brief article."
                        + (" " + cap if cap else ""),
-                       "thumbnailUrl": BASE + f"assets/covers/video-{key}.webp", "contentUrl": BASE + f"video/{key}.mp4",
+                       "thumbnailUrl": BASE + f"assets/covers/video-{key}.webp", "contentUrl": BASE + f"video/{key}.mp4", "embedUrl": BASE + PATH + "#" + slug,
                        "uploadDate": posted, "duration": dur, "author": author})
     return {"@context": "https://schema.org", "@type": "WebPage", "@id": BASE + PATH, "url": BASE + PATH,
             "name": TITLE, "headline": TITLE, "description": DESC, "image": BASE + IMAGE,
