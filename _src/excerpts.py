@@ -32,9 +32,13 @@ def find(ws, phrase):
             return [ws[seq[s + k][0]] for k in range(len(target))]
     raise SystemExit(f"phrase not found on page: {phrase!r}")
 
-def render(x):
+def render(x, outdir="cpp"):
     pdf = os.path.join(ROOT, x["pdf"])
     ws, pw, ph = words(pdf, x["page"])
+    if x.get("margin"):
+        # Transcript line numbers sit in the left margin; drop them so a phrase
+        # that wraps from one numbered line to the next still matches.
+        ws = [w for w in ws if not (w[2] < x["margin"] and w[4].isdigit())]
     hits = [w for p in x["highlight"] for w in find(ws, p)]
     with tempfile.TemporaryDirectory() as d:
         # MuPDF substitutes a serif face for briefs whose fonts are not embedded,
@@ -58,12 +62,17 @@ def render(x):
         top = max(0, (min(ys) - x.get("above", 60)) * sy)
         bot = min(img.height, (max(ys) + x.get("below", 60)) * sy)
         img = img.crop((int(pw * 0.06 * sx), int(top), int(img.width - pw * 0.06 * sx), int(bot)))
-    out = os.path.join(ROOT, "assets", "cpp", x["key"] + ".webp")
+    out = os.path.join(ROOT, "assets", outdir, x["key"] + ".webp")
     img.save(out, "WEBP", quality=82)
     return out, img.size
 
 if __name__ == "__main__":
     sys.path.insert(0, os.path.dirname(__file__))
-    from cpp import EXCERPTS
-    for x in EXCERPTS:
-        print(*render(x))
+    import cpp, jobs
+    which = sys.argv[1:] or ["cpp", "jobs"]
+    for mod, d in ((cpp, "cpp"), (jobs, "jobs")):
+        if d not in which:
+            continue
+        os.makedirs(os.path.join(ROOT, "assets", d), exist_ok=True)
+        for x in mod.EXCERPTS:
+            print(*render(x, d))

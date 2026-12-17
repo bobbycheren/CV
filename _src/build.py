@@ -349,6 +349,7 @@ def doc_card(key, title, cite_h, href, extra_links=(), rel="../"):
 
 
 import cpp
+import jobs
 
 
 def matter_html(m):
@@ -364,8 +365,9 @@ def matter_html(m):
     elif note:
         desc += (f'<p class="md analyzed">{esc(note["before"])}<a href="{esc(note["url"])}">'
                  f'{note["title_html"]}, {esc(note["cite"])}</a>{esc(note["after"])}{note.get("extra_html", "")}</p>')
-    if k in cpp.MATTERS:
-        desc += f'<p class="md history-link"><a href="{cpp.PATH.split("/", 1)[1]}">{cpp.LINK_TEXT}</a></p>'
+    for hist in (cpp, jobs):
+        if k in hist.MATTERS:
+            desc += f'<p class="md history-link"><a href="{hist.PATH.split("/", 1)[1]}">{hist.LINK_TEXT}</a></p>'
     cards, plain, deps = [], [], []
     for d in ex["matter_docs"].get(k, []):
         if isinstance(d, dict):
@@ -793,7 +795,8 @@ def write_collins_md():
     + "\n---\n\n# United States v. Collins: oral argument transcript\n\n" + COLLINS_TX.strip() + "\n")
 
 # ---------- 404 ----------
-page(cpp.PATH, cpp.TITLE, cpp.DESC, cpp.BODY, crumbs=[("Home", BASE), ("Matters & Briefs", BASE + "filings/"), (cpp.TITLE, BASE + cpp.PATH)])
+for hist in (cpp, jobs):
+    page(hist.PATH, hist.TITLE, hist.DESC, hist.BODY, crumbs=[("Home", BASE), ("Matters & Briefs", BASE + "filings/"), (hist.TITLE, BASE + hist.PATH)])
 
 page("404.html", "Page not found", "That page does not exist.",
      '<h1>Page not found</h1><p>That page does not exist. <a href="/">Go to the home page.</a></p>')
