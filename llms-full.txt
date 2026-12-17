@@ -23,6 +23,8 @@ Before law school, I taught high school mathematics and computer science in Clev
 - [About](https://bobbycheren.com/about/): biography
 - [Experience](https://bobbycheren.com/experience/): positions, education, bar admissions
 - [Matters & Briefs](https://bobbycheren.com/filings/): legislation and policy work, his cases, what he did in each, and the filed briefs and comments
+- [The Clean Power Plan Litigation](https://bobbycheren.com/filings/clean-power-plan/): his history of the Clean Power Plan cases, 2014 to 2022, with page images of the key briefs and orders
+- [The Section 321 Jobs Case](https://bobbycheren.com/filings/section-321-jobs-case/): his history of Murray Energy v. McCarthy, the suit to make EPA count the jobs its rules cost, with excerpts from the briefs, the Kolstad deposition and the remedy hearing
 - [Writing](https://bobbycheren.com/writing/): law review articles, Greenbrier Street Brief essays, articles, presentations
 - [Recognition](https://bobbycheren.com/recognition/): honors, citations to his scholarship, coverage, appearances
 - [Opportunity Engine](https://bobbycheren.com/opportunity-engine/): his free AI coach for finding a job, starting a business or going back to school; what it is built on, where it is being tested, and how to install it

@@ -348,6 +348,7 @@ def doc_card(key, title, cite_h, href, extra_links=(), rel="../"):
             f'<span class="cap"><a class="t" href="{esc(href)}">{esc(title)}</a><span class="c">{cite_h}</span>{more}</span></li>')
 
 
+import datetime
 import cpp
 import jobs
 
@@ -796,7 +797,17 @@ def write_collins_md():
 
 # ---------- 404 ----------
 for hist in (cpp, jobs):
-    page(hist.PATH, hist.TITLE, hist.DESC, hist.BODY, crumbs=[("Home", BASE), ("Matters & Briefs", BASE + "filings/"), (hist.TITLE, BASE + hist.PATH)])
+    _ld = {"@context": "https://schema.org", "@type": "Article", "headline": hist.TITLE, "description": hist.DESC,
+           "image": BASE + hist.IMAGE, "datePublished": hist.PUBLISHED, "dateModified": datetime.date.today().isoformat(),
+           "author": {"@type": "Person", "name": NAME, "alternateName": "Bobby Cheren", "url": BASE},
+           "publisher": {"@type": "Person", "name": NAME, "url": BASE},
+           "mainEntityOfPage": {"@type": "WebPage", "@id": BASE + hist.PATH}, "url": BASE + hist.PATH, "inLanguage": "en-US"}
+    page(hist.PATH, hist.TITLE, hist.DESC, hist.BODY, og_type="article", image=BASE + hist.IMAGE,
+         extra_head='<script type="application/ld+json">' + json.dumps(_ld, ensure_ascii=False) + "</script>\n"
+         f'<meta property="article:published_time" content="{hist.PUBLISHED}">\n'
+         f'<meta property="article:modified_time" content="{datetime.date.today().isoformat()}">\n'
+         f'<meta property="article:author" content="{BASE}about/">\n<meta name="author" content="{NAME}">\n',
+         crumbs=[("Home", BASE), ("Matters & Briefs", BASE + "filings/"), (hist.TITLE, BASE + hist.PATH)])
 
 page("404.html", "Page not found", "That page does not exist.",
      '<h1>Page not found</h1><p>That page does not exist. <a href="/">Go to the home page.</a></p>')

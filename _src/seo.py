@@ -362,7 +362,7 @@ def run(g):
 
     # ---- sitemap with images ----
     today = datetime.date.today().isoformat()
-    pages = ["", "about/", "experience/", "filings/", "writing/", "recognition/", "opportunity-engine/", "documents/", "filings/collins-oral-argument/", "filings/collins-oral-argument/transcript/",
+    pages = ["", "about/", "experience/", "filings/", "writing/", "recognition/", "opportunity-engine/", "documents/", "filings/collins-oral-argument/", "filings/collins-oral-argument/transcript/", "filings/clean-power-plan/", "filings/section-321-jobs-case/",
              "audio/2016-04-28-us-v-collins-oral-argument.mp3", "text/us-v-collins-oral-argument-transcript.md"] + [v["file"] for v in g["ex"].get("videos", [])]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
@@ -428,6 +428,8 @@ def run(g):
           f"- [About]({BASE}about/): biography",
           f"- [Experience]({BASE}experience/): positions, education, bar admissions",
           f"- [Matters & Briefs]({BASE}filings/): legislation and policy work, his cases, what he did in each, and the filed briefs and comments",
+          f"- [The Clean Power Plan Litigation]({BASE}filings/clean-power-plan/): his history of the Clean Power Plan cases, 2014 to 2022, with page images of the key briefs and orders",
+          f"- [The Section 321 Jobs Case]({BASE}filings/section-321-jobs-case/): his history of Murray Energy v. McCarthy, the suit to make EPA count the jobs its rules cost, with excerpts from the briefs, the Kolstad deposition and the remedy hearing",
           f"- [Writing]({BASE}writing/): law review articles, Greenbrier Street Brief essays, articles, presentations",
           f"- [Recognition]({BASE}recognition/): honors, citations to his scholarship, coverage, appearances",
           f"- [Opportunity Engine]({BASE}opportunity-engine/): his free AI coach for finding a job, starting a business or going back to school; "

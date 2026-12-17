@@ -13,6 +13,9 @@ DESC = ("A history of Murray Energy v. McCarthy, the Clean Air Act citizen suit 
         "count the jobs its rules cost under Section 321(a), with page images of the briefs, the Kolstad deposition and "
         "the remedy hearing, and Robert D. (Bobby) Cheren's role at each stage.")
 
+PUBLISHED = "2026-12-16"
+IMAGE = "assets/jobs/social.jpg"
+
 MATTERS = ["tr11", "ap08", "wr1", "wr2"]
 LINK_TEXT = "Learn more about the Section 321 jobs case"
 

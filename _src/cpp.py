@@ -13,6 +13,9 @@ DESC = ("A history of the litigation over EPA's Clean Power Plan, from the 2014 
         "Cheren's role at each stage.")
 
 # Entries on Matters and Briefs that get the "Learn more" link.
+PUBLISHED = "2026-12-16"
+IMAGE = "assets/cpp/social.jpg"
+
 MATTERS = ["sc1", "sc2", "ap02", "ap04", "ap11"]
 LINK_TEXT = "Learn more about the Clean Power Plan litigation"
 
