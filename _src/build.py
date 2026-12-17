@@ -793,7 +793,7 @@ def write_collins_md():
     + "\n---\n\n# United States v. Collins: oral argument transcript\n\n" + COLLINS_TX.strip() + "\n")
 
 # ---------- 404 ----------
-page(cpp.PATH, cpp.TITLE, cpp.DESC, cpp.BODY, crumbs=[("Matters & Briefs", "filings/")])
+page(cpp.PATH, cpp.TITLE, cpp.DESC, cpp.BODY, crumbs=[("Home", BASE), ("Matters & Briefs", BASE + "filings/"), (cpp.TITLE, BASE + cpp.PATH)])
 
 page("404.html", "Page not found", "That page does not exist.",
      '<h1>Page not found</h1><p>That page does not exist. <a href="/">Go to the home page.</a></p>')
