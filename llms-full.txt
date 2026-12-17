@@ -161,6 +161,7 @@ His Substack newsletter on West Virginia policy. Each piece below has a full-tex
 ## Trial Practice
 
 - [Transcript of Remedy Hearing](https://bobbycheren.com/documents/2016-12-15-murray-energy-v-mccarthy-remedy-hearing/): Hearing transcript, United States District Court, N.D.W.V., Murray Energy Corp. v. McCarthy, No. 5:14-cv-39 (Dec. 15, 2016). PDF: https://bobbycheren.com/pdf/hearings/2016-12-15-murray-energy-v-mccarthy-remedy-hearing.pdf. Full text: https://bobbycheren.com/text/2016-12-15-murray-energy-v-mccarthy-remedy-hearing.md
+- [Deposition of Charles D. Kolstad, Ph.D.](https://bobbycheren.com/documents/2016-06-08-murray-energy-v-mccarthy-kolstad-deposition/): Document, United States District Court, N.D.W.V., Murray Energy Corp. v. McCarthy, No. 5:14-cv-39 (June 8, 2016). PDF: https://bobbycheren.com/pdf/depositions/2016-06-08-murray-energy-v-mccarthy-kolstad-deposition.pdf. Full text: https://bobbycheren.com/text/2016-06-08-murray-energy-v-mccarthy-kolstad-deposition.md (4 parts)
 
 ## Administrative Practice and Comments
 
@@ -501,6 +502,10 @@ The complete text of every document is in the Markdown files below, one line per
 - Transcript of Remedy Hearing, United States District Court, N.D.W.V., Murray Energy Corp. v. McCarthy, No. 5:14-cv-39 (Dec. 15, 2016): https://bobbycheren.com/text/2016-12-15-murray-energy-v-mccarthy-remedy-hearing.md
 - American Municipal Power, Inc.’s Petition for Rehearing or Rehearing En Banc, United States Court of Appeals for the D.C. Circuit, U.S. Sugar Corp. v. EPA (Sept. 2016): https://bobbycheren.com/text/2016-09-12-us-sugar-v-epa-rehearing-petition.md
 - Opinion and Judgment, United States Court of Appeals for the Sixth Circuit, United States v. Collins, 828 F.3d 386 (June 29, 2016): https://bobbycheren.com/text/2016-06-29-us-v-collins-sixth-circuit-opinion.md
+- Deposition of Charles D. Kolstad, Ph.D., United States District Court, N.D.W.V., Murray Energy Corp. v. McCarthy, No. 5:14-cv-39 (June 8, 2016), part 1 of 4: https://bobbycheren.com/text/2016-06-08-murray-energy-v-mccarthy-kolstad-deposition.md
+- Deposition of Charles D. Kolstad, Ph.D., United States District Court, N.D.W.V., Murray Energy Corp. v. McCarthy, No. 5:14-cv-39 (June 8, 2016), part 2 of 4: https://bobbycheren.com/text/2016-06-08-murray-energy-v-mccarthy-kolstad-deposition-2.md
+- Deposition of Charles D. Kolstad, Ph.D., United States District Court, N.D.W.V., Murray Energy Corp. v. McCarthy, No. 5:14-cv-39 (June 8, 2016), part 3 of 4: https://bobbycheren.com/text/2016-06-08-murray-energy-v-mccarthy-kolstad-deposition-3.md
+- Deposition of Charles D. Kolstad, Ph.D., United States District Court, N.D.W.V., Murray Energy Corp. v. McCarthy, No. 5:14-cv-39 (June 8, 2016), part 4 of 4: https://bobbycheren.com/text/2016-06-08-murray-energy-v-mccarthy-kolstad-deposition-4.md
 - Reply Brief of Petitioners on Core Legal Issues, United States Court of Appeals for the D.C. Circuit, West Virginia v. EPA (April 2016), part 1 of 3: https://bobbycheren.com/text/2016-04-15-west-virginia-v-epa-reply-core-legal-issues.md
 - Reply Brief of Petitioners on Core Legal Issues, United States Court of Appeals for the D.C. Circuit, West Virginia v. EPA (April 2016), part 2 of 3: https://bobbycheren.com/text/2016-04-15-west-virginia-v-epa-reply-core-legal-issues-2.md
 - Reply Brief of Petitioners on Core Legal Issues, United States Court of Appeals for the D.C. Circuit, West Virginia v. EPA (April 2016), part 3 of 3: https://bobbycheren.com/text/2016-04-15-west-virginia-v-epa-reply-core-legal-issues-3.md

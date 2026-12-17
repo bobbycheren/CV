@@ -207,6 +207,15 @@
   "iso": "2016-06-29"
  },
  {
+  "key": "doc-kolstad-deposition",
+  "title": "Deposition of Charles D. Kolstad, Ph.D.",
+  "cite": "United States District Court, N.D.W.V., Murray Energy Corp. v. McCarthy, No. 5:14-cv-39 (June 8, 2016)",
+  "section": "trial",
+  "pdf": "pdf/depositions/2016-06-08-murray-energy-v-mccarthy-kolstad-deposition.pdf",
+  "genre": "Document",
+  "iso": "2016-06-08"
+ },
+ {
   "key": "br14",
   "title": "Reply Brief of Petitioners on Core Legal Issues",
   "cite": "United States Court of Appeals for the D.C. Circuit, West Virginia v. EPA (April 2016)",

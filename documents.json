@@ -629,6 +629,49 @@
    "words": 2387
   },
   {
+   "title": "Deposition of Charles D. Kolstad, Ph.D.",
+   "citation": "United States District Court, N.D.W.V., Murray Energy Corp. v. McCarthy, No. 5:14-cv-39 (June 8, 2016)",
+   "type": "Document",
+   "date": "2016-06-08",
+   "collection": "litigation",
+   "section": "Trial Practice",
+   "authors": null,
+   "contribution": {
+    "matter": "Murray Energy v. McCarthy",
+    "matter_description": "Successfully briefed and argued to obtain district court injunction requiring U.S. EPA to evaluate economic dislocations of workers resulting from regulatory and enforcement actions under the Clean Air Act. Obtained and reviewed over 130,000 internal U.S. EPA documents. Deposed U.S. EPA’s director of the National Center for Environmental Economics, U.S. EPA’s expert witness on economics, a U.S. EPA labor economist, and former director of U.S. EPA’s Air Economics Group."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2016-06-08-murray-energy-v-mccarthy-kolstad-deposition/",
+   "pdf_url": "https://bobbycheren.com/pdf/depositions/2016-06-08-murray-energy-v-mccarthy-kolstad-deposition.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-72",
+     "html_url": "https://bobbycheren.com/documents/2016-06-08-murray-energy-v-mccarthy-kolstad-deposition/text/",
+     "markdown_url": "https://bobbycheren.com/text/2016-06-08-murray-energy-v-mccarthy-kolstad-deposition.md"
+    },
+    {
+     "part": 2,
+     "pages": "73-142",
+     "html_url": "https://bobbycheren.com/documents/2016-06-08-murray-energy-v-mccarthy-kolstad-deposition/text/2/",
+     "markdown_url": "https://bobbycheren.com/text/2016-06-08-murray-energy-v-mccarthy-kolstad-deposition-2.md"
+    },
+    {
+     "part": 3,
+     "pages": "143-213",
+     "html_url": "https://bobbycheren.com/documents/2016-06-08-murray-energy-v-mccarthy-kolstad-deposition/text/3/",
+     "markdown_url": "https://bobbycheren.com/text/2016-06-08-murray-energy-v-mccarthy-kolstad-deposition-3.md"
+    },
+    {
+     "part": 4,
+     "pages": "214-273",
+     "html_url": "https://bobbycheren.com/documents/2016-06-08-murray-energy-v-mccarthy-kolstad-deposition/text/4/",
+     "markdown_url": "https://bobbycheren.com/text/2016-06-08-murray-energy-v-mccarthy-kolstad-deposition-4.md"
+    }
+   ],
+   "pdf_pages": 273,
+   "words": 61152
+  },
+  {
    "title": "Reply Brief of Petitioners on Core Legal Issues",
    "citation": "United States Court of Appeals for the D.C. Circuit, West Virginia v. EPA (April 2016)",
    "type": "Brief",
