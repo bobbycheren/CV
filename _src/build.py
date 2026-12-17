@@ -348,6 +348,9 @@ def doc_card(key, title, cite_h, href, extra_links=(), rel="../"):
             f'<span class="cap"><a class="t" href="{esc(href)}">{esc(title)}</a><span class="c">{cite_h}</span>{more}</span></li>')
 
 
+import cpp
+
+
 def matter_html(m):
     k = m["id"]
     head = f'<h3 class="mt"><span class="t">{esc(m.get("title", ""))}</span>'
@@ -361,6 +364,8 @@ def matter_html(m):
     elif note:
         desc += (f'<p class="md analyzed">{esc(note["before"])}<a href="{esc(note["url"])}">'
                  f'{note["title_html"]}, {esc(note["cite"])}</a>{esc(note["after"])}{note.get("extra_html", "")}</p>')
+    if k in cpp.MATTERS:
+        desc += f'<p class="md history-link"><a href="{cpp.PATH.split("/", 1)[1]}">{cpp.LINK_TEXT}</a></p>'
     cards, plain, deps = [], [], []
     for d in ex["matter_docs"].get(k, []):
         if isinstance(d, dict):
@@ -788,6 +793,8 @@ def write_collins_md():
     + "\n---\n\n# United States v. Collins: oral argument transcript\n\n" + COLLINS_TX.strip() + "\n")
 
 # ---------- 404 ----------
+page(cpp.PATH, cpp.TITLE, cpp.DESC, cpp.BODY, crumbs=[("Matters & Briefs", "filings/")])
+
 page("404.html", "Page not found", "That page does not exist.",
      '<h1>Page not found</h1><p>That page does not exist. <a href="/">Go to the home page.</a></p>')
 
