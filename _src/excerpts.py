@@ -37,8 +37,11 @@ def render(x):
     ws, pw, ph = words(pdf, x["page"])
     hits = [w for p in x["highlight"] for w in find(ws, p)]
     with tempfile.TemporaryDirectory() as d:
-        subprocess.run(["pdftoppm", "-f", str(x["page"]), "-l", str(x["page"]), "-r", str(DPI), "-png", pdf, f"{d}/p"], check=True)
-        img = Image.open([os.path.join(d, f) for f in os.listdir(d)][0]).convert("RGB")
+        # MuPDF substitutes a serif face for briefs whose fonts are not embedded,
+        # where pdftoppm falls back to a sans face that does not look like the filing.
+        import pymupdf
+        pymupdf.open(pdf)[x["page"] - 1].get_pixmap(dpi=DPI).save(f"{d}/p.png")
+        img = Image.open(f"{d}/p.png").convert("RGB")
     sx, sy = img.width / pw, img.height / ph
     over = Image.new("RGBA", img.size, (0, 0, 0, 0))
     dr = ImageDraw.Draw(over)

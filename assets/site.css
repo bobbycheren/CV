@@ -160,3 +160,4 @@ footer .small{font-size:.85rem}
 .xcerpt img{width:100%;height:auto;border:1px solid var(--rule);box-shadow:0 1px 4px rgba(0,0,0,.08);background:#fff}
 .xcerpt figcaption{font-size:.85rem;color:var(--muted);margin-top:.3rem}
 .history-page .placeholder{color:#a33;font-style:italic}
+.history-page h3{font-size:1.1rem;font-variant:small-caps;letter-spacing:.03em;margin:1.4rem 0 .5rem}
