@@ -40,7 +40,18 @@ function unb64(s) {
   return new TextDecoder().decode(Uint8Array.from(bin, c => c.charCodeAt(0)));
 }
 
-async function feedPosts() {
+// Substack's archive list (JSON) is tried first. The RSS feed is the fallback:
+// Substack started answering the feed with HTTP 429 from Cloudflare in Dec 2026.
+async function archivePosts() {
+  const r = await fetch(`${SITE}/api/v1/archive?sort=new&offset=0&limit=12`, { headers: { "User-Agent": UA, "Accept": "application/json" } });
+  if (!r.ok) throw new Error(`archive answered HTTP ${r.status}`);
+  const list = await r.json();
+  return (Array.isArray(list) ? list : []).filter(j => j.slug).map(j => ({
+    slug: j.slug, link: j.canonical_url || `${SITE}/p/${j.slug}`, title: j.title || "", subtitle: j.subtitle || "",
+    pub: j.post_date || "", body: "" }));
+}
+
+async function rssPosts() {
   const r = await fetch(`${SITE}/feed`, { headers: { "User-Agent": UA, "Accept": "application/rss+xml, application/xml" } });
   if (!r.ok) throw new Error(`feed answered HTTP ${r.status}`);
   const xml = await r.text();
@@ -51,6 +62,14 @@ async function feedPosts() {
     return { slug, link, title: tag(it, "title"), subtitle: tag(it, "description"),
              pub: tag(it, "pubDate"), body: tag(it, "content:encoded") };
   }).filter(p => p.slug);
+}
+
+async function feedPosts() {
+  try { return await archivePosts(); }
+  catch (e) {
+    try { return await rssPosts(); }
+    catch (e2) { throw new Error(`${e.message}; ${e2.message}`); }
+  }
 }
 
 async function record(p, apiOnly) {
@@ -66,6 +85,7 @@ async function record(p, apiOnly) {
       if (rec.audience === "everyone" && j.body_html) rec.body_html = j.body_html;
     }
   } catch (e) { /* fall back to the feed */ }
+  if (!rec && !p.body) return null; // no copy of the post yet; try again next run
   if (!rec && apiOnly) return null; // edits are taken only from the post itself, so the feed's copy can't flip it back
   if (!rec) {
     const when = new Date(p.pub);
