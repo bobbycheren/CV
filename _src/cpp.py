@@ -120,7 +120,6 @@ BODY = f"""
 <li><i>West Virginia v. EPA</i>, D.C. Circuit en banc, September 27, 2016. Among others, Laurence H. Tribe for Peabody Energy.</li>
 <li><i>West Virginia v. EPA</i>, Supreme Court, February 28, 2022. Lindsay S. See and Jacob M. Roth for petitioners; Solicitor General Elizabeth B. Prelogar and Beth S. Brinkmann for respondents.</li>
 </ul>
-<p class="placeholder">[Highlighted transcript pages to come.]</p>
 
 <h2>Sources</h2>
 <ul class="entries small sources">
