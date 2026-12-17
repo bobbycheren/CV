@@ -130,6 +130,9 @@ STYLE = """<style>
 .bill-art .lk{margin-left:.4rem;font-size:.9em}
 .bill-vid{max-width:320px;margin:1rem 0 0}
 .bill-vid video{width:100%;height:auto}
+#right-to-refuse{border-bottom:0;padding-bottom:0;margin-bottom:0}
+#right-to-refuse p:last-child{margin-bottom:0}
+.bills #right-to-refuse + h2{margin-top:1.4rem}
 </style>
 """
 
