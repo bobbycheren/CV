@@ -111,7 +111,7 @@ BODY = f"""
 <li>No. 20-1780, North Dakota.</li>
 </ul>
 <p>Not everyone who had defended the repeal below asked the Court to step in. EPA itself, under the new administration, opposed review, as did power companies, environmental groups, and a coalition of States and cities. That is why the call from Jones Day mattered. The Court would hear only from those who asked, and when Jones Day told me they would join in seeking certiorari, I told them I could hear &ldquo;Help Arrives,&rdquo; from the score of <i>Avengers: Infinity War</i>, in my head.</p>
-<p>The Court granted the petitions on October 29, 2021, and consolidated them, limiting Westmoreland&rsquo;s petition to the second question. By then I had stopped working on the case, and I did not work on the merits briefs. Lindsay S. See, West Virginia&rsquo;s Solicitor General, argued for the States on February 28, 2022, and Jacob M. Roth argued for the private petitioners.</p>
+<p>The Court granted the petitions on October 29, 2021, and consolidated them, limiting Westmoreland&rsquo;s petition to the second question. There was a twist in that order. The first version limited Westmoreland&rsquo;s petition to the wrong question, the one about Section 111(d) and Section 112. For a moment we thought the Court was taking up the argument we had been making since the writ petition in 2014. The Court soon issued a corrected order list, limiting the grant to the second question, whether Section 111(d) clearly authorizes EPA to decide whether and how to restructure the nation&rsquo;s energy system. By then I had stopped working on the case, and I did not work on the merits briefs. Lindsay S. See, West Virginia&rsquo;s Solicitor General, argued for the States on February 28, 2022, and Jacob M. Roth argued for the private petitioners.</p>
 <p>On June 30, 2022, the Court reversed, 6 to 3. Chief Justice Roberts wrote for the Court that Section 111(d) did not give EPA the authority to set emissions caps based on the generation-shifting approach of the Clean Power Plan. Justice Gorsuch, joined by Justice Alito, concurred, and Justice Kagan, joined by Justices Breyer and Sotomayor, dissented. <i>West Virginia v. EPA</i>, 597 U.S. 697 (2022).</p>
 
 <h2>The three arguments</h2>
@@ -136,6 +136,8 @@ BODY = f"""
 <li>Supreme Court dockets, Nos. 15A773, 15A776, 15A778, 15A787 &amp; 15A793 (stays granted Feb. 9, 2016).</li>
 <li>&ldquo;W.Va. Attorney General Morrisey Teases Litigation Over Biden&rsquo;s Carbon Reduction Plan,&rdquo; <i>West Virginia Public Broadcasting</i> (Apr. 23, 2021).</li>
 <li><i>Washington Times</i> (Apr. 23, 2021) (Morrisey plans to petition the Supreme Court).</li>
+<li>Corrected Order List, 595 U.S. (Oct. 29, 2021) (No. 20-1778 granted limited to Question 2).</li>
+<li>Jonathan H. Adler, &ldquo;Supreme Court Agrees to Hear Case Challenging EPA Authority to Regulate Greenhouse Gases (Updated),&rdquo; <i>The Volokh Conspiracy</i> (Oct. 29, 2021).</li>
 <li>Supreme Court docket, No. 08A413, <i>Nken v. Mukasey</i> (stay granted Nov. 25, 2008).</li>
 <li><a href="{O}2016-02-09-supreme-court-stay-order.pdf">Order Granting Stay</a>, No. 15A778 (U.S. Feb. 9, 2016).</li>
 <li><a href="{B}2016-02-19-west-virginia-v-epa-opening-core-legal-issues.pdf">Opening Brief of Petitioners on Core Legal Issues</a>, No. 15-1363 (D.C. Cir. Feb. 19, 2016).</li>
