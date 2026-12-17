@@ -167,7 +167,7 @@ def section(key, title=None, show_desc=True, intro=""):
 
 NAV = [("", "Home"), ("about/", "About"), ("experience/", "Experience"), ("filings/", "Matters &amp; Briefs"),
        ("writing/", "Writing"), ("recognition/", "Recognition"),
-       ("opportunity-engine/", "Opportunity Engine")]
+       ("bills/", "Bills Proposed"), ("opportunity-engine/", "Opportunity Engine")]
 
 
 SOCIAL = [("substack", "Greenbrier Street Brief"), ("youtube", "YouTube"), ("x", "X"),
