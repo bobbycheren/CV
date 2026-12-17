@@ -4,6 +4,8 @@ Bills come from _src/bills.json: the summaries there are copied word for word
 from the Greenbrier Street Legislative Agenda (Version of Nov. 8, 2026). A 2027
 bill appears only once its Greenbrier Street Brief article is published, and no
 sponsor is named. The Right to Refuse Law summary comes from the CV.
+One exception, at his request (Dec. 17, 2026): the AI case preparation summary
+states the unsettled law the way his Twenty-Dollar Jury article does.
 """
 import datetime
 import html
