@@ -11,7 +11,9 @@ ABOUT THIS PROJECT, AND WHY IT IS OPEN
 
 This project began in the research and life's work of Dr. Mark Cheren. It was
 built originally by his son, Bobby Cheren. It was bench tested in West
-Virginia. It will be piloted first in Kenya.
+Virginia. It will be piloted first in Kenya, through Partners for Care, the
+nonprofit Bobby's mother has run there for nearly two decades, working in
+economic empowerment and public health.
 
 It is a coach a person talks to on a phone. It helps that person do one of
 three things: find a job, start a business of their own, or go on to further
@@ -27,9 +29,20 @@ field, anywhere, at any time, from now and into the future, throughout the
 universe. Take it. Change it. Put it in your own product and charge for it if
 that is what you do. You need no permission, and you owe nothing in return.
 
-No public credit is expected or requested. Nobody is asked to show Dr. Cheren's
-name, or any other name in this file, in a product, an interface, a website or
-a page of marketing. The License asks only that this file travel with the
-source code, which is where it belongs and where it will bother no one.
+================================================================================
+
+Under the Apache License, I have learned, a notice file such as this one
+travels with the work, and with anything anyone ever builds out of it.
+
+I bet nobody reads these. I bet nobody will ever read this sentence, or any of
+the others around it.
+
+But I might as well put the story here, in one place, to travel with it
+forever. Living inside people's phones, and on their computers, and wherever
+else this ends up landing.
 
 If you build something better, that was the point.
+
+                                                        Bobby Cheren
+                                                        Charleston, West Virginia
+                                                        December 2026

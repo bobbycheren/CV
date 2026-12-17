@@ -679,13 +679,25 @@ for f in ("LICENSE", "NOTICE"):
 _nt = open(os.path.join(OE, "NOTICE")).read()
 _head, _rest = _nt.split("=" * 20, 1)
 _rest = _rest.lstrip("=").strip()
-_paras = [" ".join(x.split()) for x in re.split(r"\n\s*\n", _rest) if x.strip()]
+
+
+def _notice_block(x):
+    lines = [l for l in x.splitlines() if l.strip()]
+    if all(l.startswith("        ") for l in lines):  # his right-set signature
+        return '<p class="sig">' + "<br>".join(html.escape(l.strip()) for l in lines) + "</p>\n"
+    x = " ".join(x.split())
+    if set(x) == {"="}:
+        return "<hr>\n"
+    if x.isupper():
+        return f"<h3>{html.escape(x[:1] + x[1:].lower())}</h3>\n"
+    return f"<p>{html.escape(x)}</p>\n"
+
+
 oe_notice = ('<details class="oe-notice" id="notice"><summary>Notice and license</summary>\n'
              + "<p>" + "<br>".join(html.escape(l.strip()) for l in _head.strip().splitlines()[:2]) + "</p>\n"
              + '<p>Licensed under the <a href="LICENSE.txt" rel="license">Apache License, Version 2.0</a>. '
              + 'Plain-text copies: <a href="NOTICE.txt">NOTICE</a> and <a href="LICENSE.txt">LICENSE</a>.</p>\n'
-             + "".join((f"<h3>{html.escape(x[:1] + x[1:].lower())}</h3>\n" if x.isupper() else f"<p>{html.escape(x)}</p>\n")
-                       for x in _paras) + "</details>")
+             + "".join(_notice_block(x) for x in re.split(r"\n\s*\n", _rest) if x.strip()) + "</details>")
 oe_body = oe_body.replace("{{NOTICE}}", oe_notice)
 oe_desc = ("A free AI coach that helps you find a job, start a business or go back to school. What it is, what it is built on, "
            "where it is being tested, and how to install it on a computer and use it on your phone.")

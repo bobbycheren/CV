@@ -95,3 +95,5 @@ main p,main li span{text-wrap:pretty}
 .oe-notice summary{cursor:pointer}
 .oe-notice p{margin:.6rem 0}
 .oe-notice h3{font-size:1.05rem;font-weight:700;margin:1rem 0 .3rem;color:var(--ink,inherit)}
+.oe-notice hr{border:0;border-top:1px solid var(--rule);margin:1.2rem 0}
+.oe-notice .sig{text-align:right;margin-top:1.2rem}
