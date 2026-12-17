@@ -53,7 +53,7 @@ async function feedPosts() {
   }).filter(p => p.slug);
 }
 
-async function record(p) {
+async function record(p, apiOnly) {
   let rec = null;
   try {
     const r = await fetch(`${SITE}/api/v1/posts/${p.slug}`, { headers: { "User-Agent": UA, "Accept": "application/json" } });
@@ -66,6 +66,7 @@ async function record(p) {
       if (rec.audience === "everyone" && j.body_html) rec.body_html = j.body_html;
     }
   } catch (e) { /* fall back to the feed */ }
+  if (!rec && apiOnly) return null; // edits are taken only from the post itself, so the feed's copy can't flip it back
   if (!rec) {
     const when = new Date(p.pub);
     rec = { slug: p.slug, title: p.title.trim(), subtitle: p.subtitle.trim(), date: etDate(when),
@@ -95,14 +96,16 @@ async function run(env) {
     for (const p of posts) {
       const isNew = !have.has(p.slug);
       if (!isNew && new Date(p.pub).getTime() < cutoff) continue;
-      const rec = await record(p);
+      const rec = await record(p, !isNew);
+      if (!rec) continue;
       const text = JSON.stringify(rec, null, 1);
       let sha;
       if (!isNew) {
         const cur = await gh(env, `contents/${DIR}/${p.slug}.json?ref=main`);
         if (!cur) continue;
         const old = JSON.parse(unb64(cur.content));
-        if (old.body_html === rec.body_html && old.title === rec.title && old.subtitle === rec.subtitle) continue;
+        const norm = x => String(x || "").replace(/<[^>]*>/g, " ").replace(/&[a-z#0-9]+;/gi, " ").replace(/\s+/g, " ").trim();
+        if (norm(old.body_html) === norm(rec.body_html) && norm(old.title) === norm(rec.title) && norm(old.subtitle) === norm(rec.subtitle)) continue;
         sha = cur.sha;
       }
       await gh(env, `contents/${DIR}/${p.slug}.json`, { method: "PUT", body: JSON.stringify({
