@@ -362,7 +362,7 @@ def run(g):
 
     # ---- sitemap with images ----
     today = datetime.date.today().isoformat()
-    pages = ["", "about/", "experience/", "filings/", "writing/", "recognition/", "opportunity-engine/", "documents/", "filings/collins-oral-argument/", "filings/collins-oral-argument/transcript/", "filings/clean-power-plan/", "filings/section-321-jobs-case/", "bills/",
+    pages = ["", "about/", "experience/", "filings/", "writing/", "recognition/", "opportunity-engine/", "documents/", "filings/collins-oral-argument/", "filings/collins-oral-argument/transcript/", "filings/clean-power-plan/", "filings/section-321-jobs-case/", "bills/", "opportunity-engine/NOTICE.txt", "opportunity-engine/LICENSE.txt",
              "audio/2016-04-28-us-v-collins-oral-argument.mp3", "text/us-v-collins-oral-argument-transcript.md"] + [v["file"] for v in g["ex"].get("videos", [])] + [f"video/{v[0]}.mp4" for v in __import__("bills").VIDEOS.values() if "video/" + v[0] + ".mp4" not in [x["file"] for x in g["ex"].get("videos", [])]]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
@@ -436,7 +436,8 @@ def run(g):
           f"- [Writing]({BASE}writing/): law review articles, Greenbrier Street Brief essays, articles, presentations",
           f"- [Recognition]({BASE}recognition/): honors, citations to his scholarship, coverage, appearances",
           f"- [Opportunity Engine]({BASE}opportunity-engine/): his free AI coach for finding a job, starting a business or going back to school; "
-          "what it is built on, where it is being tested, and how to install it",
+          "what it is built on, where it is being tested, and how to install it. Open source under the Apache License 2.0: "
+          f"[LICENSE.txt]({BASE}opportunity-engine/LICENSE.txt), [NOTICE.txt]({BASE}opportunity-engine/NOTICE.txt)",
           f"- [Every document]({BASE}documents/): one page per document, each linking to the PDF and to its full text",
           "", "## Full text of every document", "",
           "Every PDF on this site also has its complete text as a plain web page and as Markdown, split into parts of "
@@ -494,6 +495,10 @@ def run(g):
     # ---- llms-full.txt: every CV entry, then the text of each document ----
     cv = g["cv"]
     F = L[:]
+    F += ["## Opportunity Engine: NOTICE", "",
+          f"The Opportunity Engine is open source under the Apache License 2.0 ({BASE}opportunity-engine/LICENSE.txt). "
+          "Its NOTICE file, verbatim:", "", "```",
+          open(os.path.join(ROOT, "_src", "opportunity-engine", "NOTICE")).read().rstrip(), "```", ""]
     F += ["## Every entry on the site", ""]
     for key, s in cv.items():
         items = s.get("items", [])

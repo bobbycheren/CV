@@ -1,0 +1,35 @@
+The Opportunity Engine
+Copyright 2026 Bobby Cheren
+
+Licensed under the Apache License, Version 2.0. The full text is in the
+LICENSE file in this repository and at
+http://www.apache.org/licenses/LICENSE-2.0
+
+================================================================================
+
+ABOUT THIS PROJECT, AND WHY IT IS OPEN
+
+This project began in the research and life's work of Dr. Mark Cheren. It was
+built originally by his son, Bobby Cheren. It was bench tested in West
+Virginia. It will be piloted first in Kenya.
+
+It is a coach a person talks to on a phone. It helps that person do one of
+three things: find a job, start a business of their own, or go on to further
+education or training.
+
+It was not built to start an artificial intelligence company, and it was not
+built to compete with the many people innovating in this field. It was built to
+answer one question. Does putting Dr. Cheren's ideas into practice help the
+people who use them? That is the whole of the purpose.
+
+Accordingly the entire project is open and available to anyone working in this
+field, anywhere, at any time, from now and into the future, throughout the
+universe. Take it. Change it. Put it in your own product and charge for it if
+that is what you do. You need no permission, and you owe nothing in return.
+
+No public credit is expected or requested. Nobody is asked to show Dr. Cheren's
+name, or any other name in this file, in a product, an interface, a website or
+a page of marketing. The License asks only that this file travel with the
+source code, which is where it belongs and where it will bother no one.
+
+If you build something better, that was the point.

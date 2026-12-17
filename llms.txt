@@ -43,7 +43,7 @@ Page: https://bobbycheren.com/bills/
 - [The Section 321 Jobs Case](https://bobbycheren.com/filings/section-321-jobs-case/): his history of Murray Energy v. McCarthy, the suit to make EPA count the jobs its rules cost, with excerpts from the briefs, the Kolstad deposition and the remedy hearing
 - [Writing](https://bobbycheren.com/writing/): law review articles, Greenbrier Street Brief essays, articles, presentations
 - [Recognition](https://bobbycheren.com/recognition/): honors, citations to his scholarship, coverage, appearances
-- [Opportunity Engine](https://bobbycheren.com/opportunity-engine/): his free AI coach for finding a job, starting a business or going back to school; what it is built on, where it is being tested, and how to install it
+- [Opportunity Engine](https://bobbycheren.com/opportunity-engine/): his free AI coach for finding a job, starting a business or going back to school; what it is built on, where it is being tested, and how to install it. Open source under the Apache License 2.0: [LICENSE.txt](https://bobbycheren.com/opportunity-engine/LICENSE.txt), [NOTICE.txt](https://bobbycheren.com/opportunity-engine/NOTICE.txt)
 - [Every document](https://bobbycheren.com/documents/): one page per document, each linking to the PDF and to its full text
 
 ## Full text of every document

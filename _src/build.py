@@ -7,6 +7,7 @@ import html
 import json
 import os
 import re
+import shutil
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://bobbycheren.com/"
@@ -672,6 +673,20 @@ OE = os.path.join(ROOT, "_src", "opportunity-engine")
 oe_body = open(os.path.join(OE, "body.html")).read()
 for mark, f in (("{{WV}}", "wv.path"), ("{{KE}}", "ke.path")):
     oe_body = oe_body.replace(mark, open(os.path.join(OE, f)).read().strip())
+# Apache 2.0 license and NOTICE: plain-text copies beside the page, and the NOTICE text in the page itself.
+for f in ("LICENSE", "NOTICE"):
+    shutil.copyfile(os.path.join(OE, f), os.path.join(ROOT, "opportunity-engine", f + ".txt"))
+_nt = open(os.path.join(OE, "NOTICE")).read()
+_head, _rest = _nt.split("=" * 20, 1)
+_rest = _rest.lstrip("=").strip()
+_paras = [" ".join(x.split()) for x in re.split(r"\n\s*\n", _rest) if x.strip()]
+oe_notice = ('<details class="oe-notice" id="notice"><summary>Notice and license</summary>\n'
+             + "<p>" + "<br>".join(html.escape(l.strip()) for l in _head.strip().splitlines()[:2]) + "</p>\n"
+             + '<p>Licensed under the <a href="LICENSE.txt" rel="license">Apache License, Version 2.0</a>. '
+             + 'Plain-text copies: <a href="NOTICE.txt">NOTICE</a> and <a href="LICENSE.txt">LICENSE</a>.</p>\n'
+             + "".join((f"<h3>{html.escape(x[:1] + x[1:].lower())}</h3>\n" if x.isupper() else f"<p>{html.escape(x)}</p>\n")
+                       for x in _paras) + "</details>")
+oe_body = oe_body.replace("{{NOTICE}}", oe_notice)
 oe_desc = ("A free AI coach that helps you find a job, start a business or go back to school. What it is, what it is built on, "
            "where it is being tested, and how to install it on a computer and use it on your phone.")
 oe_ld = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Opportunity Engine",
@@ -680,6 +695,8 @@ oe_ld = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name
          "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
          "author": {"@type": "Person", "name": NAME, "url": BASE},
          "sameAs": "https://github.com/bobbycheren/Opportunity-Engine",
+         "license": "https://www.apache.org/licenses/LICENSE-2.0",
+         "copyrightHolder": {"@type": "Person", "name": NAME}, "copyrightYear": 2026,
          "image": [BASE + "assets/opportunity-engine-card.png", BASE + "assets/oe/logo.png"]}
 page("opportunity-engine/", "Opportunity Engine", oe_desc, oe_body,
      extra_head='<link rel="stylesheet" href="../assets/opportunity-engine.css">\n<script type="application/ld+json">'

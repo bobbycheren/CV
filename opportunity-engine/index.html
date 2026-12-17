@@ -26,7 +26,7 @@
 <link rel="preload" href="../assets/fonts/cmu-serif-roman.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/site.css">
 <link rel="stylesheet" href="../assets/opportunity-engine.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Opportunity Engine", "url": "https://bobbycheren.com/opportunity-engine/", "description": "A free AI coach that helps you find a job, start a business or go back to school. What it is, what it is built on, where it is being tested, and how to install it on a computer and use it on your phone.", "applicationCategory": "EducationalApplication", "operatingSystem": "Web, iOS, Android", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Robert D. Cheren", "url": "https://bobbycheren.com/"}, "sameAs": "https://github.com/bobbycheren/Opportunity-Engine", "image": ["https://bobbycheren.com/assets/opportunity-engine-card.png", "https://bobbycheren.com/assets/oe/logo.png"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Opportunity Engine", "url": "https://bobbycheren.com/opportunity-engine/", "description": "A free AI coach that helps you find a job, start a business or go back to school. What it is, what it is built on, where it is being tested, and how to install it on a computer and use it on your phone.", "applicationCategory": "EducationalApplication", "operatingSystem": "Web, iOS, Android", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Robert D. Cheren", "url": "https://bobbycheren.com/"}, "sameAs": "https://github.com/bobbycheren/Opportunity-Engine", "license": "https://www.apache.org/licenses/LICENSE-2.0", "copyrightHolder": {"@type": "Person", "name": "Robert D. Cheren"}, "copyrightYear": 2026, "image": ["https://bobbycheren.com/assets/opportunity-engine-card.png", "https://bobbycheren.com/assets/oe/logo.png"]}</script>
 </head>
 <body>
 <header class="band">
@@ -76,6 +76,7 @@
 <h2>Open to anyone</h2>
 <p class="oe-repo"><a href="https://github.com/bobbycheren/Opportunity-Engine">See the Opportunity Engine on GitHub</a></p>
 <p>Everything that makes the coach work is public. Anyone can review the materials, copy them and build on them. None of it is proprietary. The point is to see whether my father’s work can help people flourish, the way he always believed it could, now with the help of AI. My mother has spent nearly two decades building Partners for Care in Kenya, and that infrastructure lets us test it properly in the field.</p>
+<p class="oe-license">Licensed under the <a href="LICENSE.txt" rel="license">Apache License 2.0</a>. <a href="#notice">Notice</a>.</p>
 </section>
 
 <section id="different">
@@ -176,7 +177,19 @@
 <p>The coach is an AI and can make mistakes. Check prices, deadlines and rules with the source before you pay, sign or apply. Never give it your Social Security number, passwords or bank details.</p>
 <p>If you try it, tell me what worked and what did not: <a href="mailto:bobbycheren@gmail.com?subject=Opportunity%20Engine">bobbycheren@gmail.com</a>.</p>
 </section>
+<details class="oe-notice" id="notice"><summary>Notice and license</summary>
+<p>The Opportunity Engine<br>Copyright 2026 Bobby Cheren</p>
+<p>Licensed under the <a href="LICENSE.txt" rel="license">Apache License, Version 2.0</a>. Plain-text copies: <a href="NOTICE.txt">NOTICE</a> and <a href="LICENSE.txt">LICENSE</a>.</p>
+<h3>About this project, and why it is open</h3>
+<p>This project began in the research and life&#x27;s work of Dr. Mark Cheren. It was built originally by his son, Bobby Cheren. It was bench tested in West Virginia. It will be piloted first in Kenya.</p>
+<p>It is a coach a person talks to on a phone. It helps that person do one of three things: find a job, start a business of their own, or go on to further education or training.</p>
+<p>It was not built to start an artificial intelligence company, and it was not built to compete with the many people innovating in this field. It was built to answer one question. Does putting Dr. Cheren&#x27;s ideas into practice help the people who use them? That is the whole of the purpose.</p>
+<p>Accordingly the entire project is open and available to anyone working in this field, anywhere, at any time, from now and into the future, throughout the universe. Take it. Change it. Put it in your own product and charge for it if that is what you do. You need no permission, and you owe nothing in return.</p>
+<p>No public credit is expected or requested. Nobody is asked to show Dr. Cheren&#x27;s name, or any other name in this file, in a product, an interface, a website or a page of marketing. The License asks only that this file travel with the source code, which is where it belongs and where it will bother no one.</p>
+<p>If you build something better, that was the point.</p>
+</details>
 <script>
+(function(){function o(){if(location.hash=="#notice"){var d=document.getElementById("notice");if(d)d.open=true}}o();addEventListener("hashchange",o)})();
 (function(){var b=document.getElementById("oe-copy"),c=document.getElementById("oe-repo");if(!b||!navigator.clipboard){if(b)b.hidden=true;return}
 b.addEventListener("click",function(){navigator.clipboard.writeText(c.textContent).then(function(){b.textContent="Copied";setTimeout(function(){b.textContent="Copy"},2000)})})})();
 </script>

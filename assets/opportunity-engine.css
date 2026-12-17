@@ -88,3 +88,10 @@ main p,main li span{text-wrap:pretty}
 .oe-repo{margin:.4rem 0 1rem}
 .oe-repo a{display:inline-block;background:#0a304e;color:#fff;text-decoration:none;border-radius:6px;padding:.55rem 1.1rem;font-size:1.1rem}
 .oe-repo a:hover,.oe-repo a:focus-visible{background:#163f61;outline:3px solid var(--gold);outline-offset:2px}
+
+.oe-license{font-size:.95rem;color:var(--muted);margin:.6rem 0 0}
+.oe-license a{color:inherit}
+.oe-notice{margin:2.5rem 0 0;padding-top:1rem;border-top:1px solid var(--rule);font-size:.95rem;color:var(--muted)}
+.oe-notice summary{cursor:pointer}
+.oe-notice p{margin:.6rem 0}
+.oe-notice h3{font-size:1.05rem;font-weight:700;margin:1rem 0 .3rem;color:var(--ink,inherit)}
