@@ -77,21 +77,31 @@ BODY = f"""
 
 <h2>II. The final rule and the stay, 2015 to 2017</h2>
 <p>EPA finalized the Clean Power Plan on October 23, 2015. 80 Fed. Reg. 64,662. The challenges were consolidated under <i>West Virginia v. EPA</i>, No. 15-1363, with Murray Energy&rsquo;s petition at No. 15-1366. Twenty-five States, along with state agencies from Arizona and North Carolina, were among the petitioners, together with utilities, coal companies, unions, and business groups.</p>
-<p>In January 2016, the States and the coal industry asked the Supreme Court to stay the rule while the D.C. Circuit heard the case. Professor Tribe was counsel of record on the coal industry&rsquo;s application.</p>
+<p>In late January 2016, five groups of challengers asked the Supreme Court to stay the rule while the D.C. Circuit heard the case:</p>
+<ul class="entries small">
+<li>No. 15A773, West Virginia and other States.</li>
+<li>No. 15A776, Basin Electric Power Cooperative and others.</li>
+<li>No. 15A778, Murray Energy, Peabody Energy, and others in the coal industry.</li>
+<li>No. 15A787, the Chamber of Commerce and others.</li>
+<li>No. 15A793, North Dakota.</li>
+</ul>
+<p>Professor Tribe was counsel of record on the coal industry&rsquo;s application.</p>
 {fig("stay-application-cover", B + "2016-01-murray-energy-v-epa-stay-application.pdf", "Coal Industry Application for Immediate Stay, <i>Murray Energy Corp. v. EPA</i>, No. 15A778 (U.S. Jan. 2016).", "Cover of the coal industry stay application, with Laurence H. Tribe as counsel of record and Robert D. Cheren highlighted")}
 <p>Early in the application, in its statement of jurisdiction, we cited a precedent for the Court staying an agency action: <i>Nken v. Mukasey</i>, 555 U.S. 1042 (2008), where the Court had stayed an immigration removal order while a petition for review was pending. Finding it took some digging. I had a junior associate go through the Supreme Court&rsquo;s Journal for every stay the Court had granted, then read the case names for any party that looked like an agency or a unit of government. It took a long time, and he found just one. When he did, he said, &ldquo;You&rsquo;re not going to believe this.&rdquo; The case was Verrilli&rsquo;s. Donald B. Verrilli, Jr., then at Jenner &amp; Block, was counsel for Mr. Nken on that stay application. By 2016 he was Solicitor General, defending the Clean Power Plan.</p>
 {fig("stay-nken", B + "2016-01-murray-energy-v-epa-stay-application.pdf#page=19", "Coal Industry Application for Immediate Stay, at 11 (citing <i>Nken v. Mukasey</i>, 555 U.S. 1042 (2008)).", "Page of the stay application with the Nken v. Mukasey citation highlighted")}
 <p>So the Solicitor General&rsquo;s opposition could not say that the Court had never stayed an agency action. It said something narrower: &ldquo;Applicants identify no case in which this Court has granted a stay of a generally-applicable regulation.&rdquo; And it called the request &ldquo;extraordinary and unprecedented,&rdquo; a phrase I kept on my law firm biography for years.</p>
 <p class="placeholder">[Highlighted pages from the Solicitor General&rsquo;s opposition to come.]</p>
-<p>On February 9, 2016, the Court granted the stay, with four Justices noting that they would deny it. West Virginia&rsquo;s later petition for certiorari called it &ldquo;the unprecedented step of staying EPA&rsquo;s rule&rdquo; before the court of appeals had ruled.</p>
+<p>On February 9, 2016, the Court granted all five applications in separate orders, with four Justices noting in each that they would deny it. West Virginia&rsquo;s later petition for certiorari called it &ldquo;the unprecedented step of staying EPA&rsquo;s rule&rdquo; before the court of appeals had ruled.</p>
 {fig("stay-order", O + "2016-02-09-supreme-court-stay-order.pdf", "Order Granting Stay, <i>Murray Energy Corp. v. EPA</i>, No. 15A778 (U.S. Feb. 9, 2016).", "The Supreme Court's February 9, 2016 order, with the grant of the stay and the four dissenting Justices highlighted")}
 <p class="placeholder">[Photo of the copy of the stay order I had mounted on my wall, to come.]</p>
+<p>I learned the news before most people did. The Court called our office before the order was public, or right as it came out. Wendlene Lavey came into my office out of breath and said she thought the Court had granted the stay, because the Supreme Court had just called her. Then she ran down the hall. I tried to stay calm, since nothing was certain yet. I made myself a coffee and walked down after her, and there I learned that one of the most incredible moments of my professional life had indeed happened.</p>
 <p>One more story from those weeks. A document later released under the Freedom of Information Act showed that, after the stay, a high-level EPA official emailed Administrator Gina McCarthy a YouTube link. When I found that email, I was curious, so I copied the link into my browser and went to it. It turned out to be Tom Petty&rsquo;s &ldquo;I Won&rsquo;t Back Down.&rdquo;</p>
 <p>The D.C. Circuit did not wait for a three-judge panel to decide the case first, which is its near-universal practice. It took the case en banc on its own motion. In other words, it was going to take a final merits decision from the Supreme Court to truly end this matter. The full court heard argument on September 27, 2016, for about seven hours. Professor Tribe argued again for Peabody. After the change in administration in January 2017, the court held the case in abeyance while EPA reconsidered the rule, and it later dismissed the challenges without deciding them.</p>
 
 <h2>III. Repeal, a new rule, and <i>West Virginia v. EPA</i>, 2019 to 2022</h2>
 <p>On July 8, 2019, EPA repealed the Clean Power Plan and replaced it with the Affordable Clean Energy rule. 84 Fed. Reg. 32,520. A new group of States and others challenged both actions, and many of the original challengers intervened to defend the repeal. I represented a coal company in that litigation. On January 19, 2021, after about nine hours of remote argument, a divided panel of the D.C. Circuit vacated the repeal. <i>American Lung Ass&rsquo;n v. EPA</i>, 985 F.3d 914.</p>
-<p>West Virginia, joined by seventeen other States and the Governor of Mississippi, petitioned for certiorari on April 29, 2021. I was on that petition as a Special Assistant to the Attorney General.</p>
+<p>On April 22, 2021, President Biden announced a new national target for cutting greenhouse gas emissions under the Paris Agreement. The next day, at a news conference, Attorney General Morrisey gave a detailed speech on climate policy, which I wrote, and said West Virginia would ask the Supreme Court to take up the Clean Power Plan litigation again.</p>
+<p>West Virginia, joined by seventeen other States and the Governor of Mississippi, petitioned for certiorari six days later, on April 29, 2021. I was on that petition as a Special Assistant to the Attorney General.</p>
 {fig("cert-cover", B + "2021-04-29-west-virginia-v-epa-cert-petition.pdf", "Petition for a Writ of Certiorari, <i>West Virginia v. EPA</i>, No. 20-1530 (U.S. Apr. 29, 2021).", "Cover of West Virginia's petition for certiorari, with Robert D. Cheren highlighted")}
 <p>Four petitions reached the Court:</p>
 <ul class="entries small">
@@ -100,7 +110,7 @@ BODY = f"""
 <li>No. 20-1778, Westmoreland Mining Holdings LLC.</li>
 <li>No. 20-1780, North Dakota.</li>
 </ul>
-<p>Not everyone who had defended the repeal below asked the Court to step in. EPA itself, under the new administration, opposed review, as did power companies, environmental groups, and a coalition of States and cities. That is why the call from Jones Day mattered. The Court would hear only from those who asked, and when Jones Day told me they would join in seeking certiorari, I said I could hear &ldquo;Help Arrives,&rdquo; from the score of <i>Avengers: Infinity War</i>.</p>
+<p>Not everyone who had defended the repeal below asked the Court to step in. EPA itself, under the new administration, opposed review, as did power companies, environmental groups, and a coalition of States and cities. That is why the call from Jones Day mattered. The Court would hear only from those who asked, and when Jones Day told me they would join in seeking certiorari, I told them I could hear &ldquo;Help Arrives,&rdquo; from the score of <i>Avengers: Infinity War</i>, in my head.</p>
 <p>The Court granted the petitions on October 29, 2021, and consolidated them, limiting Westmoreland&rsquo;s petition to the second question. By then I had stopped working on the case, and I did not work on the merits briefs. Lindsay S. See, West Virginia&rsquo;s Solicitor General, argued for the States on February 28, 2022, and Jacob M. Roth argued for the private petitioners.</p>
 <p>On June 30, 2022, the Court reversed, 6 to 3. Chief Justice Roberts wrote for the Court that Section 111(d) did not give EPA the authority to set emissions caps based on the generation-shifting approach of the Clean Power Plan. Justice Gorsuch, joined by Justice Alito, concurred, and Justice Kagan, joined by Justices Breyer and Sotomayor, dissented. <i>West Virginia v. EPA</i>, 597 U.S. 697 (2022).</p>
 
@@ -123,6 +133,9 @@ BODY = f"""
 <li>&ldquo;DC Circuit considers EPA&rsquo;s authority to impose clean power plan on states,&rdquo; <i>ABA Journal</i> (Sept. 28, 2016).</li>
 <li><a href="{B}2016-01-murray-energy-v-epa-stay-application.pdf">Coal Industry Application for Immediate Stay</a>, No. 15A778 (U.S. Jan. 2016).</li>
 <li>Memorandum for the Federal Respondents in Opposition, Nos. 15A773, 15A776, 15A778, 15A787 &amp; 15A793 (U.S. Feb. 2016) (Verrilli, S.G.).</li>
+<li>Supreme Court dockets, Nos. 15A773, 15A776, 15A778, 15A787 &amp; 15A793 (stays granted Feb. 9, 2016).</li>
+<li>&ldquo;W.Va. Attorney General Morrisey Teases Litigation Over Biden&rsquo;s Carbon Reduction Plan,&rdquo; <i>West Virginia Public Broadcasting</i> (Apr. 23, 2021).</li>
+<li><i>Washington Times</i> (Apr. 23, 2021) (Morrisey plans to petition the Supreme Court).</li>
 <li>Supreme Court docket, No. 08A413, <i>Nken v. Mukasey</i> (stay granted Nov. 25, 2008).</li>
 <li><a href="{O}2016-02-09-supreme-court-stay-order.pdf">Order Granting Stay</a>, No. 15A778 (U.S. Feb. 9, 2016).</li>
 <li><a href="{B}2016-02-19-west-virginia-v-epa-opening-core-legal-issues.pdf">Opening Brief of Petitioners on Core Legal Issues</a>, No. 15-1363 (D.C. Cir. Feb. 19, 2016).</li>
