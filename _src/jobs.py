@@ -201,6 +201,7 @@ BODY = f"""
 <li><i>Murray Energy Corp. v. Administrator of EPA</i>, 861 F.3d 529 (4th Cir. 2017).</li>
 <li>Supreme Court docket, No. 17-478 (certiorari denied Jan. 8, 2018).</li>
 </ul>
+<p class="crosslink">My other litigation history from those years is <a href="../clean-power-plan/">The Clean Power Plan Litigation</a>, from the first petition in 2014 to <i>West Virginia v. EPA</i>.</p>
 <p class="small"><a href="../">Back to Matters &amp; Briefs</a></p>
 </article>
 """
