@@ -357,7 +357,8 @@ def matter_html(m):
     k = m["id"]
     head = f'<h3 class="mt"><span class="t">{esc(m.get("title", ""))}</span>'
     if m.get("cite"):
-        head += f', <span class="c">{cite_html(m["cite"])}</span>'
+        tag = ex.get("matter_tags", {}).get(k)
+        head += f', <span class="c">{cite_html(m["cite"])}{" (" + esc(tag) + ")" if tag else ""}</span>'
     head += "</h3>"
     desc = f'<p class="md">{esc(m["desc"])}</p>' if m.get("desc") else ""
     note = ex.get("matter_notes", {}).get(k)
