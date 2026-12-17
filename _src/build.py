@@ -458,7 +458,7 @@ def videos_ld():
     for v in ex.get("videos", []):
         out.append({"@context": "https://schema.org", "@type": "VideoObject", "name": v["title"],
                     "description": v["desc"], "thumbnailUrl": BASE + v["poster"], "contentUrl": BASE + v["file"],
-                    "embedUrl": BASE + "#video-" + v["slug"], "duration": v["duration"],
+                    "embedUrl": BASE + "#video-" + v["slug"], "uploadDate": v["upload_date"], "duration": v["duration"],
                     "creator": {"@type": "Person", "name": NAME, "url": BASE}})
     return "".join('<script type="application/ld+json">' + json.dumps(o, ensure_ascii=False) + "</script>\n" for o in out)
 

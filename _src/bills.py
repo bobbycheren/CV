@@ -25,12 +25,13 @@ DESC = ("Robert D. (Bobby) Cheren's West Virginia legislation: the Right to Refu
 PUBLISHED = "2026-12-17"
 IMAGE = "assets/bills/social.jpg"
 
-# bill's Brief slug -> (video file key, label, caption, ISO 8601 duration)
+# bill's Brief slug -> (video file key, label, caption, ISO 8601 duration, first-posted date or None)
+# A video whose first-posted date is not confirmed gets no VideoObject until it is.
 VIDEOS = {
-    "more-cops-on-the-beat": ("more-cops-on-the-beat", "More Cops on the Beat", "", "PT37S"),
-    "a-moments-notice": ("firearms-appreciation-day", "Firearms Appreciation Day", "With State Senator Lance Wheeler.", "PT46S"),
-    "who-gets-disarmed-in-west-virginia": ("who-gets-disarmed", "Who Gets Disarmed in West Virginia", "", "PT49S"),
-    "three-years-if-you-want-them": ("three-years", "Three Years, If You Want Them", "", "PT46S"),
+    "more-cops-on-the-beat": ("more-cops-on-the-beat", "More Cops on the Beat", "", "PT37S", "2026-11-21"),
+    "a-moments-notice": ("firearms-appreciation-day", "Firearms Appreciation Day", "With State Senator Lance Wheeler.", "PT46S", "2026-12-12T13:40:00-05:00"),
+    "who-gets-disarmed-in-west-virginia": ("who-gets-disarmed", "Who Gets Disarmed in West Virginia", "", "PT49S", None),
+    "three-years-if-you-want-them": ("three-years", "Three Years, If You Want Them", "", "PT46S", "2026-11-07"),
 }
 
 QUOTA = ("At the West Virginia Attorney General&rsquo;s office, Attorney General Morrisey identified the national drug quota "
@@ -75,7 +76,7 @@ def bills():
 def video_html(slug, rel):
     if slug not in VIDEOS:
         return ""
-    key, label, cap, _ = VIDEOS[slug]
+    key, label, cap, _, _ = VIDEOS[slug]
     capt = f"<b>{esc(label)}</b>" + (f" {esc(cap)}" if cap else "")
     return (f'<figure class="vid bill-vid"><video controls playsinline preload="none" '
             f'poster="{rel}assets/covers/video-{key}.webp" aria-label="{esc(label)}">'
@@ -146,14 +147,14 @@ def ld():
                       "subjectOf": {"@type": "Article", "headline": a["title"], "url": GSB + b["gsb"],
                                     "datePublished": a["date"], "author": author}})
     videos = []
-    for slug, (key, label, cap, dur) in VIDEOS.items():
-        if not os.path.exists(os.path.join(HERE, "gsb", slug + ".json")):
+    for slug, (key, label, cap, dur, posted) in VIDEOS.items():
+        if not posted or not os.path.exists(os.path.join(HERE, "gsb", slug + ".json")):
             continue
         videos.append({"@type": "VideoObject", "name": label,
                        "description": f"{label}: a short video by {NAME} for his Greenbrier Street Brief article."
                        + (" " + cap if cap else ""),
                        "thumbnailUrl": BASE + f"assets/covers/video-{key}.webp", "contentUrl": BASE + f"video/{key}.mp4",
-                       "uploadDate": PUBLISHED, "duration": dur, "author": author})
+                       "uploadDate": posted, "duration": dur, "author": author})
     return {"@context": "https://schema.org", "@type": "WebPage", "@id": BASE + PATH, "url": BASE + PATH,
             "name": TITLE, "headline": TITLE, "description": DESC, "image": BASE + IMAGE,
             "datePublished": PUBLISHED, "dateModified": today, "inLanguage": "en-US",
