@@ -1,6 +1,6 @@
 ---
 title: "The Home for Mountain Music"
-subtitle: "We are spending up to $150 million to fix the Culture Center. Now let&#8217;s get everything we can out of the show that made it famous."
+subtitle: "We are spending up to $150 million to fix the Culture Center. Now let’s get everything we can out of the show that made it famous."
 author: Robert D. Cheren
 publication: Greenbrier Street Brief
 date: 2026-12-17
@@ -10,7 +10,7 @@ page: https://bobbycheren.com/writing/gsb/the-home-for-mountain-music/
 
 # The Home for Mountain Music
 
-*We are spending up to $150 million to fix the Culture Center. Now let&#8217;s get everything we can out of the show that made it famous.*
+*We are spending up to $150 million to fix the Culture Center. Now let’s get everything we can out of the show that made it famous.*
 
 By Robert D. Cheren · Dec. 17, 2026 · Original: https://greenbrierstreetbrief.substack.com/p/the-home-for-mountain-music
 
