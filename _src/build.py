@@ -508,7 +508,11 @@ page("", NAME + ", Lawyer in Charleston, West Virginia",
 # ---------- About ----------
 about = f"""<h1>About</h1>
 <section class="bio">{bio}</section>
-""" + "".join(f'<section class="bio"><h2>{s["heading"]}</h2><p>{s["html"]}</p></section>' for s in ex.get("about_more", []))
+""" + "".join(f'<section class="bio"><h2>{s["heading"]}</h2><p>{s["html"]}</p></section>' for s in ex.get("about_more", [])) + (
+    '<section class="bio"><p>I\'ve recently had time to put in writing some of my thoughts on what we should do, why, and how. '
+    'For my essays on West Virginia, two good places to start are '
+    '<a href="https://greenbrierstreetbrief.substack.com/p/walk-dont-run"><i>Walk, Don\'t Run</i></a> and '
+    '<a href="https://greenbrierstreetbrief.substack.com/p/conservatism-for-the-bottom-rung"><i>Conservatism for the Bottom Rung</i></a>.</p></section>\n')
 page("about/", "About",
      "About Robert D. (Bobby) Cheren, a lawyer in Charleston, West Virginia.",
      about, person_ld(), og_type="profile")
