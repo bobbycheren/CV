@@ -58,7 +58,7 @@ BODY = f"""
 <p>That led to a lot of people making music in my basement: R&amp;B, hip hop and gospel. It was a formative experience, and it gave me great relationships that have lasted.</p>
 
 <h2>Dennis Cummings and Mad Solar</h2>
-<p>Dennis Cummings was part of that basement circle. Kid Cudi is connected to Shaker Heights too, and Dennis later became Kid Cudi&rsquo;s manager. Years later, I did work for Dennis on a media deal: Mad Solar, Kid Cudi and Dennis&rsquo;s production and management company, launched with Bron Studios. <i>Complex</i> covered the launch in <a href="{MAD_SOLAR}">&ldquo;Kid Cudi Launches Production and Music Management Company Mad Solar&rdquo;</a> (Nov. 18, 2020).</p>
+<p>I represented Dennis Cummings as his lawyer in negotiating the Mad Solar deal, in which he was a partner, while I was at BakerHostetler and after I left. Dennis was part of that basement circle. Kid Cudi is connected to Shaker Heights too, and Dennis later became Kid Cudi&rsquo;s manager. Mad Solar, Kid Cudi and Dennis&rsquo;s production and management company, launched with Bron Studios. <i>Complex</i> covered the launch in <a href="{MAD_SOLAR}">&ldquo;Kid Cudi Launches Production and Music Management Company Mad Solar&rdquo;</a> (Nov. 18, 2020).</p>
 
 <h2>Songs for Summer</h2>
 <p>During the pandemic I reconnected with Eric and Brandon. I worked mainly with Brandon, and a little with Eric, on producing pilots for animated, <i>Hamilton</i>-style television shows.</p>
@@ -84,7 +84,7 @@ BODY = f"""
 {fig("sfs-thats-hot", 17, "The next day at school, with Dennis.")}
 {fig("sfs-dj-please", 20, "The DJ plays it at the dance.")}
 {fig("sfs-ending", 24, "How the episode ends.")}
-<p class="cta"><a class="button" href="songs-for-summer-episode-one-script.pdf">Read the full script (PDF)</a> <a class="button ghost" href="{SCRIPT_MD}">Full text in Markdown</a></p>
+<p class="cta"><a class="button" href="songs-for-summer-episode-one-script.pdf">Read the full script (PDF)</a> <a class="button ghost" href="songs-for-summer/">Read it as a web page</a> <a class="button ghost" href="{SCRIPT_MD}">Full text in Markdown</a></p>
 <p>I&rsquo;m not sharing the audio. The pilot was full length, but it didn&rsquo;t have final instrumentation, vocals or mastering, and we don&rsquo;t want to post it. If you&rsquo;re interested in producing <i>Songs for Summer</i>, <a href="mailto:bobbycheren@gmail.com">reach out to me</a> and I&rsquo;ll connect you with Brandon.</p>
 <p class="small">&copy; Brandon Landrum. All rights reserved. <i>Songs for Summer</i>, Episode One, &ldquo;The Beginning,&rdquo; written by Brandon Landrum, is posted here with his permission. No part of the script may be reproduced, performed, recorded or adapted without his permission.</p>
 
@@ -114,3 +114,88 @@ def markdown(root):
         out += [f"## PDF page {p} of {n}", "", "```text", t, "```", ""]
     with open(os.path.join(root, PATH, SCRIPT_MD), "w", encoding="utf-8") as f:
         f.write("\n".join(out))
+
+
+SCRIPT_PATH = PATH + "songs-for-summer/"
+SCRIPT_TITLE = "Songs for Summer, Episode One: “The Beginning”"
+SCRIPT_DESC = "The script for the first episode of Songs for Summer, “The Beginning,” written by Brandon Landrum, as a web page. Posted with his permission."
+RIGHTS_HTML = ("&copy; Brandon Landrum. All rights reserved. <i>Songs for Summer</i>, Episode One, &ldquo;The Beginning,&rdquo; "
+               "written by Brandon Landrum, is posted here with his permission. No part of the script may be reproduced, "
+               "performed, recorded or adapted without his permission.")
+
+
+def script_html(root):
+    """Screenplay as HTML, classified from the PDF's own text positions."""
+    import os, re, subprocess, html as H
+    pdf = os.path.join(root, SCRIPT)
+    out = subprocess.run(["pdftotext", "-bbox-layout", pdf, "-"], capture_output=True, text=True).stdout
+    pages = re.findall(r"<page [^>]*>(.*?)</page>", out, re.S)
+    esc = lambda t: H.escape(t, quote=False)
+    blocks = []  # (kind, text)
+    for pg in pages[1:]:
+        rows = {}
+        for x0, y0, body in re.findall(r'<line xMin="([\d.]+)" yMin="([\d.]+)"[^>]*>(.*?)</line>', pg, re.S):
+            x0, y0 = float(x0), float(y0)
+            if y0 > 735:
+                continue
+            words = [(float(a), H.unescape(w)) for a, w in re.findall(r'<word xMin="([\d.]+)"[^>]*>(.*?)</word>', body)]
+            rows.setdefault(round(y0), []).extend(words)
+        for y in sorted(rows):
+            ws = sorted(rows[y])
+            x = ws[0][0]
+            text = " ".join(w for _, w in ws).strip()
+            if not text:
+                continue
+            if x > 290 and text.startswith("ACT "):
+                kind = "act"
+            elif 115 < x < 140:
+                kind = "song"
+            elif x < 115:
+                if re.match(r"(INT|EXT)\.", text):
+                    kind = "scene"
+                elif text in ("FADE IN:", "FADE OUT."):
+                    kind = "trans"
+                else:
+                    kind = "action"
+            elif x >= 245:
+                kind = "cue"
+            elif x >= 215 and (text.startswith("(") or (blocks and blocks[-1][0] == "paren" and not blocks[-1][1].endswith(")"))):
+                kind = "paren"
+            else:
+                kind = "line"
+            if blocks and blocks[-1][0] == kind and kind in ("action", "line", "paren") and y - blocks[-1][2] < 18:
+                blocks[-1] = (kind, blocks[-1][1] + " " + text, y)
+            else:
+                blocks.append((kind, text, y))
+    parts, speech = [], []
+    def flush():
+        if speech:
+            parts.append('<div class="sp-speech">' + "".join(speech) + "</div>")
+            speech.clear()
+    for kind, text, _ in blocks:
+        t = esc(text)
+        if kind == "cue":
+            flush(); speech.append(f'<p class="sp-cue">{t}</p>')
+        elif kind == "paren":
+            speech.append(f'<p class="sp-paren">{t}</p>')
+        elif kind == "line":
+            speech.append(f'<p class="sp-line">{t}</p>')
+        else:
+            flush()
+            if kind == "act":
+                parts.append(f'<h2 class="sp-act">{t.title()}</h2>')
+            elif kind == "song":
+                parts.append(f'<h3 class="sp-song">{t.title()}</h3>')
+            elif kind == "scene":
+                parts.append(f'<p class="sp-scene">{t}</p>')
+            elif kind == "trans":
+                parts.append(f'<p class="sp-trans">{t}</p>')
+            else:
+                parts.append(f'<p class="sp-action">{t}</p>')
+    flush()
+    head = ('<header class="sp-title"><p class="sp-show">Songs for Summer</p><h1>Episode One: &ldquo;The Beginning&rdquo;</h1>'
+            '<p class="sp-by">Written by Brandon Landrum</p></header>')
+    nav = ('<p class="sp-links"><a href="../">Angel Media Group</a> &middot; <a href="../songs-for-summer-episode-one-script.pdf">PDF</a> &middot; '
+           f'<a href="../{SCRIPT_MD}">Markdown</a></p>')
+    foot = f'<p class="sp-rights">{RIGHTS_HTML}</p><p class="crosslink"><a href="../">Back to Angel Media Group</a></p>'
+    return '<article class="screenplay">' + head + nav + "\n".join(parts) + foot + "</article>"

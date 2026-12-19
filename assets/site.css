@@ -178,3 +178,22 @@ h1.vh + .feature{margin-top:1.4rem}
 .xcerpt.narrow{max-width:20rem;margin-left:auto;margin-right:auto}
 .amg-logo{margin:1.2rem auto 1.4rem;max-width:22rem;text-align:center}.amg-logo img{display:block;width:100%;height:auto;border-radius:6px}.amg-logo figcaption{font-size:.85rem;color:var(--muted);margin-top:.35rem}
 .xcerpt.script{max-width:31.2rem;margin-left:auto;margin-right:auto}
+/* Screenplay pages */
+.screenplay{font-family:"Courier Prime","Courier New",Courier,monospace;font-size:1rem;line-height:1.45;max-width:38rem;margin:0 auto}
+.screenplay .sp-title{text-align:center;margin:1.5rem 0 1rem;font-family:"CMU Serif","Latin Modern Roman",Georgia,serif}
+.screenplay .sp-show{font-variant-caps:small-caps;letter-spacing:.12em;font-size:1.5rem;color:var(--navy);margin:0}
+.screenplay h1{font-size:1.5rem;margin:.3rem 0 .3rem;font-variant-caps:normal;letter-spacing:0}
+.screenplay .sp-by{margin:0;color:var(--muted)}
+.screenplay .sp-links{text-align:center;font-family:"CMU Serif",Georgia,serif;font-size:.95rem;margin:0 0 1.5rem}
+.screenplay h2.sp-act{text-align:center;font-family:inherit;font-variant-caps:normal;text-transform:uppercase;letter-spacing:.1em;font-size:1.05rem;border:0;margin:2.2rem 0 1rem;text-decoration:underline}
+.screenplay h3.sp-song{font-family:inherit;font-style:italic;text-decoration:underline;font-weight:400;font-size:1rem;margin:1.6rem 0 .6rem}
+.screenplay .sp-scene{font-weight:700;margin:1.2rem 0 .6rem}
+.screenplay .sp-trans{margin:.8rem 0}
+.screenplay .sp-action{margin:.6rem 0}
+.screenplay .sp-speech{margin:.9rem 0 .9rem 18%;max-width:28rem}
+.screenplay .sp-cue{margin:0 0 0 22%;text-transform:uppercase}
+.screenplay .sp-paren{margin:0 0 0 11%;font-style:italic}
+.screenplay .sp-line{margin:0}
+.screenplay .sp-rights{font-family:"CMU Serif",Georgia,serif;font-size:.85rem;color:var(--muted);margin-top:2rem;border-top:1px solid var(--rule);padding-top:.8rem}
+@media (max-width:520px){.screenplay{font-size:.95rem}.screenplay .sp-speech{margin-left:8%}.screenplay .sp-cue{margin-left:18%}.screenplay .sp-paren{margin-left:6%}}
+
