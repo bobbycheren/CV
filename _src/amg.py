@@ -124,6 +124,10 @@ RIGHTS_HTML = ("&copy; Brandon Landrum. All rights reserved. <i>Songs for Summer
                "performed, recorded or adapted without his permission.")
 
 
+def _tc(t):
+    return " ".join(w if w == "DJ" else w[:1] + w[1:].lower() for w in t.split())
+
+
 def script_html(root):
     """Screenplay as HTML, classified from the PDF's own text positions."""
     import os, re, subprocess, html as H
@@ -183,9 +187,9 @@ def script_html(root):
         else:
             flush()
             if kind == "act":
-                parts.append(f'<h2 class="sp-act">{t.title()}</h2>')
+                parts.append(f'<h2 class="sp-act">{_tc(t)}</h2>')
             elif kind == "song":
-                parts.append(f'<h3 class="sp-song">{t.title()}</h3>')
+                parts.append(f'<h3 class="sp-song">{_tc(t)}</h3>')
             elif kind == "scene":
                 parts.append(f'<p class="sp-scene">{t}</p>')
             elif kind == "trans":
