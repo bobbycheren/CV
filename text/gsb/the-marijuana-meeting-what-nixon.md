@@ -162,7 +162,7 @@ What has changed since 1972 is how much stands between a President’s preferenc
 
 But the underlying question is the same one Nixon and Ehrlichman settled in about seven minutes after Shafer left the room. When we build an expert process to test the premises of our drug laws, and it returns an answer the people in charge did not start out wanting, what do we do with it? In 1972 the answer was that the evidence must be wrong. The 2018 quota rule did not take the judgment away from the Attorney General; it made him write down that he had listened. DEA’s response today will be procedural. The question under it is whether the answer has to survive the record.
 
-*Bobby Cheren is Senior Counsel at Empower Oversight, Chair of the West Virginia Health Care Authority, and unpaid Chief Strategy Officer of Partners for Care. Nothing here is the position of Empower Oversight, the Health Care Authority, or the State of West Virginia, and it is not legal advice.*
+*Bobby Cheren is Senior Counsel at Empower Oversight, Chair of the West Virginia Health Care Authority, and Chief Strategy Officer of Partners for Care. Nothing here is the position of Empower Oversight, the Health Care Authority, or the State of West Virginia, and it is not legal advice.*
 
 ## Notes
 

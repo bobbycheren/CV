@@ -156,7 +156,7 @@ Somebody was on labor’s side here. It is worth being precise about who.
 
 ---
 
-*Bobby Cheren is Senior Counsel at Empower Oversight, chairman of the West Virginia Health Care Authority, and unpaid Chief Strategy Officer of Partners for Care. He writes The Greenbrier Street Brief from an apartment across from the Capitol. Views here are his own.*
+*Bobby Cheren is Senior Counsel at Empower Oversight, chairman of the West Virginia Health Care Authority, and Chief Strategy Officer of Partners for Care. He writes The Greenbrier Street Brief from an apartment across from the Capitol. Views here are his own.*
 
 ---
 

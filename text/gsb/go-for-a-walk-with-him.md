@@ -176,7 +176,7 @@ Two modest things West Virginia could do:
 
 ## Plan for it
 
-My mom lost that job in a change of administrations. She told me this week how she sees it now: “What I thought at the time was the worst thing, to lose the position that I had, ended up being the best thing that ever happened to me. It allowed me to go on to set up a consulting practice in many states and help with many more nursing homes than I could have had I stayed in that position. It also allowed me the freedom to be able to set up a nonprofit that I’ve worked with for 20 years in Kenya.” That nonprofit is Partners for Care, which I help with as the unpaid Chief Strategy Officer.
+My mom lost that job in a change of administrations. She told me this week how she sees it now: “What I thought at the time was the worst thing, to lose the position that I had, ended up being the best thing that ever happened to me. It allowed me to go on to set up a consulting practice in many states and help with many more nursing homes than I could have had I stayed in that position. It also allowed me the freedom to be able to set up a nonprofit that I’ve worked with for 20 years in Kenya.” That nonprofit is Partners for Care, which I help with as Chief Strategy Officer.
 
 What stays with me is not the moratorium, satisfying as that ten-minute visit from the owner must have been. It is the instruction she gave a nursing home that was afraid an old man would wander off. She did not tell them to write a policy. She told them to go with him on a walk.
 
