@@ -103,8 +103,8 @@ def slug(path):
     return os.path.splitext(os.path.basename(path))[0]
 
 
-def fig(key, href, cap, alt):
-    return (f'<figure class="xcerpt"><a href="{href}"><img src="../../assets/dea/{key}.webp" alt="{alt}" loading="lazy" decoding="async"></a>'
+def fig(key, href, cap, alt, cls=""):
+    return (f'<figure class="xcerpt{(" " + cls) if cls else ""}"><a href="{href}"><img src="../../assets/dea/{key}.webp" alt="{alt}" loading="lazy" decoding="async"></a>'
             f'<figcaption>{cap}</figcaption></figure>')
 
 
@@ -161,12 +161,12 @@ BODY = f"""
 
 <h2>What the rule changed</h2>
 <p>DEA&rsquo;s <a href="../../{RULE}">final rule</a>, published July 16, 2018, adopted its April proposal &ldquo;as proposed without changes.&rdquo; West Virginia&rsquo;s <a href="../../{CMT}">comments</a> had urged DEA to finalize each of the main reforms: the diversion factors, the information from federal health agencies and the States, notice to every state attorney general, a hearing on a State&rsquo;s objection that a quota is excessive, and the authority to ask quota applicants about their customers. The highlighted text below is what the rule added to DEA&rsquo;s quota regulations, 21 C.F.R. Part 1303, shown in the current edition of the Code of Federal Regulations.</p>
-{fig("cfr-1303-11b", "../../" + CFR + "#page=4", "&sect; 1303.11(b)(5) and (6): diversion, and information from federal health agencies and the States, among the factors for setting each year&rsquo;s aggregate production quota.", "21 CFR 1303.11(b), with factors (5), the extent of any diversion, and (6), information from HHS, FDA, CDC, CMS and the states, highlighted")}
-{fig("cfr-1303-11c", "../../" + CFR + "#page=4", "&sect; 1303.11(c): notice to every state attorney general, and a hearing on a State&rsquo;s objection. The source note shows the 2018 rule, 83 FR 32789.", "21 CFR 1303.11(c), with transmission to each state attorney general and the hearing on a state's objection highlighted")}
-{fig("cfr-1303-13", "../../" + CFR + "#page=5", "&sect; 1303.13: the same changes for mid-year adjustments to a quota.", "21 CFR 1303.13(b)(1) and (c), with changes in the extent of diversion, transmission to state attorneys general and the hearing on a state's objection highlighted")}
-{fig("cfr-1303-22d", "../../" + CFR + "#page=9", "&sect; 1303.22(d): customer information from manufacturers applying for quota. The rule added the same sentence to the procurement quota rules, now &sect; 1303.15(b).", "21 CFR 1303.22(d), allowing DEA to require customer identities and amounts sold to each customer, highlighted")}
-{fig("cfr-1303-23", "../../" + CFR + "#page=10", "&sect; 1303.23: diversion as a factor in each manufacturer&rsquo;s individual quota.", "21 CFR 1303.23, with the extent of any diversion and any risk of diversion highlighted")}
-{fig("cfr-1303-32", "../../" + CFR + "#page=12", "&sect; 1303.32(a): the hearing on a State&rsquo;s objection, in the rules on hearings.", "21 CFR 1303.32(a), with the hearing required on objection by a state highlighted")}
+{fig("cfr-1303-11b", "../../" + CFR + "#page=4", "&sect; 1303.11(b)(5) and (6): diversion, and information from federal health agencies and the States, among the factors for setting each year&rsquo;s aggregate production quota.", "21 CFR 1303.11(b), with factors (5), the extent of any diversion, and (6), information from HHS, FDA, CDC, CMS and the states, highlighted", "narrow")}
+{fig("cfr-1303-11c", "../../" + CFR + "#page=4", "&sect; 1303.11(c): notice to every state attorney general, and a hearing on a State&rsquo;s objection. The source note shows the 2018 rule, 83 FR 32789.", "21 CFR 1303.11(c), with transmission to each state attorney general and the hearing on a state's objection highlighted", "narrow")}
+{fig("cfr-1303-13", "../../" + CFR + "#page=5", "&sect; 1303.13: the same changes for mid-year adjustments to a quota.", "21 CFR 1303.13(b)(1) and (c), with changes in the extent of diversion, transmission to state attorneys general and the hearing on a state's objection highlighted", "narrow")}
+{fig("cfr-1303-22d", "../../" + CFR + "#page=9", "&sect; 1303.22(d): customer information from manufacturers applying for quota. The rule added the same sentence to the procurement quota rules, now &sect; 1303.15(b).", "21 CFR 1303.22(d), allowing DEA to require customer identities and amounts sold to each customer, highlighted", "narrow")}
+{fig("cfr-1303-23", "../../" + CFR + "#page=10", "&sect; 1303.23: diversion as a factor in each manufacturer&rsquo;s individual quota.", "21 CFR 1303.23, with the extent of any diversion and any risk of diversion highlighted", "narrow")}
+{fig("cfr-1303-32", "../../" + CFR + "#page=12", "&sect; 1303.32(a): the hearing on a State&rsquo;s objection, in the rules on hearings.", "21 CFR 1303.32(a), with the hearing required on objection by a state highlighted", "narrow")}
 <p class="small">Two later additions to Part 1303 are not highlighted: &sect; 1303.05, which carries out the diversion requirement Congress added in the SUPPORT Act, and &sect; 1303.11(d). Both date from 2023, 88 Fed. Reg. 60,139.</p>
 <p>The rule&rsquo;s discussion of the 1,561 comments it received names West Virginia&rsquo;s once, on the customer information DEA may now require:</p>
 {fig("rule-west-virginia", "../../" + RULE + "#page=5", "<i>Controlled Substances Quotas</i>, 83 Fed. Reg. 32,784, 32,788 (July 16, 2018).", "Federal Register page 32788: West Virginia stated that obtaining additional information would be helpful because legitimate demand may be double counted")}

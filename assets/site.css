@@ -175,3 +175,4 @@ footer .small{font-size:.85rem}
 .timeline .what{display:block;font-size:1.08rem}
 .timeline .more{display:block;font-size:.95rem;color:#444}
 h1.vh + .feature{margin-top:1.4rem}
+.xcerpt.narrow{max-width:20rem;margin-left:auto;margin-right:auto}
