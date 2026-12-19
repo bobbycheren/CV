@@ -533,6 +533,12 @@
     "title": "Motion to Hold Case in Abeyance",
     "cite": "United States Court of Appeals for the D.C. Circuit, West Virginia v. DEA, No. 17-1256 (Mar. 1, 2018)",
     "href": "../pdf/briefs/2018-03-01-west-virginia-v-dea-abeyance-motion.pdf"
+   },
+   {
+    "key": "doc-dea-report",
+    "title": "DEA’s Failure to Combat Diversion Cost Lives",
+    "cite": "Office of the West Virginia Attorney General, report on the investigation into DEA’s management of the national drug quota system (June 4, 2020), filed as Plaintiffs’ Trial Exhibit Lembke 1, City & County of San Francisco v. Purdue Pharma L.P., No. 3:18-cv-07591 (N.D. Cal.)",
+    "href": "../pdf/reports/2020-06-04-wv-ag-dea-failure-to-combat-diversion-cost-lives.pdf"
    }
   ],
   "ap04": [
@@ -713,7 +719,8 @@
  ],
  "videos": [
   {
-   "slug": "jouppi-v-alaska-six-moments", "upload_date": "2026-12-01T16:17:00-05:00",
+   "slug": "jouppi-v-alaska-six-moments",
+   "upload_date": "2026-12-01T16:17:00-05:00",
    "title": "Jouppi v. Alaska: Six Moments",
    "file": "video/jouppi-v-alaska-six-moments.mp4",
    "poster": "assets/covers/video-jouppi-v-alaska-six-moments.webp",
@@ -723,7 +730,8 @@
    "title_html": "<i>Jouppi v. Alaska</i>: Six Moments"
   },
   {
-   "slug": "that-sounds-like-a-promise", "upload_date": "2026-12-07",
+   "slug": "that-sounds-like-a-promise",
+   "upload_date": "2026-12-07",
    "title": "That Sounds Like a Promise",
    "file": "video/that-sounds-like-a-promise.mp4",
    "poster": "assets/covers/video-that-sounds-like-a-promise.webp",
@@ -732,7 +740,8 @@
    "desc": "Robert D. (Bobby) Cheren with breaking Second Amendment news on Virginia firearms reciprocity, a follow-up video that drew approximately 600,000 views."
   },
   {
-   "slug": "firearms-appreciation-day", "upload_date": "2026-12-12T13:40:00-05:00",
+   "slug": "firearms-appreciation-day",
+   "upload_date": "2026-12-12T13:40:00-05:00",
    "title": "Firearms Appreciation Day",
    "file": "video/firearms-appreciation-day.mp4",
    "poster": "assets/covers/video-firearms-appreciation-day.webp",

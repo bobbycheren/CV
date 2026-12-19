@@ -26,6 +26,7 @@ GENRES = {
     "letters": "Letter",
     "papers": "Paper",
     "resources": "Guide",
+    "reports": "Report",
 }
 AI_BOTS = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-User", "Claude-SearchBot",
            "anthropic-ai", "PerplexityBot", "Perplexity-User", "Google-Extended", "Applebot-Extended",
@@ -173,9 +174,9 @@ def run(g):
             matter_html = (f'<h2>The matter</h2><p class="mt"><i>{esc(m.get("title", ""))}</i>{mc}</p>'
                            f'<p>{esc(m.get("desc", ""))}</p>')
         summ = f'<h2>About the article</h2><p>{esc(d["summary"])}</p>' if d.get("summary") else ""
-        import cpp as _cpp, jobs as _jobs
+        import cpp as _cpp, jobs as _jobs, dea as _dea
         mkey = back.split("#", 1)[1] if "#" in back else ""
-        for hist in (_cpp, _jobs):
+        for hist in (_cpp, _jobs, _dea):
             if mkey in hist.MATTERS:
                 matter_html += f'<p class="history-link"><a href="{rel}{hist.PATH}">{hist.LINK_TEXT}</a></p>'
 
@@ -368,7 +369,7 @@ def run(g):
 
     # ---- sitemap with images ----
     today = datetime.date.today().isoformat()
-    pages = ["", "about/", "experience/", "filings/", "writing/", "recognition/", "opportunity-engine/", "documents/", "filings/collins-oral-argument/", "filings/collins-oral-argument/transcript/", "filings/clean-power-plan/", "filings/section-321-jobs-case/", "bills/", "opportunity-engine/NOTICE.txt", "opportunity-engine/LICENSE.txt",
+    pages = ["", "about/", "experience/", "filings/", "writing/", "recognition/", "opportunity-engine/", "documents/", "filings/collins-oral-argument/", "filings/collins-oral-argument/transcript/", "filings/clean-power-plan/", "filings/section-321-jobs-case/", "filings/dea-quota-case/", "filings/dea-quota-case/dea-failure-to-combat-diversion-cost-lives.md", "bills/", "opportunity-engine/NOTICE.txt", "opportunity-engine/LICENSE.txt",
              "audio/2016-04-28-us-v-collins-oral-argument.mp3", "text/us-v-collins-oral-argument-transcript.md"] + [v["file"] for v in g["ex"].get("videos", [])] + [f"video/{v[0]}.mp4" for v in __import__("bills").VIDEOS.values() if "video/" + v[0] + ".mp4" not in [x["file"] for x in g["ex"].get("videos", [])]]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
@@ -437,6 +438,7 @@ def run(g):
           f"- [Experience]({BASE}experience/): positions, education, bar admissions",
           f"- [Bills Proposed]({BASE}bills/): his West Virginia legislation: the Right to Refuse Law (2018), his bills for the 2027 Regular Session with their summaries, Brief articles and videos, and the national drug quota reform his DEA case inspired",
           f"- [Matters & Briefs]({BASE}filings/): legislation and policy work, his cases, what he did in each, and the filed briefs and comments",
+          f"- [The DEA Quota Case]({BASE}filings/dea-quota-case/): West Virginia v. DEA (2017), the petition for review that led DEA to reform the national drug quota system, with the West Virginia Attorney General's 2020 report on the investigation, DEA's Failure to Combat Diversion Cost Lives, which credits him first among the staff who did the work; full text in Markdown at {BASE}filings/dea-quota-case/dea-failure-to-combat-diversion-cost-lives.md",
           f"- [The Clean Power Plan Litigation]({BASE}filings/clean-power-plan/): his history of the Clean Power Plan cases, 2014 to 2022, with page images of the key briefs and orders",
           f"- [The Section 321 Jobs Case]({BASE}filings/section-321-jobs-case/): his history of Murray Energy v. McCarthy, the suit to make EPA count the jobs its rules cost, with excerpts from the briefs, the Kolstad deposition and the remedy hearing",
           f"- [Writing]({BASE}writing/): law review articles, Greenbrier Street Brief essays, articles, presentations",

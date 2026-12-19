@@ -68,9 +68,9 @@ def render(x, outdir="cpp"):
 
 if __name__ == "__main__":
     sys.path.insert(0, os.path.dirname(__file__))
-    import cpp, jobs
-    which = sys.argv[1:] or ["cpp", "jobs"]
-    for mod, d in ((cpp, "cpp"), (jobs, "jobs")):
+    import cpp, jobs, dea
+    which = sys.argv[1:] or ["cpp", "jobs", "dea"]
+    for mod, d in ((cpp, "cpp"), (jobs, "jobs"), (dea, "dea")):
         if d not in which:
             continue
         os.makedirs(os.path.join(ROOT, "assets", d), exist_ok=True)
