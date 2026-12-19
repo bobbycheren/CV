@@ -162,7 +162,7 @@ BODY = f"""
 <h2>What the rule changed</h2>
 <p>DEA&rsquo;s <a href="../../{RULE}">final rule</a>, published July 16, 2018, adopted its April proposal &ldquo;as proposed without changes.&rdquo; West Virginia&rsquo;s <a href="../../{CMT}">comments</a> had urged DEA to finalize each of the main reforms: the diversion factors, the information from federal health agencies and the States, notice to every state attorney general, a hearing on a State&rsquo;s objection that a quota is excessive, and the authority to ask quota applicants about their customers. The text the rule added to DEA&rsquo;s quota regulations, 21 C.F.R. Part 1303, is highlighted in <a href="#regulation-and-statute">page images at the end of this page</a>.</p>
 <p>The rule&rsquo;s discussion of the 1,561 comments it received names West Virginia&rsquo;s once, on the customer information DEA may now require:</p>
-{fig("rule-west-virginia", "../../" + RULE + "#page=5", "<i>Controlled Substances Quotas</i>, 83 Fed. Reg. 32,784, 32,788 (July 16, 2018).", "Federal Register page 32788: West Virginia stated that obtaining additional information would be helpful because legitimate demand may be double counted")}
+{fig("rule-west-virginia", "../../" + RULE + "#page=5", "<i>Controlled Substances Quotas</i>, 83 Fed. Reg. 32,784, 32,788 (July 16, 2018).", "Federal Register page 32788: West Virginia stated that obtaining additional information would be helpful because legitimate demand may be double counted", "narrow")}
 <p class="cta"><a class="button ghost" href="../../{RULE}">Final rule (PDF)</a> <a class="button ghost" href="../../text/{slug(RULE)}.md">Markdown</a></p>
 
 <h2>What Congress wrote into law</h2>
