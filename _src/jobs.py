@@ -164,14 +164,14 @@ BODY = f"""
 <ul class="entries">
 <li><b>Ronald C. Evans,</b> former director of EPA&rsquo;s Air Economics Group (October 2015).</li>
 <li><b>Dr. Ann Ferris,</b> an economist at EPA&rsquo;s National Center for Environmental Economics (November 2015).</li>
-<li><b>Prof. Charles D. Kolstad</b> of Stanford, EPA&rsquo;s expert witness on economics (June 2016).</li>
+<li><b><a href="{D}">Prof. Charles D. Kolstad</a></b> of Stanford, EPA&rsquo;s expert witness on economics (June 2016).</li>
 <li><b>Dr. Albert M. McGartland,</b> director of the National Center for Environmental Economics (August 2016).</li>
 </ul>
 <p>We also noticed the deposition of the Administrator, Gina McCarthy, for November 24, 2015. I signed the notice, though I was not going to take the deposition myself. EPA asked Judge Bailey for a protective order on October 16. Briefing closed on the evening of November 4, and on November 10, before the judge had ruled, EPA filed a second mandamus petition. The Fourth Circuit gave us until 3:00 p.m. on November 13 to respond. Judge Bailey denied EPA&rsquo;s motion the day before. As I remember both petitions, the deadlines meant working through the night.</p>
 <p>Some outside commentators noticed that the deposition date fell six days before the Paris climate conference opened on November 30 and read it as strategy. It was a coincidence. On November 25, the Fourth Circuit granted EPA&rsquo;s petition and barred the deposition, and it explained its reasons on December 8. <i>In re McCarthy</i>, 636 F. App&rsquo;x 142 (4th Cir. 2015). In that opinion the court also recorded EPA&rsquo;s offer to have judgment entered against it if its documents fell short.</p>
 
 <h2>The Kolstad deposition</h2>
-<p>I deposed Charles Kolstad in Denver on June 8, 2016, from 9:02 in the morning until nearly 6:00 at night. Years earlier, for the Natural Resources Defense Council, he had reviewed an industry-funded study of how EPA&rsquo;s boiler rule would affect paper mills, known as the Fisher study, and given it a grade. Much of the afternoon was about that grade.</p>
+<p>I <a href="{D}">deposed Charles Kolstad</a> in the Denver, Colorado offices of Squire Patton Boggs on June 8, 2016, from 9:02 in the morning until nearly 6:00 at night. Neither of us was based in Denver or from there, but it was a convenient place for both of us. Years earlier, for the Natural Resources Defense Council, he had reviewed an industry-funded study of how EPA&rsquo;s boiler rule would affect paper mills, known as the Fisher study, and given it a grade. Much of the afternoon was about that grade.</p>
 {fig("kolstad-d-or-f", D + "#page=173", "Kolstad deposition, page 196.", "Deposition page where Kolstad says he gave the study a D and counsel says he gave it an F")}
 {fig("kolstad-f", D + "#page=176", "Page 199: the review, read into the record.", "Deposition page where Kolstad reads his review: If I were grading this, I would give it an F")}
 {fig("kolstad-student", D + "#page=179", "Page 202: &ldquo;To a certain extent you sound like a student coming to my office after they got an F.&rdquo;", "Deposition page where Kolstad compares counsel to a student who got an F")}
