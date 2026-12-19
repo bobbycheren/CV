@@ -520,6 +520,10 @@ page("about/", "About",
      "About Robert D. (Bobby) Cheren, a lawyer in Charleston, West Virginia.",
      about, person_ld(), og_type="profile")
 
+# ---------- Angel Media Group (linked from About only) ----------
+import amg
+page(amg.PATH, amg.TITLE, amg.DESC, amg.BODY, og_type="article")
+
 # ---------- Experience ----------
 exp = "".join([
     section("employment", "Positions", show_desc=False),
