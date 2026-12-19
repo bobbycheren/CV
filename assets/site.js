@@ -38,3 +38,25 @@
     }, { once: true });
   });
 })();
+
+// Count opens of the Angel Media Group script files (PDF and Markdown): when a link to
+// one of them is clicked on this site, tell the counter which file it was. Only the
+// file's name is sent.
+(function () {
+  var END = "https://video-plays.bobbycheren.workers.dev/open?f=";
+  var COUNTED = /^\/angel-media-group\/[a-z0-9._-]+\.(pdf|md)$/i;
+  function onClick(e) {
+    var a = e.target && e.target.closest ? e.target.closest("a[href]") : null;
+    if (!a) return;
+    var u;
+    try { u = new URL(a.getAttribute("href"), location.href); } catch (err) { return; }
+    if (u.host !== location.host || !COUNTED.test(u.pathname)) return;
+    var f = u.pathname.replace(/^\/+/, "").toLowerCase();
+    try {
+      if (navigator.sendBeacon) navigator.sendBeacon(END + encodeURIComponent(f));
+      else fetch(END + encodeURIComponent(f), { method: "POST", mode: "no-cors", keepalive: true });
+    } catch (err) {}
+  }
+  document.addEventListener("click", onClick, true);
+  document.addEventListener("auxclick", function (e) { if (e.button === 1) onClick(e); }, true);
+})();
