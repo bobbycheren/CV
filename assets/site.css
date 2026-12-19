@@ -174,4 +174,4 @@ footer .small{font-size:.85rem}
 .timeline .when{display:block;font-weight:700;font-size:.95rem;letter-spacing:.02em}
 .timeline .what{display:block;font-size:1.08rem}
 .timeline .more{display:block;font-size:.95rem;color:#444}
-
+h1.vh + .feature{margin-top:1.4rem}
