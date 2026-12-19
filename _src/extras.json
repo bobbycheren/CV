@@ -47,8 +47,9 @@
   ],
   [
    "Oxford Mining Co. v. Ohio Gathering Co. (Belmont County, Ohio 2019)",
-   "Won summary judgment on trespass liability and a jury verdict of more than $5.5 million against a pipeline company that blocked the mining of active coal reserves. Affirmed on appeal.",
-   "filings/#tr05"
+   "Won summary judgment on trespass liability and a jury verdict of more than $5.5 million against a pipeline company that blocked the mining of active coal reserves. My work on the case ended with the verdict.",
+   "filings/#tr05",
+   " The Court of Appeals later <a href=\"https://www.supremecourt.ohio.gov/rod/docs/pdf/7/2020/2020-Ohio-1363.pdf\">affirmed</a>, in an opinion that lays out the case’s history."
   ],
   [
    "United States v. Collins (6th Cir. 2016)",
@@ -682,6 +683,9 @@
    "url": "https://harvardlawreview.org/print/vol-130/united-states-v-collins/",
    "after": ".",
    "extra_html": " Listen to the <a href=\"collins-oral-argument/\">oral argument</a>."
+  },
+  "tr05": {
+   "html": "My work on the case ended with the jury verdict. The Seventh District Court of Appeals later <a href=\"https://www.supremecourt.ohio.gov/rod/docs/pdf/7/2020/2020-Ohio-1363.pdf\">affirmed the judgment</a>, <i>Oxford Mining Co. v. Ohio Gathering Co.</i>, 2020-Ohio-1363, in an opinion that lays out the case’s history."
   },
   "sc6": {
    "html": "Commented live on <a href=\"https://www.c-span.org/program/public-affairs-event/review-of-supreme-court-oral-argument-in-mcgirt-v-oklahoma/545921\">C-SPAN</a> after the oral argument."
