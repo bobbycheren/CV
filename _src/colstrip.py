@@ -25,6 +25,8 @@ HT = "https://deq.mt.gov/Files/DEQAdmin/BER/Documents/Transcripts/2019/052219col
 MT = "https://deq.mt.gov/Files/DEQAdmin/BER/Documents/Transcripts/2019/052219ber.PDF"
 RO = "https://deq.mt.gov/files/Public/EA/Documents/mfs/Colstrip/2020-09-09_TalenRescissionOrder.pdf"
 POWER = "https://www.powermag.com/colstrip-power-plant-threatened-by-westmoreland-bankruptcy/"
+NWE = "https://prnewswire.com/news-releases/northwestern-energy-has-new-coal-supply-agreement-for-colstrip-300970234.html"
+SCOTUS = "https://www.supremecourt.gov/DocketPDF/24/24A179/322661/20240816152128107_Appendix%20H%20Westmoreland%20-%20Appendix%20For%20SCOTUS%20Stay%20Application%20-%20MATS%20Rule.pdf"
 YPR = "https://www.ypradio.org/environment-science/2019-12-05/rosebud-mine-renews-colstrip-contract-on-units-3-and-4"
 DM = "https://dailymontanan.com/2021/05/10/rosebud-mine-owner-union-ask-for-veto-on-colstrip-fuel-source-bill/"
 UTD = "https://greenbrierstreetbrief.substack.com/p/unstack-the-deck"
@@ -32,6 +34,7 @@ UTD = "https://greenbrierstreetbrief.substack.com/p/unstack-the-deck"
 BODY = f"""
 <article class="history-page">
 <h1>The Colstrip Coal Case</h1>
+<p class="subtitle">Defending a Montana coal mine through environmental and administrative law, 2019&ndash;2020</p>
 <p class="lede">Units 3 and 4 of the Colstrip power plant in Montana were built to burn coal from the Rosebud Mine, across the road. In 2019 the plant&rsquo;s operator, Talen Montana, got the State&rsquo;s permission to bring in coal from Wyoming instead. For Westmoreland, which owned the mine, I challenged that permission under the same state law that had authorized the plant&rsquo;s construction. In September 2020 the State rescinded it and restored the plant&rsquo;s certificate to what it had been.</p>
 
 <aside class="role">
@@ -47,6 +50,10 @@ BODY = f"""
 <h2>A plant built beside its mine</h2>
 <p>Colstrip sits about 100 miles east of Billings. Its four units together could generate 2,094 megawatts, and they burned coal from the Rosebud Mine, a 25,000-acre operation next to the plant that supplied nearly all of it. Units 3 and 4 operate under a certificate of environmental compatibility and public need first issued in 1976 under Montana&rsquo;s Major Facility Siting Act.</p>
 <p>Our case rested on that certificate. In my words at the May 2019 hearing, the Act &ldquo;forbids amending away the environmental protection that&rsquo;s required by a certificate,&rdquo; and &ldquo;there is a legal requirement under the Major Facility Siting Act to minimize environmental impact by only burning the mine mouth coal.&rdquo; Findings the State made in 1979 had addressed the difference between a plant beside its mine and one that has its coal hauled in. (Hearing Tr. 10&ndash;11, 17&ndash;18.)</p>
+
+<h2>What the mine meant</h2>
+<p>The Rosebud Mine is a 25,000-acre surface mine complex, and Units 3 and 4 are its customer. After Units 1 and 2 shut down at the end of 2019, the mine&rsquo;s sales to Units 3 and 4 have typically run &ldquo;around 6.5 &ndash; 7.0 million tons per year,&rdquo; roughly the seven million tons a year Talen proposed to bring in from Wyoming. In a June 2024 declaration that Westmoreland later filed with its stay papers in the Supreme Court, the company&rsquo;s general counsel said that closing the mine would mean &ldquo;the loss of 337 jobs at the mine,&rdquo; about 28 more indirect jobs, and &ldquo;lost payroll of over $32,377,587.19 annually, not including benefits.&rdquo;</p>
+<p class="small">Sources: <a href="{NWE}">NorthWestern Energy, Dec. 5, 2019</a> (acreage); <a href="{SCOTUS}">Declaration of Jeremy D. Cottrell, June 26, 2024</a>, Supreme Court No. 24A179 (tons, jobs and payroll, as of 2024).</p>
 
 <h2>Bankruptcy, and a new coal plan</h2>
 <p>Westmoreland Coal Company filed for Chapter 11 bankruptcy on October 9, 2018. Its plan would have ended the contracts that supplied Colstrip, and the plant&rsquo;s co-owners told the bankruptcy court that the Rosebud Mine was the plant&rsquo;s only practical source of coal. Talen objected to the plan in January 2019.</p>
@@ -77,8 +84,10 @@ BODY = f"""
 <li><a href="{HT}">Transcript of Proceedings, In the Matter of the Major Facility Siting Act Certificate for Colstrip Units 3 and 4</a>, Board of Environmental Review (May 22, 2019).</li>
 <li><a href="{RO}">Montana Department of Environmental Quality, Order rescinding the 2019 MFSA amendments, with Settlement Agreement</a>, BER Case No. 2019-04 MFSA; Cause No. DV-2019-32 (effective Sept. 8, 2020).</li>
 <li>Aaron Larson, <a href="{POWER}">&ldquo;Colstrip Power Plant Threatened by Westmoreland Bankruptcy,&rdquo;</a> POWER (Jan. 30, 2019).</li>
+<li><a href="{NWE}">&ldquo;NorthWestern Energy Has New Coal Supply Agreement for Colstrip,&rdquo;</a> press release (Dec. 5, 2019).</li>
 <li><a href="{YPR}">&ldquo;Rosebud Mine Renews Colstrip Contract on Units 3 and 4,&rdquo;</a> Yellowstone Public Radio (Dec. 5, 2019).</li>
 <li>Arren Kimbel-Sannit, <a href="{DM}">&ldquo;Rosebud mine owner, union ask for veto on Colstrip fuel source bill,&rdquo;</a> Daily Montanan (May 10, 2021).</li>
+<li><a href="{SCOTUS}">Declaration of Jeremy D. Cottrell</a> (June 26, 2024), first filed with Westmoreland&rsquo;s stay motion in <i>Westmoreland Mining Holdings LLC v. EPA</i>, No. 24-1194 (D.C. Cir.), and reproduced as Appendix H to the stay application in Supreme Court No. 24A179.</li>
 <li>Robert D. Cheren, <a href="{UTD}">&ldquo;Unstack the Deck,&rdquo;</a> Greenbrier Street Brief (Oct. 31, 2026).</li>
 </ul>
 <p class="crosslink">My other litigation histories are <a href="../oxford-mining-case/">The Oxford Mining Case</a>, <a href="../section-321-jobs-case/">The Section 321 Jobs Case</a> and <a href="../clean-power-plan/">The Clean Power Plan Litigation</a>.</p>
