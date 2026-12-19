@@ -76,6 +76,32 @@ EXCERPTS = [
     {"key": "kolstad-embarrassing", "pdf": DEP, "page": 195, "margin": M,
      "highlight": ["Did you know that NRDC", "issued a press release and said that you gave the",
                    "Fisher study an embarrassing grade?"], "above": 30, "below": 30},
+    {"key": "kolstad-cited-recall", "pdf": DEP, "page": 83, "margin": M,
+     "highlight": ["I don't recall seeing anything about", "investigating threatened plant closures in the",
+                   "DeMocker exhibits."], "above": 60, "below": 30},
+    {"key": "kolstad-cited-fte-62", "pdf": DEP, "page": 60, "margin": M,
+     "highlight": ["So if I want to know how many people are", "going to be involuntarily terminated, would FTE",
+                   "numbers like those you found in EPA's documents answer", "that question?"], "above": 70, "below": 20},
+    {"key": "kolstad-cited-fte-63", "pdf": DEP, "page": 61, "margin": M,
+     "highlight": ["No, they would not answer that question.", "They don't answer the question how many",
+                   "people are going to involuntarily terminate as a", "result of EPA actions?", "That's correct."],
+     "above": 20, "below": 30},
+    {"key": "kolstad-cited-sab", "pdf": DEP, "page": 225, "margin": M,
+     "highlight": ["although I think that, strictly speaking, this is an", "important document, and probably things like that",
+                   "should be cleared with the SAB."], "above": 40, "below": 40},
+    {"key": "kolstad-cited-public-interest", "pdf": DEP, "page": 260, "margin": M,
+     "highlight": ["would say that I really don't think that serves the", "public interest.", "It will take manpower,",
+                   "and to very questionable ends."], "above": 70, "below": 20},
+    {"key": "kolstad-cited-study", "pdf": DEP, "page": 261, "margin": M,
+     "highlight": ["I think the judge could ask for a study", "of which mines were impacted by closed power plants."],
+     "above": 90, "below": 60},
+    {"key": "kolstad-cited-purpose", "pdf": DEP, "page": 262, "margin": M,
+     "highlight": ["could order a report.", "It's beyond my expertise. I don't really see a purpose."],
+     "above": 60, "below": 30},
+    {"key": "kolstad-cited-public-record", "pdf": DEP, "page": 124, "margin": M,
+     "highlight": ["You could -- we certainly know which", "plants have closed, that's public record.",
+                   "you could go back and you could get a", "better idea of the reasons for the closure",
+                   "It may be that they filed documents", "with the PUC in their jurisdiction"], "above": 40, "below": 40},
     {"key": "hearing-reports", "pdf": HR, "page": 25, "margin": M,
      "highlight": ["But if Your Honor would like a copy of", "Dr. McGartland's report or Dr. Kolstad's, I am happy to provide them."], "above": 180, "below": 60},
     {"key": "hearing-cheren", "pdf": HR, "page": 27, "margin": M,
@@ -178,6 +204,16 @@ BODY = f"""
 {fig("kolstad-incomplete", D + "#page=185", "Page 208: the $2,000 review, and another reviewer&rsquo;s incomplete.", "Deposition page about NRDC paying $2,000 for the review and another reviewer giving an incomplete")}
 {fig("kolstad-bad-grades", D + "#page=188", "Page 211.", "Deposition page: I've gotten a few bad grades in my day. I doubt that.")}
 {fig("kolstad-embarrassing", D + "#page=195", "Page 225: NRDC&rsquo;s press release.", "Deposition page asking whether Kolstad knew NRDC called his grade embarrassing")}
+<h3>What Judge Bailey cited</h3>
+<p>Judge Bailey relied on Professor Kolstad&rsquo;s testimony in two rulings: his October 17, 2016 opinion granting us summary judgment and his January 11, 2017 final order. These are the deposition pages he cited, with the testimony he relied on highlighted.</p>
+{fig("kolstad-cited-recall", D + "#page=83", "Page 85. Quoted in the October 17, 2016 opinion, at 54, and in the January 11, 2017 final order, at 18.", "Deposition page: I don't recall seeing anything about investigating threatened plant closures in the DeMocker exhibits")}
+{fig("kolstad-cited-fte-62", D + "#page=60", "Page 62. Cited with page 63 in the October 17, 2016 opinion, at 54, and in the January 11, 2017 final order, at 18.", "Deposition page asking whether EPA's FTE numbers tell how many people will be involuntarily terminated")}
+{fig("kolstad-cited-fte-63", D + "#page=61", "Page 63.", "Deposition page: No, they would not answer that question")}
+{fig("kolstad-cited-sab", D + "#page=225", "Page 255. Quoted in the January 11, 2017 final order, at 20.", "Deposition page: this is an important document, and probably things like that should be cleared with the SAB")}
+{fig("kolstad-cited-public-interest", D + "#page=260", "Page 293. Pages 292 to 295 are cited in the January 11, 2017 final order, at 21.", "Deposition page: I really don't think that serves the public interest")}
+{fig("kolstad-cited-study", D + "#page=261", "Page 294.", "Deposition page: I think the judge could ask for a study of which mines were impacted by closed power plants")}
+{fig("kolstad-cited-purpose", D + "#page=262", "Page 295.", "Deposition page: he could order a report; I don't really see a purpose")}
+{fig("kolstad-cited-public-record", D + "#page=124", "Page 126, lines 18 to 25. Cited in the January 11, 2017 final order, at 25.", "Deposition page: we certainly know which plants have closed, that's public record")}
 <p>The <a href="{D}">full deposition transcript</a> is on this site, with <a href="{DT}">its full text</a>.</p>
 
 <h2>The remedy hearing</h2>
@@ -197,6 +233,7 @@ BODY = f"""
 <li><i>In re McCarthy</i>, 636 F. App&rsquo;x 142 (4th Cir. 2015).</li>
 <li><a href="{D}">Deposition of Charles D. Kolstad, Ph.D.</a>, <i>Murray Energy Corp. v. McCarthy</i>, No. 5:14-cv-39 (N.D. W. Va. June 8, 2016).</li>
 <li><a href="{H}">Transcript of Status Conference</a>, <i>Murray Energy Corp. v. McCarthy</i>, No. 5:14-cv-39 (N.D. W. Va. Dec. 15, 2016).</li>
+<li>Memorandum Opinion and Order, <i>Murray Energy Corp. v. McCarthy</i>, No. 5:14-cv-39, ECF No. 293 (N.D. W. Va. Oct. 17, 2016).</li>
 <li><i>Murray Energy Corp. v. McCarthy</i>, 232 F. Supp. 3d 895 (N.D. W. Va. 2017).</li>
 <li><i>Murray Energy Corp. v. Administrator of EPA</i>, 861 F.3d 529 (4th Cir. 2017).</li>
 <li>Supreme Court docket, No. 17-478 (certiorari denied Jan. 8, 2018).</li>
