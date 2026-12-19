@@ -11,6 +11,37 @@ APPLE = "https://music.apple.com/us/artist/b-landrum/1384184782"
 NYU = "https://findingaids.library.nyu.edu/fales/mss_483"
 SPOTIFY = "https://open.spotify.com/artist/5TLc3RfCmzItpHA4hML1hI"
 
+SCRIPT = "angel-media-group/songs-for-summer-episode-one-script.pdf"
+SCRIPT_MD = "songs-for-summer-episode-one.md"
+X = (100, 550)
+
+def _p(page, y0, y1, xr=X):
+    return (xr[0], y0, xr[1], y1, page)
+
+# Script excerpts: crops only, no highlights. Pieces are (x0, y0, x1, y1, page).
+EXCERPTS = [
+    {"key": "sfs-cover", "pdf": SCRIPT, "page": 1, "dpi": 160, "highlight": [], "pieces": [(150, 200, 462, 372)]},
+    {"key": "sfs-rise", "pdf": SCRIPT, "page": 2, "dpi": 160, "highlight": [], "pieces": [_p(2, 118, 507)]},
+    {"key": "sfs-destiny", "pdf": SCRIPT, "page": 4, "dpi": 160, "highlight": [], "pieces": [_p(4, 66, 156), _p(4, 518, 621)]},
+    {"key": "sfs-gift", "pdf": SCRIPT, "page": 5, "dpi": 160, "highlight": [], "pieces": [_p(5, 420, 565)]},
+    {"key": "sfs-take-this-gift", "pdf": SCRIPT, "page": 6, "dpi": 160, "highlight": [], "pieces": [_p(6, 512, 696)]},
+    {"key": "sfs-horizons", "pdf": SCRIPT, "page": 9, "dpi": 160, "highlight": [], "pieces": [_p(9, 553, 720)]},
+    {"key": "sfs-founding", "pdf": SCRIPT, "page": 14, "dpi": 160, "highlight": [], "pieces": [_p(14, 210, 558)]},
+    {"key": "sfs-uncle-mel", "pdf": SCRIPT, "page": 14, "dpi": 160, "highlight": [], "pieces": [_p(14, 563, 722), _p(15, 66, 265)]},
+    {"key": "sfs-basement", "pdf": SCRIPT, "page": 15, "dpi": 160, "highlight": [], "pieces": [_p(15, 268, 621)]},
+    {"key": "sfs-dreams", "pdf": SCRIPT, "page": 16, "dpi": 160, "highlight": [], "pieces": [_p(16, 262, 429)]},
+    {"key": "sfs-thats-hot", "pdf": SCRIPT, "page": 17, "dpi": 160, "highlight": [], "pieces": [_p(17, 92, 140), _p(17, 423, 551)]},
+    {"key": "sfs-dj-please", "pdf": SCRIPT, "page": 20, "dpi": 160, "highlight": [], "pieces": [_p(20, 186, 418)]},
+    {"key": "sfs-ending", "pdf": SCRIPT, "page": 24, "dpi": 160, "highlight": [], "pieces": [_p(24, 255, 423)]},
+]
+
+
+def fig(key, page, cap):
+    return (f'<figure class="xcerpt script"><a href="songs-for-summer-episode-one-script.pdf#page={page}">'
+            f'<img src="../assets/amg/{key}.webp" alt="Songs for Summer script excerpt: {cap}" loading="lazy" decoding="async"></a>'
+            f'<figcaption>{cap}</figcaption></figure>')
+
+
 BODY = f"""
 <article class="history-page">
 <h1>Angel Media Group</h1>
@@ -34,6 +65,52 @@ BODY = f"""
 <p>We produced one full-length audio pilot: the first episode of <i>Songs for Summer</i>, an autobiographical show about Brandon. That episode tells the basement story, how we met and made the first song, and it ends with the song playing at the school dance.</p>
 <p>Brandon now records as B Landrum. His music is on <a href="{APPLE}">Apple Music</a> and <a href="{SPOTIFY}">Spotify</a>.</p>
 
+<h2>The script</h2>
+<p>With Brandon&rsquo;s permission, I&rsquo;m releasing the script for the first episode of <i>Songs for Summer</i> here, for the first time.</p>
+{fig("sfs-cover", 1, "The title page.")}
+<p>The episode, &ldquo;The Beginning,&rdquo; is told almost entirely in song. It opens on a Sunday morning, with Brandon&rsquo;s mom singing him and his brother out of bed for church. After a sermon on destiny, his grandad gives him a keyboard synthesizer and tells him, in song, to take the gift and share it.</p>
+<p>In Act Two, his dad drives the boys to school singing about the horizon. Brandon freezes in front of Destiny, the girl whose locker is next to his, and stumbles through math, history and chemistry. After school he carries the new keyboard to the small auditorium, where he and Eric meet me. I take them back to my house, explain how Mel set me up with the equipment, and we make our first song in the basement.</p>
+<p>In Act Three, the song goes around the halls on burned CDs, Dennis calls it hot, and Brandon talks the DJ into playing it at the dance for Destiny. She dances with him, but in the last song she tells him she has to follow the path her family has planned for her. The episode ends with Brandon asking, &ldquo;What do I do now?&rdquo;</p>
+<p>Some of my favorite parts:</p>
+{fig("sfs-rise", 2, "Act One opens: Mom sings the boys out of bed.")}
+{fig("sfs-destiny", 4, "The sermon on destiny, and Brandon&rsquo;s answer.")}
+{fig("sfs-gift", 5, "Grandad brings the gift.")}
+{fig("sfs-take-this-gift", 6, "Brandon takes the gift.")}
+{fig("sfs-horizons", 9, "Dad, on the drive to school.")}
+{fig("sfs-founding", 14, "The small auditorium, where we met.")}
+{fig("sfs-uncle-mel", 14, "My verse about Mel and the equipment.")}
+{fig("sfs-basement", 15, "The basement.")}
+{fig("sfs-dreams", 16, "Making the first song.")}
+{fig("sfs-thats-hot", 17, "The next day at school, with Dennis.")}
+{fig("sfs-dj-please", 20, "The DJ plays it at the dance.")}
+{fig("sfs-ending", 24, "How the episode ends.")}
+<p class="cta"><a class="button" href="songs-for-summer-episode-one-script.pdf">Read the full script (PDF)</a> <a class="button ghost" href="{SCRIPT_MD}">Full text in Markdown</a></p>
+<p>I&rsquo;m not sharing the audio, because it was a rough pilot and we don&rsquo;t want to post it. If you&rsquo;re interested in producing <i>Songs for Summer</i>, <a href="mailto:bobbycheren@gmail.com">reach out to me</a> and I&rsquo;ll connect you with Brandon.</p>
+<p class="small">&copy; Brandon Landrum. All rights reserved. <i>Songs for Summer</i>, Episode One, &ldquo;The Beginning,&rdquo; written by Brandon Landrum, is posted here with his permission. No part of the script may be reproduced, performed, recorded or adapted without his permission.</p>
+
 <p class="crosslink"><a href="../about/">Back to About</a></p>
 </article>
 """
+
+
+def markdown(root):
+    """Full text of the script for AI readers, page by page, with the rights notice."""
+    import os, subprocess
+    pdf = os.path.join(root, SCRIPT)
+    n = int(subprocess.run(["pdfinfo", pdf], capture_output=True, text=True).stdout.split("Pages:")[1].split()[0])
+    out = ["---",
+           'title: "Songs for Summer, Episode One: The Beginning"',
+           "author: Brandon Landrum",
+           "rights: \"© Brandon Landrum. All rights reserved. Posted with his permission. No part of the script may be reproduced, performed, recorded or adapted without his permission.\"",
+           "pdf: https://bobbycheren.com/" + SCRIPT,
+           "page: https://bobbycheren.com/" + PATH,
+           "---", "",
+           "# Songs for Summer, Episode One: \"The Beginning\"", "",
+           "Written by Brandon Landrum. © Brandon Landrum. All rights reserved. Posted on bobbycheren.com with his permission.", "",
+           "_Text extracted from the PDF; the PDF is the authoritative copy._", ""]
+    for p in range(1, n + 1):
+        t = subprocess.run(["pdftotext", "-layout", "-f", str(p), "-l", str(p), pdf, "-"], capture_output=True, text=True).stdout
+        t = "\n".join(l.rstrip() for l in t.splitlines()).strip("\n")
+        out += [f"## PDF page {p} of {n}", "", "```text", t, "```", ""]
+    with open(os.path.join(root, PATH, SCRIPT_MD), "w", encoding="utf-8") as f:
+        f.write("\n".join(out))

@@ -177,3 +177,4 @@ footer .small{font-size:.85rem}
 h1.vh + .feature{margin-top:1.4rem}
 .xcerpt.narrow{max-width:20rem;margin-left:auto;margin-right:auto}
 .amg-logo{margin:1.2rem auto 1.4rem;max-width:22rem;text-align:center}.amg-logo img{display:block;width:100%;height:auto;border-radius:6px}.amg-logo figcaption{font-size:.85rem;color:var(--muted);margin-top:.35rem}
+.xcerpt.script{max-width:26rem;margin-left:auto;margin-right:auto}

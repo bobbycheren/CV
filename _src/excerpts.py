@@ -66,7 +66,17 @@ def render(x, outdir="cpp"):
     img = Image.alpha_composite(img.convert("RGBA"), over).convert("RGB")
     if x.get("pieces"):
         # Two-column pages: crop each column piece and stack them in reading order.
-        parts = [img.crop((int(a * sx), int(b * sy), int(c * sx), int(d * sy))) for a, b, c, d in x["pieces"]]
+        # A piece may name another page as a fifth value (shown without highlights).
+        def other(pg):
+            import pymupdf
+            with tempfile.TemporaryDirectory() as d2:
+                pymupdf.open(pdf)[pg - 1].get_pixmap(dpi=x.get("dpi", DPI)).save(f"{d2}/q.png")
+                return Image.open(f"{d2}/q.png").convert("RGB")
+        parts = []
+        for pc in x["pieces"]:
+            a, b, c, d = pc[:4]
+            src = img if len(pc) < 5 or pc[4] == x["page"] else other(pc[4])
+            parts.append(src.crop((int(a * sx), int(b * sy), int(c * sx), int(d * sy))))
         gap = 18
         w = max(p.width for p in parts)
         out_img = Image.new("RGB", (w, sum(p.height for p in parts) + gap * (len(parts) - 1)), "white")
@@ -93,9 +103,9 @@ def render(x, outdir="cpp"):
 
 if __name__ == "__main__":
     sys.path.insert(0, os.path.dirname(__file__))
-    import cpp, jobs, dea
-    which = sys.argv[1:] or ["cpp", "jobs", "dea"]
-    for mod, d in ((cpp, "cpp"), (jobs, "jobs"), (dea, "dea")):
+    import cpp, jobs, dea, amg
+    which = sys.argv[1:] or ["cpp", "jobs", "dea", "amg"]
+    for mod, d in ((cpp, "cpp"), (jobs, "jobs"), (dea, "dea"), (amg, "amg")):
         if d not in which:
             continue
         os.makedirs(os.path.join(ROOT, "assets", d), exist_ok=True)
