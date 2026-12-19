@@ -30,7 +30,7 @@ IMAGE = "assets/bills/social.jpg"
 VIDEOS = {
     "more-cops-on-the-beat": ("more-cops-on-the-beat", "More Cops on the Beat", "", "PT37S", "2026-11-21"),
     "a-moments-notice": ("firearms-appreciation-day", "Firearms Appreciation Day", "With State Senator Lance Wheeler.", "PT46S", "2026-12-12T13:40:00-05:00"),
-    "who-gets-disarmed-in-west-virginia": ("who-gets-disarmed", "Who Gets Disarmed in West Virginia", "", "PT49S", None),
+    "who-gets-disarmed-in-west-virginia": ("who-gets-disarmed", "Who Gets Disarmed in West Virginia", "", "PT49S", "2026-11-14"),
     "three-years-if-you-want-them": ("three-years", "Three Years, If You Want Them", "", "PT46S", "2026-11-07"),
 }
 
