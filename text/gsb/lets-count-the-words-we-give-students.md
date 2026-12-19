@@ -102,7 +102,7 @@ We have already agreed to take the phones out of the classroom, and there turned
 
 ---
 
-*Bobby Cheren is Senior Counsel at Empower Oversight, chairman of the West Virginia Health Care Authority, and Chief Strategy Officer of Partners for Care. He writes The Greenbrier Street Brief from an apartment across from the Capitol. Views here are his own. The Cleveland account is from memory, and the scholarship terms there are as they were described at the time.*
+*Bobby Cheren is Senior Counsel at Empower Oversight, chairman of the West Virginia Health Care Authority, and unpaid Chief Strategy Officer of Partners for Care. He writes The Greenbrier Street Brief from an apartment across from the Capitol. Views here are his own. The Cleveland account is from memory, and the scholarship terms there are as they were described at the time.*
 
 ---
 
