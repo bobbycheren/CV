@@ -27,6 +27,9 @@ GENRES = {
     "papers": "Paper",
     "resources": "Guide",
     "reports": "Report",
+    "regulations": "Regulation",
+    "statutes": "Statute",
+    "memos": "Memorandum",
 }
 AI_BOTS = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-User", "Claude-SearchBot",
            "anthropic-ai", "PerplexityBot", "Perplexity-User", "Google-Extended", "Applebot-Extended",

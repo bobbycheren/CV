@@ -25,11 +25,18 @@ def norm(t):
     return re.sub(r"[^a-z0-9§]", "", t.lower().replace("’", "'"))
 
 def find(ws, phrase):
+    # A leading "#2 " picks the second place the phrase appears on the page, and so on.
+    nth = 1
+    m = re.match(r"#(\d+) ", phrase)
+    if m:
+        nth, phrase = int(m.group(1)), phrase[m.end():]
     target = [norm(t) for t in phrase.split() if norm(t)]
     seq = [(i, norm(w[4])) for i, w in enumerate(ws) if norm(w[4])]
     for s in range(len(seq) - len(target) + 1):
         if all(seq[s + k][1] == target[k] for k in range(len(target))):
-            return [ws[seq[s + k][0]] for k in range(len(target))]
+            nth -= 1
+            if nth == 0:
+                return [ws[seq[s + k][0]] for k in range(len(target))]
     raise SystemExit(f"phrase not found on page: {phrase!r}")
 
 def render(x, outdir="cpp"):
@@ -44,7 +51,7 @@ def render(x, outdir="cpp"):
         # MuPDF substitutes a serif face for briefs whose fonts are not embedded,
         # where pdftoppm falls back to a sans face that does not look like the filing.
         import pymupdf
-        pymupdf.open(pdf)[x["page"] - 1].get_pixmap(dpi=DPI).save(f"{d}/p.png")
+        pymupdf.open(pdf)[x["page"] - 1].get_pixmap(dpi=x.get("dpi", DPI)).save(f"{d}/p.png")
         img = Image.open(f"{d}/p.png").convert("RGB")
     sx, sy = img.width / pw, img.height / ph
     over = Image.new("RGBA", img.size, (0, 0, 0, 0))
@@ -57,11 +64,29 @@ def render(x, outdir="cpp"):
     for x0, y0, x1, y1 in rows.values():
         dr.rectangle([x0 * sx - 3, y0 * sy - 2, x1 * sx + 3, y1 * sy + 3], fill=(255, 226, 64, 110))
     img = Image.alpha_composite(img.convert("RGBA"), over).convert("RGB")
-    if x.get("crop") != "full":
+    if x.get("pieces"):
+        # Two-column pages: crop each column piece and stack them in reading order.
+        parts = [img.crop((int(a * sx), int(b * sy), int(c * sx), int(d * sy))) for a, b, c, d in x["pieces"]]
+        gap = 18
+        w = max(p.width for p in parts)
+        out_img = Image.new("RGB", (w, sum(p.height for p in parts) + gap * (len(parts) - 1)), "white")
+        y = 0
+        dr2 = ImageDraw.Draw(out_img)
+        for i, p in enumerate(parts):
+            if i:
+                dr2.line([(int(w * 0.1), y - gap // 2), (int(w * 0.9), y - gap // 2)], fill=(200, 200, 200), width=1)
+            out_img.paste(p, (0, y))
+            y += p.height + gap
+        img = out_img
+    elif x.get("crop") != "full":
         ys = [w[1] for w in hits] + [w[3] for w in hits]
         top = max(0, (min(ys) - x.get("above", 60)) * sy)
         bot = min(img.height, (max(ys) + x.get("below", 60)) * sy)
-        img = img.crop((int(pw * 0.06 * sx), int(top), int(img.width - pw * 0.06 * sx), int(bot)))
+        left, right = (x["xr"][0] * sx, x["xr"][1] * sx) if x.get("xr") else (pw * 0.06 * sx, img.width - pw * 0.06 * sx)
+        img = img.crop((int(left), int(top), int(right), int(bot)))
+    elif x.get("xr"):
+        top, bot = x.get("yr", (0, ph))
+        img = img.crop((int(x["xr"][0] * sx), int(top * sy), int(x["xr"][1] * sx), int(bot * sy)))
     out = os.path.join(ROOT, "assets", outdir, x["key"] + ".webp")
     img.save(out, "WEBP", quality=82)
     return out, img.size

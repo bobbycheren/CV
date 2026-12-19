@@ -18,6 +18,24 @@
   "iso": "2026-11"
  },
  {
+  "key": "doc-cfr-1303",
+  "title": "21 C.F.R. Part 1303, Quotas (2025 edition)",
+  "cite": "DEA’s quota regulations as they stand today, 21 C.F.R. pt. 1303 (revised as of Apr. 1, 2025), U.S. Government Publishing Office",
+  "section": "appellate",
+  "pdf": "pdf/regulations/2025-04-01-21-cfr-part-1303-quotas.pdf",
+  "genre": "Regulation",
+  "iso": "2025-04-01"
+ },
+ {
+  "key": "doc-usc-826",
+  "title": "21 U.S.C. § 826, Production Quotas for Controlled Substances (2021 edition)",
+  "cite": "21 U.S.C. § 826 (2021 ed.), including subsection (i), added by the SUPPORT for Patients and Communities Act, Pub. L. 115-271, § 3282(a), 132 Stat. 3954 (Oct. 24, 2018)",
+  "section": "appellate",
+  "pdf": "pdf/statutes/2021-21-usc-826-production-quotas.pdf",
+  "genre": "Statute",
+  "iso": "2021-21"
+ },
+ {
   "key": "br00c",
   "title": "Reply Brief for Petitioners",
   "cite": "United States Supreme Court, West Virginia v. EPA, No. 20-1530 (Aug. 24, 2021)",
@@ -72,6 +90,15 @@
   "iso": "2020-03-09"
  },
  {
+  "key": "doc-oig-19-05",
+  "title": "Review of the Drug Enforcement Administration’s Regulatory and Enforcement Efforts to Control the Diversion of Opioids",
+  "cite": "U.S. Department of Justice, Office of the Inspector General, Evaluation and Inspections Division Report 19-05 (September 2019, revised)",
+  "section": "appellate",
+  "pdf": "pdf/reports/2019-09-doj-oig-review-dea-opioid-diversion.pdf",
+  "genre": "Report",
+  "iso": "2019-09"
+ },
+ {
   "key": "br03",
   "title": "Amicus Curiae Brief of Competitive Enterprise Institute, in Support of Petitioner",
   "cite": "United States Supreme Court, Minerva Dairy v. Pfaff (April 2019)",
@@ -90,6 +117,15 @@
   "iso": "2018-07-30"
  },
  {
+  "key": "doc-dea-final-rule",
+  "title": "Controlled Substances Quotas, Final Rule",
+  "cite": "Drug Enforcement Administration, Controlled Substances Quotas, 83 Fed. Reg. 32,784 (July 16, 2018), FR Doc. 2018-15141, Docket No. DEA-480",
+  "section": "appellate",
+  "pdf": "pdf/regulations/2018-07-16-dea-controlled-substances-quotas-final-rule.pdf",
+  "genre": "Regulation",
+  "iso": "2018-07-16"
+ },
+ {
   "key": "am05",
   "title": "Controlled Substances Quotas",
   "cite": "83 Fed. Reg. 17,329 (2018), Docket No. DEA-480",
@@ -105,6 +141,15 @@
   "section": "appellate",
   "pdf": "pdf/briefs/2018-03-01-west-virginia-v-dea-abeyance-motion.pdf",
   "genre": "Brief",
+  "iso": "2018-03-01"
+ },
+ {
+  "key": "doc-ag-memo-quota",
+  "title": "Memorandum on the Aggregate Production Quota",
+  "cite": "Memorandum from the Attorney General to the Acting Administrator of the Drug Enforcement Administration, Aggregate Production Quota (Mar. 1, 2018)",
+  "section": "appellate",
+  "pdf": "pdf/memos/2018-03-01-attorney-general-memo-aggregate-production-quota.pdf",
+  "genre": "Memorandum",
   "iso": "2018-03-01"
  },
  {

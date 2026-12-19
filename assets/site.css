@@ -165,3 +165,13 @@ footer .small{font-size:.85rem}
 .history-page h3{font-size:1.1rem;font-variant:small-caps;letter-spacing:.03em;margin:1.4rem 0 .5rem}
 .history-page h1:has(+ .subtitle){margin-bottom:.3rem}
 .history-page .subtitle{font-size:1.25rem;font-weight:600;margin:0 0 1rem;text-wrap:balance}
+.timeline{margin:1.4rem 0 1.8rem;padding:1rem 1.2rem;background:#f4f1e8;border-left:4px solid var(--navy);border-radius:4px}
+.timeline h2{margin:0 0 .6rem}
+.timeline ol{list-style:none;margin:0;padding:0}
+.timeline li{position:relative;padding:0 0 .9rem 1.4rem;border-left:2px solid var(--rule);margin-left:.35rem}
+.timeline li:last-child{padding-bottom:0;border-left-color:transparent}
+.timeline li::before{content:"";position:absolute;left:-7px;top:.35rem;width:12px;height:12px;border-radius:50%;background:var(--navy)}
+.timeline .when{display:block;font-weight:700;font-size:.95rem;letter-spacing:.02em}
+.timeline .what{display:block;font-size:1.08rem}
+.timeline .more{display:block;font-size:.95rem;color:#444}
+
