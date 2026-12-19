@@ -20,6 +20,8 @@ LINK_TEXT = "Learn more about the Oxford Mining case"
 EXCERPTS = []
 
 OP = "https://www.supremecourt.ohio.gov/rod/docs/pdf/7/2020/2020-Ohio-1363.pdf"
+HOSTED = "pdf/outcomes/2020-03-30-oxford-mining-v-ohio-gathering-opinion.pdf"
+DOC = "documents/2020-03-30-oxford-mining-v-ohio-gathering-opinion/"
 ROD = "https://greenbrierstreetbrief.substack.com/p/the-range-of-danger"
 
 BODY = f"""
@@ -63,7 +65,7 @@ BODY = f"""
 <p class="small">From <a href="{ROD}">&ldquo;The Range of Danger&rdquo;</a> (Nov. 18, 2026).</p>
 
 <h2>The appeal</h2>
-<p>Ohio Gathering appealed, and Oxford cross-appealed on punitive damages. I did not work on the appeal. On March 30, 2020, the Seventh District Court of Appeals affirmed the judgment in every respect. <a href="{OP}"><i>Oxford Mining Co. v. Ohio Gathering Co.</i>, 2020-Ohio-1363</a>. Judge Carol Ann Robb wrote for a unanimous panel. The opinion is the best public account of the case, and the history on this page draws on it.</p>
+<p>Ohio Gathering appealed, and Oxford cross-appealed on punitive damages. I did not work on the appeal. On March 30, 2020, the Seventh District Court of Appeals affirmed the judgment in every respect. <a href="{OP}"><i>Oxford Mining Co. v. Ohio Gathering Co.</i>, 2020-Ohio-1363</a>. Judge Carol Ann Robb wrote for a unanimous panel. The opinion is the best public account of the case, and the history on this page draws on it. It is <a href="../../{HOSTED}">on this site</a>, with <a href="../../{DOC}text/">its full text</a>, and on the <a href="{OP}">Supreme Court of Ohio&rsquo;s website</a>.</p>
 <ul class="entries">
 <li><b>Notice:</b> the recorded memoranda gave Ohio Gathering notice of Oxford&rsquo;s rights, and in any event &ldquo;a reasonable person could not find Ohio Gathering lacked actual notice that Oxford possessed some pre-existing strip mining rights in the property affected by the pipeline.&rdquo; (&para; 65.)</li>
 <li><b>Mitigation:</b> the trial court did not abuse its discretion in refusing the mitigation instruction. (&para;&para; 84&ndash;86.)</li>
@@ -72,7 +74,7 @@ BODY = f"""
 
 <h2>Sources</h2>
 <ul class="entries small sources">
-<li><a href="{OP}"><i>Oxford Mining Co., L.L.C. v. Ohio Gathering Co., L.L.C.</i>, 2020-Ohio-1363</a>, No. 19 BE 0016 (Ohio Ct. App. 7th Dist. Mar. 30, 2020), on appeal from No. 17-CV-418 (C.P. Belmont County).</li>
+<li><a href="../../{HOSTED}"><i>Oxford Mining Co., L.L.C. v. Ohio Gathering Co., L.L.C.</i>, 2020-Ohio-1363</a>, No. 19 BE 0016 (Ohio Ct. App. 7th Dist. Mar. 30, 2020), on appeal from No. 17-CV-418 (C.P. Belmont County). <a href="{OP}">Court&rsquo;s copy</a>.</li>
 <li>Robert D. Cheren, <a href="{ROD}">&ldquo;The Range of Danger,&rdquo;</a> Greenbrier Street Brief (Nov. 18, 2026).</li>
 </ul>
 <p class="crosslink">My other litigation histories are <a href="../colstrip-case/">The Colstrip Coal Case</a>, <a href="../section-321-jobs-case/">The Section 321 Jobs Case</a> and <a href="../clean-power-plan/">The Clean Power Plan Litigation</a>.</p>

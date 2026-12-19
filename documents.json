@@ -168,6 +168,31 @@
    "words": 15770
   },
   {
+   "title": "Opinion and Judgment Entry",
+   "citation": "Court of Appeals of Ohio, Seventh Appellate District, Oxford Mining Co., L.L.C. v. Ohio Gathering Co., L.L.C., 2020-Ohio-1363, No. 19 BE 0016 (Mar. 30, 2020)",
+   "type": "Court decision",
+   "date": "2020-03-30",
+   "collection": "litigation",
+   "section": "Trial Practice",
+   "authors": null,
+   "contribution": {
+    "matter": "Oxford Mining Co., LLC v. Ohio Gathering Co., LLC",
+    "matter_description": "Successfully obtained summary judgment on liability for trespass and a jury verdict for over $5.5 million against a gas pipeline company for preventing the mining of active coal reserves. Deposed defendant’s lead damages expert Jeffrey R. Kern, defendant’s land services company responsible for due diligence and right of way acquisition, and a key landowner and witness."
+   },
+   "canonical_url": "https://bobbycheren.com/documents/2020-03-30-oxford-mining-v-ohio-gathering-opinion/",
+   "pdf_url": "https://bobbycheren.com/pdf/outcomes/2020-03-30-oxford-mining-v-ohio-gathering-opinion.pdf",
+   "full_text": [
+    {
+     "part": 1,
+     "pages": "1-35",
+     "html_url": "https://bobbycheren.com/documents/2020-03-30-oxford-mining-v-ohio-gathering-opinion/text/",
+     "markdown_url": "https://bobbycheren.com/text/2020-03-30-oxford-mining-v-ohio-gathering-opinion.md"
+    }
+   ],
+   "pdf_pages": 35,
+   "words": 13679
+  },
+  {
    "title": "Amici Curiae Brief of Oklahoma District Attorneys, in Support of Respondent",
    "citation": "United States Supreme Court, McGirt v. Oklahoma (March 2020)",
    "type": "Brief",

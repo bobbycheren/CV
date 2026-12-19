@@ -54,6 +54,15 @@
   "iso": "2020-06-04"
  },
  {
+  "key": "doc-oxford-opinion",
+  "title": "Opinion and Judgment Entry",
+  "cite": "Court of Appeals of Ohio, Seventh Appellate District, Oxford Mining Co., L.L.C. v. Ohio Gathering Co., L.L.C., 2020-Ohio-1363, No. 19 BE 0016 (Mar. 30, 2020)",
+  "section": "trial",
+  "pdf": "pdf/outcomes/2020-03-30-oxford-mining-v-ohio-gathering-opinion.pdf",
+  "genre": "Court decision",
+  "iso": "2020-03-30"
+ },
+ {
   "key": "br02",
   "title": "Amici Curiae Brief of Oklahoma District Attorneys, in Support of Respondent",
   "cite": "United States Supreme Court, McGirt v. Oklahoma (March 2020)",
