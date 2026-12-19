@@ -522,7 +522,8 @@ page("about/", "About",
 
 # ---------- Angel Media Group (linked from About only) ----------
 import amg
-page(amg.PATH, amg.TITLE, amg.DESC, amg.BODY, og_type="article")
+page(amg.PATH, amg.TITLE, amg.DESC, amg.BODY, og_type="article", image=BASE + "assets/amg/social.jpg",
+     extra_head='<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:image:alt" content="AMG, Angel Media Group, in yellow letters on black">\n')
 
 # ---------- Experience ----------
 exp = "".join([
