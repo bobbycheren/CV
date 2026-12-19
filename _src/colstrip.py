@@ -37,7 +37,7 @@ BODY = f"""
 <aside class="role">
 <p class="sub">My role</p>
 <ul class="entries small">
-<li>Led Westmoreland&rsquo;s challenge at BakerHostetler, from the first filings in 2019 through the settlement in 2020.</li>
+<li>Helped lead Westmoreland&rsquo;s challenge at BakerHostetler, from the first filings in 2019 through the settlement in 2020.</li>
 <li>Challenged the certificate amendment in a contested case before the Montana Board of Environmental Review, and challenged the Department of Environmental Quality&rsquo;s compliance with the Montana Environmental Policy Act in state court in Rosebud County.</li>
 <li>Argued Westmoreland&rsquo;s emergency motion before the Board&rsquo;s hearing examiner (May 22, 2019).</li>
 <li>Deposed Eric Petritz of Talen Montana, David E.B. Strohm II of Trinity Consultants, Dr. Lisa Kirk of Enviromin and David Klemp, chief of DEQ&rsquo;s Air Quality Bureau (August 2020).</li>
