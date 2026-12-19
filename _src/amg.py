@@ -85,6 +85,7 @@ BODY = f"""
 {fig("sfs-thats-hot", 17, "The next day at school, with Dennis.")}
 {fig("sfs-dj-please", 20, "The DJ plays it at the dance.")}
 <p>The song Brandon sings to Destiny at the dance is &ldquo;What&rsquo;s Up.&rdquo; He released it as a single under the name B Landrum, and you can hear it <a href="{WHATS_UP}">on Apple Music</a>.</p>
+<iframe class="music-embed" title="&ldquo;What&rsquo;s Up&rdquo; by B Landrum on Apple Music" loading="lazy" allow="autoplay *; encrypted-media *; fullscreen *; clipboard-write" height="175" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" src="https://embed.music.apple.com/us/album/whats-up/1616586810?i=1616586811"></iframe>
 {fig("sfs-ending", 24, "How the episode ends.")}
 <p class="cta"><a class="button" href="songs-for-summer-episode-one-script.pdf">Read the full script (PDF)</a> <a class="button ghost" href="songs-for-summer/">Read it as a web page</a> <a class="button ghost" href="{SCRIPT_MD}">Full text in Markdown</a></p>
 <p>I&rsquo;m not sharing the audio. The pilot was full length, but it didn&rsquo;t have final instrumentation, vocals or mastering, and we don&rsquo;t want to post it. If you&rsquo;re interested in producing <i>Songs for Summer</i>, <a href="mailto:bobbycheren@gmail.com">reach out to me</a> and I&rsquo;ll connect you with Brandon.</p>

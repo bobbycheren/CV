@@ -196,4 +196,4 @@ h1.vh + .feature{margin-top:1.4rem}
 .screenplay .sp-line{margin:0}
 .screenplay .sp-rights{font-family:"CMU Serif",Georgia,serif;font-size:.85rem;color:var(--muted);margin-top:2rem;border-top:1px solid var(--rule);padding-top:.8rem}
 @media (max-width:520px){.screenplay{font-size:.95rem}.screenplay .sp-speech{margin-left:8%}.screenplay .sp-cue{margin-left:18%}.screenplay .sp-paren{margin-left:6%}}
-
+.music-embed{display:block;width:100%;max-width:660px;height:175px;border:0;border-radius:10px;overflow:hidden;margin:.6rem 0 1.4rem}
