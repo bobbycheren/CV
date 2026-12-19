@@ -8,6 +8,7 @@ NYT = "https://www.nytimes.com/2007/12/21/arts/21cheren.html"
 OBIT = "https://www.nysun.com/article/obituaries-mel-cheren-74-disco-pioneer-aids-funder"
 MAD_SOLAR = "https://www.complex.com/pop-culture/2020/11/kid-cudi-launches-production-music-management-company-mad-solar"
 APPLE = "https://music.apple.com/us/artist/b-landrum/1384184782"
+WHATS_UP = "https://music.apple.com/us/album/whats-up/1616586810?i=1616586811"
 NYU = "https://findingaids.library.nyu.edu/fales/mss_483"
 SPOTIFY = "https://open.spotify.com/artist/5TLc3RfCmzItpHA4hML1hI"
 
@@ -83,6 +84,7 @@ BODY = f"""
 {fig("sfs-dreams", 16, "Making the first song.")}
 {fig("sfs-thats-hot", 17, "The next day at school, with Dennis.")}
 {fig("sfs-dj-please", 20, "The DJ plays it at the dance.")}
+<p>The song Brandon sings to Destiny at the dance is &ldquo;What&rsquo;s Up.&rdquo; He released it as a single under the name B Landrum, and you can hear it <a href="{WHATS_UP}">on Apple Music</a>.</p>
 {fig("sfs-ending", 24, "How the episode ends.")}
 <p class="cta"><a class="button" href="songs-for-summer-episode-one-script.pdf">Read the full script (PDF)</a> <a class="button ghost" href="songs-for-summer/">Read it as a web page</a> <a class="button ghost" href="{SCRIPT_MD}">Full text in Markdown</a></p>
 <p>I&rsquo;m not sharing the audio. The pilot was full length, but it didn&rsquo;t have final instrumentation, vocals or mastering, and we don&rsquo;t want to post it. If you&rsquo;re interested in producing <i>Songs for Summer</i>, <a href="mailto:bobbycheren@gmail.com">reach out to me</a> and I&rsquo;ll connect you with Brandon.</p>
