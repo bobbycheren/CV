@@ -173,6 +173,12 @@ def run(g):
             matter_html = (f'<h2>The matter</h2><p class="mt"><i>{esc(m.get("title", ""))}</i>{mc}</p>'
                            f'<p>{esc(m.get("desc", ""))}</p>')
         summ = f'<h2>About the article</h2><p>{esc(d["summary"])}</p>' if d.get("summary") else ""
+        import cpp as _cpp, jobs as _jobs
+        mkey = back.split("#", 1)[1] if "#" in back else ""
+        for hist in (_cpp, _jobs):
+            if mkey in hist.MATTERS:
+                matter_html += f'<p class="history-link"><a href="{rel}{hist.PATH}">{hist.LINK_TEXT}</a></p>'
+
         body = f"""<nav class="crumbs" aria-label="Breadcrumb">{crumb_html}</nav>
 <article class="docpage">
 <h1>{esc(d["title"])}</h1>

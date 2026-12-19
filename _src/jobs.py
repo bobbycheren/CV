@@ -56,6 +56,11 @@ EXCERPTS = [
     {"key": "powerful-tool", "pdf": BR, "page": 32,
      "highlight": ["such a “powerful tool” for", "“[t]his is probably why EPA has refused” to comply."],
      "above": 40, "below": 8},
+    {"key": "kolstad-workers-158", "pdf": DEP, "page": 156, "margin": M,
+     "highlight": ["What about to the", "individual workers, do you think they would appreciate", "the opportunity to know as early as possible there is"],
+     "above": 110, "below": 20},
+    {"key": "kolstad-workers-159", "pdf": DEP, "page": 157, "margin": M,
+     "highlight": ['a threat to the power plant to whom they are captive', "and that their particular power plant doesn't have an", 'alternative customer and, therefore, if the EPA', 'regulation causes that power plant to close they are', 'going to lose their jobs, their house values are going', 'to go to zero, and then maybe they want to go to', 'Washington, D.C., and talk to their member of Congress', 'and pick up a sign and do something about it rather', 'than just whistle past the graveyard?', 'Is that one of', 'the pluses of knowing?', "That's probably a plus of knowing, at", "least from the miner's point of view.", "But the", "negative, if you're an employee, job security -- well,", "we've all run into cases where the employees' morale", 'really goes down when there is hints of closing or', "their job is not so secure.", "So that's a minus.", 'there are pluses and minuses, as I said.'], "above": 30, "below": 30},
     {"key": "kolstad-d-or-f", "pdf": DEP, "page": 173, "margin": M,
      "highlight": ["I didn't give them an F, I gave them a D,", "I thought.",
                    "You gave them an F, but we'll get to that."], "above": 60, "below": 40},
@@ -63,6 +68,17 @@ EXCERPTS = [
      "highlight": ["\"If I were grading this, I would give it", "an F.\"",
                    "\"Furthermore, I would want to encourage", "the student to work harder on the next assignment.\"",
                    "It's pretty tongue in cheek?"], "above": 30, "below": 20},
+    {"key": "kolstad-purpose-200", "pdf": DEP, "page": 177, "margin": M,
+     "highlight": ["Based on your review, can you recall what you believed the purpose of the study was?",
+                   "That is not obvious from my review.",
+                   "\"Fisher International was asked to quantify the likely impact of potential new air pollution control regulations on employment in US pulp and paper mills by estimating how many mills would be in jeopardy of closing if they had to comply with the relevant new air regulations.\""],
+     "above": 40, "below": 40},
+    {"key": "kolstad-purpose-201", "pdf": DEP, "page": 178, "margin": M,
+     "highlight": ["At risk of closing.", "Does it mean projected to close?",
+                   "if you read the study and you said I'm going to evaluate this as if it's projected closures, I could see a big red F.",
+                   "But if you read this as estimating", "how many mills would be in jeopardy of closing, I'm not really understanding the grade that you gave this paper.",
+                   "whether you were looking at this as projected closings or at-risk plant identification?"],
+     "above": 30, "below": 30},
     {"key": "kolstad-student", "pdf": DEP, "page": 179, "margin": M,
      "highlight": ["coming to my office after they got an F, trying to", "parse why in the world I would give them an F.",
                    "Is it possible you missed that word \"by\"?"], "above": 40, "below": 40},
@@ -200,8 +216,14 @@ BODY = f"""
 <p>I <a href="{D}">deposed Charles Kolstad</a> in the Denver, Colorado offices of Squire Patton Boggs on June 8, 2016, from 9:02 in the morning until nearly 6:00 at night. Neither of us was based in Denver or from there, but it was a convenient place for both of us.</p>
 <p>Kolstad is an environmental economist, now a senior fellow emeritus at Stanford&rsquo;s Institute for Economic Policy Research, who earlier chaired the economics department at the University of California, Santa Barbara. For the Intergovernmental Panel on Climate Change, he was a coordinating lead author of the chapter on social, economic and ethical concepts and methods in its Fifth Assessment Report, published in 2014. EPA retained him as its expert witness on economics. As he put it in the deposition, he was not asked to give an opinion on Section 321(a). He &ldquo;was asked to opine on the methods the EPA uses for evaluating employment impacts.&rdquo; I deposed him on that report.</p>
 <p>Years earlier, for the Natural Resources Defense Council, he had reviewed an industry-funded study of how EPA&rsquo;s boiler rule would affect paper mills, known as the Fisher study, and given it a grade. Much of the afternoon was about that grade.</p>
+<p>Before we got to the grade, I asked him whether workers would want early warning that an EPA rule threatened the power plant their mine depended on.</p>
+{fig("kolstad-workers-158", D + "#page=156", "Page 158.", "Deposition page: would individual workers appreciate the opportunity to know as early as possible")}
+{fig("kolstad-workers-159", D + "#page=157", "Page 159: examining the value of regulatory information to affected workers and communities.", "Deposition page: That's probably a plus of knowing, at least from the miner's point of view")}
 {fig("kolstad-d-or-f", D + "#page=173", "Kolstad deposition, page 196.", "Deposition page where Kolstad says he gave the study a D and counsel says he gave it an F")}
 {fig("kolstad-f", D + "#page=176", "Page 199: the review, read into the record.", "Deposition page where Kolstad reads his review: If I were grading this, I would give it an F")}
+<p>Then I asked what the study had been hired to do. Kolstad said its purpose was &ldquo;not obvious&rdquo; from his review. The study itself said Fisher International was asked to estimate how many mills &ldquo;would be in jeopardy of closing,&rdquo; and Kolstad agreed that meant at risk of closing.</p>
+{fig("kolstad-purpose-200", D + "#page=177", "Page 200: what Fisher International was asked to do.", "Deposition page: Fisher International was asked to estimate how many mills would be in jeopardy of closing")}
+{fig("kolstad-purpose-201", D + "#page=178", "Page 201: at risk of closing, or projected to close?", "Deposition page: at risk of closing; does it mean projected to close?")}
 {fig("kolstad-student", D + "#page=179", "Page 202: &ldquo;To a certain extent you sound like a student coming to my office after they got an F.&rdquo;", "Deposition page where Kolstad compares counsel to a student who got an F")}
 {fig("kolstad-incomplete", D + "#page=185", "Page 208: the $2,000 review, and another reviewer&rsquo;s incomplete.", "Deposition page about NRDC paying $2,000 for the review and another reviewer giving an incomplete")}
 {fig("kolstad-bad-grades", D + "#page=188", "Page 211.", "Deposition page: I've gotten a few bad grades in my day. I doubt that.")}
