@@ -520,7 +520,7 @@ page("about/", "About",
      "About Robert D. (Bobby) Cheren, a lawyer in Charleston, West Virginia.",
      about, person_ld(), og_type="profile")
 
-# ---------- Angel Media Group (linked from About only) ----------
+# ---------- Angel Media Group (linked from About and Experience, not the menu) ----------
 import amg
 page(amg.PATH, amg.TITLE, amg.DESC, amg.BODY, og_type="article", image=BASE + "assets/amg/social.jpg",
      extra_head='<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:image:alt" content="AMG, Angel Media Group, in yellow letters on black">\n')
