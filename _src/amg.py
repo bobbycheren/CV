@@ -85,7 +85,7 @@ BODY = f"""
 {fig("sfs-dj-please", 20, "The DJ plays it at the dance.")}
 {fig("sfs-ending", 24, "How the episode ends.")}
 <p class="cta"><a class="button" href="songs-for-summer-episode-one-script.pdf">Read the full script (PDF)</a> <a class="button ghost" href="{SCRIPT_MD}">Full text in Markdown</a></p>
-<p>I&rsquo;m not sharing the audio, because it was a rough pilot and we don&rsquo;t want to post it. If you&rsquo;re interested in producing <i>Songs for Summer</i>, <a href="mailto:bobbycheren@gmail.com">reach out to me</a> and I&rsquo;ll connect you with Brandon.</p>
+<p>I&rsquo;m not sharing the audio. The pilot was full length, but it didn&rsquo;t have final instrumentation, vocals or mastering, and we don&rsquo;t want to post it. If you&rsquo;re interested in producing <i>Songs for Summer</i>, <a href="mailto:bobbycheren@gmail.com">reach out to me</a> and I&rsquo;ll connect you with Brandon.</p>
 <p class="small">&copy; Brandon Landrum. All rights reserved. <i>Songs for Summer</i>, Episode One, &ldquo;The Beginning,&rdquo; written by Brandon Landrum, is posted here with his permission. No part of the script may be reproduced, performed, recorded or adapted without his permission.</p>
 
 <p class="crosslink"><a href="../about/">Back to About</a></p>
