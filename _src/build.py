@@ -353,6 +353,8 @@ import datetime
 import cpp
 import jobs
 import dea
+import oxford
+import colstrip
 
 
 def matter_html(m):
@@ -369,7 +371,7 @@ def matter_html(m):
     elif note:
         desc += (f'<p class="md analyzed">{esc(note["before"])}<a href="{esc(note["url"])}">'
                  f'{note["title_html"]}, {esc(note["cite"])}</a>{esc(note["after"])}{note.get("extra_html", "")}</p>')
-    for hist in (cpp, jobs, dea):
+    for hist in (cpp, jobs, dea, oxford, colstrip):
         if k in hist.MATTERS:
             desc += f'<p class="md history-link"><a href="{hist.PATH.split("/", 1)[1]}">{hist.LINK_TEXT}</a></p>'
     cards, plain, deps = [], [], []
@@ -831,7 +833,7 @@ def write_collins_md():
     + "\n---\n\n# United States v. Collins: oral argument transcript\n\n" + COLLINS_TX.strip() + "\n")
 
 # ---------- 404 ----------
-for hist in (cpp, jobs, dea):
+for hist in (cpp, jobs, dea, oxford, colstrip):
     _ld = {"@context": "https://schema.org", "@type": "Article", "headline": hist.TITLE, "description": hist.DESC,
            "image": BASE + hist.IMAGE, "datePublished": hist.PUBLISHED, "dateModified": datetime.date.today().isoformat(),
            "author": {"@type": "Person", "name": NAME, "alternateName": "Bobby Cheren", "url": BASE},

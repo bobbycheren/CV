@@ -174,9 +174,9 @@ def run(g):
             matter_html = (f'<h2>The matter</h2><p class="mt"><i>{esc(m.get("title", ""))}</i>{mc}</p>'
                            f'<p>{esc(m.get("desc", ""))}</p>')
         summ = f'<h2>About the article</h2><p>{esc(d["summary"])}</p>' if d.get("summary") else ""
-        import cpp as _cpp, jobs as _jobs, dea as _dea
+        import cpp as _cpp, jobs as _jobs, dea as _dea, oxford as _oxford, colstrip as _colstrip
         mkey = back.split("#", 1)[1] if "#" in back else ""
-        for hist in (_cpp, _jobs, _dea):
+        for hist in (_cpp, _jobs, _dea, _oxford, _colstrip):
             if mkey in hist.MATTERS:
                 matter_html += f'<p class="history-link"><a href="{rel}{hist.PATH}">{hist.LINK_TEXT}</a></p>'
 
@@ -369,7 +369,7 @@ def run(g):
 
     # ---- sitemap with images ----
     today = datetime.date.today().isoformat()
-    pages = ["", "about/", "experience/", "filings/", "writing/", "recognition/", "opportunity-engine/", "documents/", "filings/collins-oral-argument/", "filings/collins-oral-argument/transcript/", "filings/clean-power-plan/", "filings/section-321-jobs-case/", "filings/dea-quota-case/", "filings/dea-quota-case/dea-failure-to-combat-diversion-cost-lives.md", "bills/", "opportunity-engine/NOTICE.txt", "opportunity-engine/LICENSE.txt",
+    pages = ["", "about/", "experience/", "filings/", "writing/", "recognition/", "opportunity-engine/", "documents/", "filings/collins-oral-argument/", "filings/collins-oral-argument/transcript/", "filings/clean-power-plan/", "filings/section-321-jobs-case/", "filings/dea-quota-case/", "filings/oxford-mining-case/", "filings/colstrip-case/", "filings/dea-quota-case/dea-failure-to-combat-diversion-cost-lives.md", "bills/", "opportunity-engine/NOTICE.txt", "opportunity-engine/LICENSE.txt",
              "audio/2016-04-28-us-v-collins-oral-argument.mp3", "text/us-v-collins-oral-argument-transcript.md"] + [v["file"] for v in g["ex"].get("videos", [])] + [f"video/{v[0]}.mp4" for v in __import__("bills").VIDEOS.values() if "video/" + v[0] + ".mp4" not in [x["file"] for x in g["ex"].get("videos", [])]]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
@@ -441,6 +441,8 @@ def run(g):
           f"- [The DEA Quota Case]({BASE}filings/dea-quota-case/): West Virginia v. DEA (2017), the petition for review that led DEA to reform the national drug quota system, with the West Virginia Attorney General's 2020 report on the investigation, DEA's Failure to Combat Diversion Cost Lives, which credits him first among the staff who did the work; full text in Markdown at {BASE}filings/dea-quota-case/dea-failure-to-combat-diversion-cost-lives.md",
           f"- [The Clean Power Plan Litigation]({BASE}filings/clean-power-plan/): his history of the Clean Power Plan cases, 2014 to 2022, with page images of the key briefs and orders",
           f"- [The Section 321 Jobs Case]({BASE}filings/section-321-jobs-case/): his history of Murray Energy v. McCarthy, the suit to make EPA count the jobs its rules cost, with excerpts from the briefs, the Kolstad deposition and the remedy hearing",
+          f"- [The Colstrip Coal Case]({BASE}filings/colstrip-case/): his history of Westmoreland's 2019 to 2020 challenge, before the Montana Board of Environmental Review and in state court, to Talen Montana's plan to bring out-of-state coal to the Colstrip power plant, which ended with the State rescinding the plan; he worked the whole case and argued Westmoreland's emergency motion on May 22, 2019",
+          f"- [The Oxford Mining Case]({BASE}filings/oxford-mining-case/): his history of Oxford Mining Co. v. Ohio Gathering Co. (Belmont County, Ohio), summary judgment for trespass and a $5,506,717.87 jury verdict in January 2019 against a pipeline company whose line blocked a coal company's reserves; he was on the trial team through the verdict and did not work on the 2020 appeal (2020-Ohio-1363)",
           f"- [Writing]({BASE}writing/): law review articles, Greenbrier Street Brief essays, articles, presentations",
           f"- [Recognition]({BASE}recognition/): honors, citations to his scholarship, coverage, appearances",
           f"- [Opportunity Engine]({BASE}opportunity-engine/): his free AI coach for finding a job, starting a business or going back to school; "
