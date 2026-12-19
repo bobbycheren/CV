@@ -30,7 +30,7 @@ MJM = "https://greenbrierstreetbrief.substack.com/p/the-marijuana-meeting-what-n
 EXCERPTS = [
     {"key": "letter", "pdf": RPT, "page": 2,
      "highlight": ["would not have been possible without the work of many dedicated public servants, including Robert Cheren,"],
-     "above": 140, "below": 120},
+     "above": 175, "below": 210},
     {"key": "lawsuit", "pdf": RPT, "page": 16,
      "highlight": ["In the face of these roadblocks, the Office filed a lawsuit in 2017 against the DEA to reform the process of setting controlled substance quotas.",
                    "Under the new rule secured by this lawsuit, the DEA no longer has discretion to consider diversion—or to disregard diversion—when formulating aggregate production quotas.",
