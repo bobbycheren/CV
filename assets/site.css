@@ -163,3 +163,5 @@ footer .small{font-size:.85rem}
 .history-page blockquote{margin:1rem 0 1.2rem;padding-left:1rem;border-left:3px solid var(--rule);font-size:.95em}
 .history-page .crosslink{margin-top:1.6rem;padding-top:.8rem;border-top:1px solid var(--rule)}
 .history-page h3{font-size:1.1rem;font-variant:small-caps;letter-spacing:.03em;margin:1.4rem 0 .5rem}
+.history-page h1:has(+ .subtitle){margin-bottom:.3rem}
+.history-page .subtitle{font-size:1.25rem;font-weight:600;margin:0 0 1rem;text-wrap:balance}

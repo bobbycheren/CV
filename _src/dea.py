@@ -50,6 +50,7 @@ DOC = "../../documents/" + RPT_SLUG + "/"
 BODY = f"""
 <article class="history-page">
 <h1>The DEA Quota Case</h1>
+<p class="subtitle">How West Virginia Helped Rewrite the Nation&rsquo;s Opioid Production Rules</p>
 <p class="lede">In December 2017, West Virginia asked the D.C. Circuit to review the opioid production quotas the Drug Enforcement Administration had set for 2018. Within months the U.S. Attorney General directed DEA to revisit its quota rules, DEA rewrote them to account for diversion, and Congress wrote a diversion requirement into federal law. In 2020 the Attorney General&rsquo;s office published its report on the investigation behind the case, <a href="{R}"><i>DEA&rsquo;s Failure to Combat Diversion Cost Lives</i></a>.</p>
 
 <aside class="role">
