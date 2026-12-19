@@ -475,6 +475,7 @@ home = f"""
 <h2 class="fh"><a href="{ex['contact']['substack']}">Greenbrier Street Brief</a></h2>
 <p>{esc(ex['gsb_blurb'])}</p>
 <p class="audience">{esc(ex['gsb_audience'])}</p>
+<p class="audience">These articles often suggest legislation, some of which I’m actively pushing for. You can find them all <a href="bills/">here</a>.</p>
 <h3>Start here</h3>
 <ul class="plain latest pinned">{pinned_html}</ul>
 <h3>Latest</h3>
