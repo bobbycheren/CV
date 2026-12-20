@@ -580,6 +580,7 @@ wr = f"""<h1>Writing</h1>
 <section id="gsb"><h2>Greenbrier Street Brief</h2><p class="intro">{esc(ex['gsb_blurb'])} {esc(ex['gsb_audience'])} The full archive is at <a href="{ex['contact']['substack']}">greenbrierstreetbrief.substack.com</a>.{gsb_kept_html}</p><ul class="entries">{gsb}</ul></section>
 {res_sec}
 """ + "".join([
+    section("opeds"),
     section("articles"),
     section("presentations"),
     section("podcasts", "Podcast Productions"),

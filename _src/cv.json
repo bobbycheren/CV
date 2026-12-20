@@ -772,15 +772,23 @@
   ]
  },
  {
-  "key": "articles",
+  "key": "opeds",
   "group": "Writing",
-  "title": "Articles",
+  "title": "Op-eds",
   "items": [
    {
     "id": "ar0",
     "title": "West Virginia wins major rural health funding",
-    "cite": "WEST VIRGINIA RECORD (Jan. 22, 2026)"
-   },
+    "cite": "WEST VIRGINIA RECORD (Jan. 22, 2026)",
+    "url": "https://www.legalnewsline.com/west-virginia-record/opinion-west-virginia-wins-major-rural-health-funding/article_44f62851-3147-4827-a1db-6bca8e684607.html"
+   }
+  ]
+ },
+ {
+  "key": "articles",
+  "group": "Writing",
+  "title": "Articles",
+  "items": [
    {
     "id": "ar1",
     "title": "DC Circuit Vacates EPA’s 100-Hour Emergency Demand Response Exemptions",
