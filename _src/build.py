@@ -858,6 +858,18 @@ for hist in (cpp, jobs, dea, oxford, colstrip):
 os.makedirs(os.path.join(ROOT, dea.PATH), exist_ok=True)
 dea.markdown(ROOT, BASE)
 
+import jobs_docs  # noqa: E402
+page(jobs_docs.PATH, jobs_docs.TITLE, jobs_docs.DESC, jobs_docs.body(), og_type="website", image=BASE + jobs.IMAGE,
+     extra_head=jobs_docs.STYLE + '<script type="application/ld+json">' + json.dumps(jobs_docs.ld(BASE), ensure_ascii=False) + "</script>\n"
+     f'<link rel="alternate" type="text/markdown" href="{BASE}{jobs_docs.INDEX_MD}">\n',
+     crumbs=[("Home", BASE), ("Matters & Briefs", BASE + "filings/"), (jobs.TITLE, BASE + jobs.PATH),
+             (jobs_docs.TITLE, BASE + jobs_docs.PATH)])
+jobs_docs.write_index_md(ROOT, BASE)
+for _d in jobs_docs.DOCS:
+    for _f in (_d["pdf"], _d["md"], _d["cover"]):
+        if not os.path.exists(os.path.join(ROOT, _f)):
+            raise SystemExit("missing file: " + _f)
+
 import bills  # noqa: E402
 page(bills.PATH, bills.TITLE, bills.DESC, bills.body("../"), og_type="article", image=BASE + bills.IMAGE,
      extra_head=bills.STYLE + '<script type="application/ld+json">' + json.dumps(bills.ld(), ensure_ascii=False) + "</script>\n"

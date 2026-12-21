@@ -146,6 +146,7 @@ BODY = f"""
 <article class="history-page">
 <h1>The Section 321 Jobs Case</h1>
 <p class="lede">Section 321(a) of the Clean Air Act tells EPA to keep track of the jobs its rules cost. For three years, Murray Energy and its affiliates asked a federal court to make the agency do it. Judge John Preston Bailey ordered EPA to comply, and the Fourth Circuit vacated his order for lack of jurisdiction. The case was ultimately unsuccessful. Along the way it exposed a good deal of what went on inside EPA during what we called the &ldquo;war on coal.&rdquo;</p>
+<p class="crosslink">Every document in the Fourth Circuit record, 113 in all, with a summary of each, the PDF and its full text: <a href="documents/">Section 321(a) Case Documents</a>.</p>
 
 <aside class="role">
 <p class="sub">My role</p>
@@ -248,6 +249,8 @@ BODY = f"""
 {fig("hearing-finance", H + "#page=28", "Page 28.", "Transcript page: this is Finance 101, it's not rocket science")}
 <p>EPA&rsquo;s lawyer answered: &ldquo;I would just note that we disagree entirely with everything Mr. Cheren just said.&rdquo;</p>
 <p>The court replied: &ldquo;That&rsquo;s pretty much been the fact throughout this case.&rdquo;</p>
+
+<p class="crosslink">The whole record of the appeal, from the 1971 Senate hearings to EPA&rsquo;s internal emails, is on <a href="documents/">Section 321(a) Case Documents</a>, with a summary of each document.</p>
 
 <h2>Sources</h2>
 <ul class="entries small sources">

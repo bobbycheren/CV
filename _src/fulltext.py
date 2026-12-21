@@ -215,6 +215,8 @@ def collect(root):
     """Extract (or load from cache) every PDF under pdf/. Returns {rel_pdf: info}."""
     out = {}
     for dp, _, fs in os.walk(os.path.join(root, "pdf")):
+        if os.path.relpath(dp, root).startswith(os.path.join("pdf", "section-321-appendix")):
+            continue  # the Section 321(a) appendix has its own OCR'd Markdown (jobs_docs.py)
         for f in sorted(fs):
             if not f.endswith(".pdf"):
                 continue
