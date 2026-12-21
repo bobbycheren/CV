@@ -2,9 +2,11 @@
 
 Every date, count, name and quotation here was checked against a filing the
 site hosts: the plaintiffs' Fourth Circuit brief, the two mandamus responses,
-the Kolstad deposition and the remedy hearing transcript. Excerpt pictures are
+the Kolstad deposition, the remedy hearing transcript, and the Fourth Circuit
+appendix documents on the Section 321(a) Case Documents page. Excerpt pictures are
 rendered by excerpts.py from those PDFs; highlights land only on words in each
-PDF's own text layer.
+PDF's own text layer or, for scanned appendix pages ("ocr": True), on words
+Tesseract reads from the page image.
 """
 
 PATH = "filings/section-321-jobs-case/"
@@ -23,6 +25,9 @@ BR = "pdf/briefs/2017-04-11-murray-energy-v-epa-fourth-circuit-appellee-brief.pd
 DEP = "pdf/depositions/2016-06-08-murray-energy-v-mccarthy-kolstad-deposition.pdf"
 HR = "pdf/hearings/2016-12-15-murray-energy-v-mccarthy-remedy-hearing.pdf"
 M = 100  # transcript line numbers sit left of this x position
+# Fourth Circuit appendix documents, by district-court ECF number (see jobs_docs.py).
+import json as _json, os as _os
+A = {x["key"]: x["pdf"] for x in _json.load(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "jobs_docs.json")))}
 
 EXCERPTS = [
     {"key": "brief-cover", "pdf": BR, "page": 1, "highlight": ["Robert D. Cheren"], "crop": "full"},
@@ -128,6 +133,21 @@ EXCERPTS = [
      "highlight": ["this is Finance 101, it's not rocket science.", "I would just note that we disagree",
                    "entirely with everything Mr. Cheren just said.", "That's pretty much been the fact",
                    "throughout this case."], "above": 170, "below": 30},
+    # Appendix documents. Scanned pages are read with OCR ("ocr": True).
+ {"key":"ferris-268","pdf":A["259-1"],"page":3,"margin":110,"highlight":["Do you know what happened to the mass","layoffs statistics program?","they were no longer being","funded and could not continue to collect the","Was that disappointing as a labor economist?","Yes. Personally as a","labor economist, more data availability is","generally better.","Would reinstating the economic dislocation","early warning system pick up some of that slack?"],"above":40,"below":30},
+ {"key":"ferris-270","pdf":A["259-1"],"page":5,"margin":110,"highlight":["there was an underlying analysis done of the","financial information from the firms that","claimed threatened plant closures or job","loss,"],"above":200,"below":60},
+ {"key":"ferris-105","pdf":A["297-7"],"page":7,"ocr":True,"margin":110,"highlight":["To your knowledge, does EPA have the","capacity to identify plant closings that it causes?"],"above":60,"below":140},
+ {"key":"ferris-106","pdf":A["297-7"],"page":8,"ocr":True,"margin":110,"highlight":["would be unable to identify plant closings today that","My personal opinion","would be that if this data were available","again, the methodology that was used","previously could be reasonably","applied."],"above":40,"below":40},
+ {"key":"ferris-229","pdf":A["297-7"],"page":12,"ocr":True,"margin":110,"highlight":["Is that significant?","potentially significant in the sense","that it was previously identified as a","methodology and isn't identified as a","methodology in the 2010 document."],"above":50,"below":30},
+ {"key":"mccarthy-order-137","pdf":A["164"],"page":18,"ocr":True,"highlight":["The fair reading of these statements, many of which were made by Administrator","McCarthy, is that the EPA has never made any evaluations of job losses under § 321(a).","This is directly contrary to the position of the EPA in this case."],"above":40,"below":200},
+ {"key":"mccarthy-order-138","pdf":A["164"],"page":19,"ocr":True,"highlight":["the dichotomy in positions constitutes","extraordinary circumstances,","McCarthy may not be taken prior to December 4, 2015."],"above":30,"below":6},
+ {"key":"gilfillan-email","pdf":A["297-12"],"page":2,"ocr":True,"highlight":["We need to be ready to push back very","hard on this.","will retire six older coal-fired power plants located in Ohio,","The decision to close the plants is based on the U S. Environmental"],"above":90,"below":30},
+ {"key":"windsor-email","pdf":A["297-11"],"page":2,"ocr":True,"highlight":["should all use the limited opportunities we do have to push back on this latest","PR scam."],"above":90,"below":15},
+ {"key":"perciasepe-email-1","pdf":A["297-10"],"page":2,"ocr":True,"highlight":["note that the AG of VA was at CPAC this weekend doing his Employment Prvention Agency"],"above":40,"below":50},
+ {"key":"perciasepe-email-2","pdf":A["297-10"],"page":3,"ocr":True,"highlight":["Are we ina position to mount any counter offensive on this myth?"],"above":20,"below":60},
+ {"key":"weirton-1982","pdf":A["257-12"],"page":2,"ocr":True,"highlight":["National Steel Corporation closed a","sinter plant division in Weirton, West Virginia, rather than meet","the $16.5 million necessary for pollution abatement, thereby","laying otf 150 employees."],"above":200,"below":40},
+ {"key":"mckinley-hearing","pdf":A["259-15"],"page":3,"margin":125,"highlight":["Do you think any of those mistakes have","led to a job loss?","I can’t answer that question.","--shows that job loss is not a","consequence of environmental rules."],"above":110,"below":20},
+ {"key":"barton-letter","pdf":A["260-3"],"page":4,"ocr":True,"highlight":["EPA did not analyze the potential employment impacts of the proposed standards."],"pieces":[(60,606,560,662,3),(60,74,560,100)]},
 ]
 
 
@@ -168,10 +188,16 @@ BODY = f"""
 <p>EPA did the work for years. Its Economic Dislocation Early Warning System tracked threatened and actual layoffs and published the results every quarter. The reports were specific. When 140 workers at a Kentucky coal company lost their jobs, EPA found the local economy could not easily absorb the layoffs, because the company was the largest employer in the area. A layoff of 280 workers at a Virginia plant would hit a community already suffering from high unemployment. A layoff of 300 at a Texas chemical company mattered less, because some of the workers had chosen to retire early.</p>
 {fig("edews", B + "#page=16", "Brief, page 5: three of EPA&rsquo;s own plant-by-plant evaluations.", "A page of the plaintiffs' brief describing EPA layoff evaluations in Kentucky, Virginia and Texas")}
 <p>The evaluations did what Congress meant them to do. After EPA&rsquo;s reports confirmed that environmental requirements had hastened the closing of U.S. Steel&rsquo;s Ohio and McDonald Works in Youngstown, where 4,400 people lost their jobs, Congress passed the Steel Industry Compliance Extension Act of 1981 to give other steel plants more time.</p>
+<p>The reports reached West Virginia too. In EPA&rsquo;s report for the last quarter of 1982, National Steel closed a sinter plant in Weirton rather than spend $16.5 million on pollution controls, and 150 people lost their jobs.</p>
+{fig("weirton-1982", "../../" + A["257-12"] + "#page=2", "EPA&rsquo;s letter to the Secretary of Labor with its 1982 fourth-quarter report (App. 865).", "EPA letter reporting that National Steel closed a sinter plant in Weirton, West Virginia, laying off 150 employees")}
 
 <h2>EPA stops counting</h2>
 <p>At some point in the 1980s the program ended. EPA could not say &ldquo;when and why.&rdquo; Starting in 2009, members of Congress asked the agency again and again to do the evaluations. EPA admitted that it &ldquo;has not conducted any studies or evaluations under Section 321(a),&rdquo; and said that doing them would have &ldquo;limited utility.&rdquo; When the U.S. Chamber of Commerce asked under the Freedom of Information Act for every Section 321 report, EPA said it could not find any.</p>
 {fig("no-studies", B + "#page=18", "Brief, page 7: the program ended, and EPA did not know when or why.", "A page of the plaintiffs' brief with EPA's admission that it has not conducted any Section 321(a) evaluations highlighted")}
+<p>Sometimes the answer took one line. In 2010, Representative Joe Barton asked whether EPA had analyzed what its proposed ozone standard would do to jobs in manufacturing and construction.</p>
+{fig("barton-letter", "../../" + A["260-3"] + "#page=3", "EPA&rsquo;s letter to Representative Barton, August 3, 2010 (App. 1058&ndash;59).", "EPA letter: EPA did not analyze the potential employment impacts of the proposed standards")}
+<p>By 2015 the Administrator was answering herself. At a budget hearing, Representative David McKinley of Wheeling asked Gina McCarthy whether any of EPA&rsquo;s mistakes had led to a job loss.</p>
+{fig("mckinley-hearing", "../../" + A["259-15"] + "#page=3", "House Energy and Commerce subcommittees, hearing on EPA&rsquo;s fiscal 2016 budget, February 25, 2015 (App. 1007).", "Hearing transcript: I can't answer that question; the data shows that job loss is not a consequence of environmental rules")}
 
 <h2>The case</h2>
 <p>Murray Energy and its affiliates sent EPA a notice of intent to sue on January 21, 2014. EPA never answered, and the companies filed a Clean Air Act citizen suit in the Northern District of West Virginia. The claim was simple: Section 321(a) imposes a nondiscretionary duty, and EPA was not performing it. It took nearly three years to get an order.</p>
@@ -198,8 +224,14 @@ BODY = f"""
 {fig("transform", B + "#page=19", "Brief, page 8.", "A page of the plaintiffs' brief quoting EPA's strategy to transform how we produce and use energy")}
 <p>On January 26, 2012, FirstEnergy told EPA it would &ldquo;retire six older coal-fired power plants located in Ohio, Pennsylvania, and Maryland by September 1, 2012,&rdquo; and offered to answer any questions. EPA prepared &ldquo;to push back very hard.&rdquo; When OhioAmerican Energy announced on July 31, 2012, that federal rules were closing its mining operations near Brilliant, Ohio, EPA wrote talking points for a &ldquo;rebuttal to this outrageous press release.&rdquo;</p>
 {fig("push-back", B + "#page=20", "Brief, page 9.", "A page of the plaintiffs' brief on FirstEnergy's plant retirements and EPA's response")}
+<p>Here is the email itself.</p>
+{fig("gilfillan-email", "../../" + A["297-12"] + "#page=2", "Email from Brendan Gilfillan of EPA&rsquo;s communications staff to Gina McCarthy and others, January 26, 2012 (App. 3368).", "EPA email: We need to be ready to push back very hard on this")}
 <p>Months later, EPA&rsquo;s Administrator used an alias account to direct her deputies to &ldquo;push back on&rdquo; what she called a &ldquo;PR scam&rdquo; of reports that EPA was costing coal jobs. The next spring, one of those deputies, then Acting Administrator, supervised an effort to &ldquo;mount&rdquo; a &ldquo;counter offensive&rdquo; against the &ldquo;myth&rdquo; that EPA&rsquo;s actions were costing people their jobs.</p>
 {fig("pr-scam", B + "#page=21", "Brief, page 10.", "A page of the plaintiffs' brief on the Administrator's alias account and the PR scam email")}
+<p>And the emails themselves. &ldquo;Richard Windsor&rdquo; was the alias account of the Administrator, Lisa Jackson.</p>
+{fig("windsor-email", "../../" + A["297-11"] + "#page=2", "Email from &ldquo;Richard Windsor&rdquo; to a White House official, Gina McCarthy and others, October 17, 2012 (App. 3364).", "EPA email: We should all use the limited opportunities we do have to push back on this latest PR scam")}
+{fig("perciasepe-email-1", "../../" + A["297-10"] + "#page=2", "Email from Acting Administrator Bob Perciasepe, March 17, 2013 (App. 3361).", "EPA email noting that Virginia's attorney general gave his Employment Prevention Agency talk at CPAC")}
+{fig("perciasepe-email-2", "../../" + A["297-10"] + "#page=3", "The same email, continued (App. 3362).", "EPA email: Are we in a position to mount any counter offensive on this myth?")}
 
 <h2>Discovery, and two trips to the Fourth Circuit</h2>
 <p>Judge Bailey ordered EPA to produce its documents and to make its people available for depositions. EPA asked the Fourth Circuit for a writ of mandamus to stop the discovery. It filed its petition on June 12, 2015, and we filed our response four days later. The Fourth Circuit denied the petition on July 9, 2015. <i>In re McCarthy</i>, No. 15-1639.</p>
@@ -211,7 +243,21 @@ BODY = f"""
 <li><b>Dr. Albert M. McGartland,</b> director of the National Center for Environmental Economics (August 2016).</li>
 </ul>
 <p>We also noticed the deposition of the Administrator, Gina McCarthy, for November 24, 2015. I signed the notice, though I was not going to take the deposition myself. EPA asked Judge Bailey for a protective order on October 16. Briefing closed on the evening of November 4, and on November 10, before the judge had ruled, EPA filed a second mandamus petition. The Fourth Circuit gave us until 3:00 p.m. on November 13 to respond. Judge Bailey denied EPA&rsquo;s motion the day before. As I remember both petitions, the deadlines meant working through the night.</p>
-<p>Some outside commentators noticed that the deposition date fell six days before the Paris climate conference opened on November 30 and read it as strategy. It was a coincidence. On November 25, the Fourth Circuit granted EPA&rsquo;s petition and barred the deposition, and it explained its reasons on December 8. <i>In re McCarthy</i>, 636 F. App&rsquo;x 142 (4th Cir. 2015). In that opinion the court also recorded EPA&rsquo;s offer to have judgment entered against it if its documents fell short.</p>
+<p>Judge Bailey&rsquo;s order set out what EPA had been telling Congress and the public: that it had never done a Section 321(a) evaluation and could not find a single report. In court, EPA said it had been doing the evaluations all along.</p>
+{fig("mccarthy-order-137", "../../" + A["164"] + "#page=18", "Memorandum Order Denying Motion for Protective Order, November 12, 2015, page 18 (App. 137).", "Order: the fair reading of these statements is that the EPA has never made any evaluations of job losses under section 321(a)")}
+<p>That &ldquo;dichotomy in positions,&rdquo; he held, was the extraordinary circumstance that justified deposing a sitting Administrator. He also stayed the deposition until December 4, 2015, four days into the Paris climate conference.</p>
+{fig("mccarthy-order-138", "../../" + A["164"] + "#page=19", "Page 19 (App. 138).", "Order: the dichotomy in positions constitutes extraordinary circumstances; the deposition may not be taken prior to December 4, 2015")}
+<p>Some outside commentators noticed that the date in our notice fell six days before the Paris climate conference opened on November 30 and read it as strategy. It was a coincidence. On November 25, the Fourth Circuit granted EPA&rsquo;s petition and barred the deposition, and it explained its reasons on December 8. <i>In re McCarthy</i>, 636 F. App&rsquo;x 142 (4th Cir. 2015). In that opinion the court also recorded EPA&rsquo;s offer to have judgment entered against it if its documents fell short.</p>
+
+<h2>The Ferris deposition</h2>
+<p>I deposed Dr. Ann Ferris, an economist at EPA&rsquo;s National Center for Environmental Economics, in Washington on November 4, 2015. She had looked into the history of employment analysis at EPA for the lawsuit, so I asked her about the early warning system. She knew of no program at EPA that produced data like the old closure reports. Asked whether EPA could identify the plant closings it causes, she said the old method would still work.</p>
+{fig("ferris-105", "../../" + A["297-7"] + "#page=7", "Ferris deposition, page 105 (App. 3348).", "Deposition page: does EPA have the capacity to identify plant closings that it causes?")}
+{fig("ferris-106", "../../" + A["297-7"] + "#page=8", "Page 106 (App. 3349).", "Deposition page: if this data were available again, the methodology that was used previously could be reasonably applied")}
+<p>The Bureau of Labor Statistics had also stopped tracking mass layoffs for lack of funding, which she found disappointing as a labor economist. As she understood it, the early warning system had rested on an analysis of each company&rsquo;s financial information.</p>
+{fig("ferris-268", "../../" + A["259-1"] + "#page=3", "Page 268 (App. 882).", "Deposition page about the end of the mass layoff statistics program and reinstating the early warning system")}
+{fig("ferris-270", "../../" + A["259-1"] + "#page=5", "Page 270 (App. 884).", "Deposition page: there was an underlying analysis done of the financial information from the firms")}
+<p>EPA&rsquo;s own guidance had changed too. Earlier editions of its Guidelines for Preparing Economic Analyses described financial analysis as a method for assessing plant closures; the employment section of the 2010 edition no longer mentioned it. She agreed that was &ldquo;potentially significant.&rdquo;</p>
+{fig("ferris-229", "../../" + A["297-7"] + "#page=12", "Page 229 (App. 3353).", "Deposition page: it seems potentially significant that financial analysis was previously identified as a methodology and isn't in the 2010 document")}
 
 <h2>The Kolstad deposition</h2>
 <p>I <a href="{D}">deposed Charles Kolstad</a> in the Denver, Colorado offices of Squire Patton Boggs on June 8, 2016, from 9:02 in the morning until nearly 6:00 at night. Neither of us was based in Denver or from there, but it was a convenient place for both of us.</p>
@@ -262,6 +308,7 @@ BODY = f"""
 <li><a href="{H}">Transcript of Status Conference</a>, <i>Murray Energy Corp. v. McCarthy</i>, No. 5:14-cv-39 (N.D. W. Va. Dec. 15, 2016).</li>
 <li>Memorandum Opinion and Order, <i>Murray Energy Corp. v. McCarthy</i>, No. 5:14-cv-39, ECF No. 293 (N.D. W. Va. Oct. 17, 2016).</li>
 <li><i>Murray Energy Corp. v. McCarthy</i>, 232 F. Supp. 3d 895 (N.D. W. Va. 2017).</li>
+<li><a href="documents/">Section 321(a) Case Documents</a>: the corrected joint appendix, Nos. 16-2432, 17-1093 &amp; 17-1170 (4th Cir. Feb. 23, 2017), including the McCarthy deposition order, the EPA emails, EPA&rsquo;s letters to Congress, the early warning system reports and the Ferris deposition quoted above.</li>
 <li><i>Murray Energy Corp. v. Administrator of EPA</i>, 861 F.3d 529 (4th Cir. 2017).</li>
 <li>Supreme Court docket, No. 17-478 (certiorari denied Jan. 8, 2018).</li>
 </ul>

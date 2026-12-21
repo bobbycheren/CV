@@ -21,6 +21,25 @@ def words(pdf, page):
             ws.append((float(m[1]), float(m[2]), float(m[3]), float(m[4]), html.unescape(m[5])))
     return ws, pw, ph
 
+def ocr_words(pdf, page, dpi=300):
+    """Word boxes from Tesseract, for scanned pages with no usable text layer.
+    Coordinates come back in PDF points, the same units words() uses."""
+    import pymupdf
+    pg = pymupdf.open(pdf)[page - 1]
+    pw, ph = pg.rect.width, pg.rect.height
+    with tempfile.TemporaryDirectory() as d:
+        pg.get_pixmap(dpi=dpi).save(f"{d}/o.png")
+        tsv = subprocess.run(["tesseract", f"{d}/o.png", "-", "--psm", "1", "tsv"],
+                             capture_output=True, text=True).stdout
+    k = 72 / dpi
+    ws = []
+    for row in tsv.splitlines()[1:]:
+        c = row.split("\t")
+        if len(c) == 12 and c[11].strip() and float(c[10]) >= 0:
+            l, t, w, h = (int(v) for v in c[6:10])
+            ws.append((l * k, t * k, (l + w) * k, (t + h) * k, c[11]))
+    return ws, pw, ph
+
 def norm(t):
     return re.sub(r"[^a-z0-9§]", "", t.lower().replace("’", "'"))
 
@@ -41,7 +60,7 @@ def find(ws, phrase):
 
 def render(x, outdir="cpp"):
     pdf = os.path.join(ROOT, x["pdf"])
-    ws, pw, ph = words(pdf, x["page"])
+    ws, pw, ph = ocr_words(pdf, x["page"]) if x.get("ocr") else words(pdf, x["page"])
     if x.get("margin"):
         # Transcript line numbers sit in the left margin; drop them so a phrase
         # that wraps from one numbered line to the next still matches.
