@@ -258,7 +258,7 @@ def person_ld():
         "name": NAME,
         "alternateName": ["Bobby Cheren", "Robert David Cheren"],
         "url": BASE,
-        "jobTitle": "Lawyer, admitted in Ohio",
+        "jobTitle": "Lawyer",
         "email": "mailto:" + ex["contact"]["email"],
         "address": {"@type": "PostalAddress", "addressLocality": "Charleston", "addressRegion": "WV", "addressCountry": "US"},
         "alumniOf": {"@type": "CollegeOrUniversity", "name": "Case Western Reserve University"},
@@ -271,7 +271,7 @@ def person_ld():
 
 def website_ld():
     d = {"@context": "https://schema.org", "@type": "WebSite", "name": "Robert D. Cheren", "url": BASE,
-         "description": "Briefs, regulatory comments, scholarship and writing of Robert D. (Bobby) Cheren, an Ohio-admitted lawyer and West Virginia policy writer.",
+         "description": "Briefs, regulatory comments, scholarship and writing of Robert D. (Bobby) Cheren, a lawyer in Charleston, West Virginia.",
          "author": {"@type": "Person", "name": NAME, "url": BASE}, "inLanguage": "en-US"}
     return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + "</script>\n"
 
@@ -505,8 +505,8 @@ home = f"""
 <p class="more"><a href="about/">About me</a></p>
 """
 page("", NAME + ", Ohio-Admitted Lawyer and West Virginia Policy Writer",
-     "Robert D. (Bobby) Cheren is an Ohio-admitted lawyer in appellate and regulatory litigation, "
-     "Chair of the West Virginia Health Care Authority, and publisher of the Greenbrier Street Brief, his essays on West Virginia policy.",
+     "Robert D. (Bobby) Cheren is a lawyer in Charleston, West Virginia: appellate and regulatory litigation, "
+     "Chair of the West Virginia Health Care Authority, and publisher of the Greenbrier Street Brief.",
      home, person_ld() + website_ld() + videos_ld(), og_type="profile")
 
 # ---------- About ----------
@@ -518,7 +518,7 @@ about = f"""<h1>About</h1>
     '<a href="https://greenbrierstreetbrief.substack.com/p/walk-dont-run"><i>Walk, Don’t Run</i></a> and '
     '<a href="https://greenbrierstreetbrief.substack.com/p/conservatism-for-the-bottom-rung"><i>Conservatism for the Bottom Rung</i></a>.</p></section>\n')
 page("about/", "About",
-     "About Robert D. (Bobby) Cheren, an Ohio-admitted lawyer and West Virginia policy writer.",
+     "About Robert D. (Bobby) Cheren, a lawyer in Charleston, West Virginia.",
      about, person_ld(), og_type="profile")
 
 # ---------- Angel Media Group (linked from About and Experience, not the menu) ----------
