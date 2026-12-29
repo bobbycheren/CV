@@ -17,6 +17,20 @@ import subprocess
 
 import fulltext
 
+# Full-text pages with their own share card (title, description and 1200x630 image), at his request.
+SHARE = {
+    "2026-11-19-cheren-baaja-for-west-virginians": {
+        "title": "BAAJA for West Virginians: Senator Capito’s Permitting Reform Bill · Full text",
+        "desc": ("Full text of BAAJA for West Virginians, Bobby Cheren’s section-by-section guide to Senator Capito’s permitting "
+                 "reform bill, the Bipartisan American Affordability and Jobs Act of 2026, as passed by the United States Senate "
+                 "on November 19, 2026, with what each section means for West Virginia."),
+        "image": "assets/baaja/social.jpg",
+        "head": ('<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n'
+                 '<meta property="og:image:alt" content="BAAJA for West Virginians: a guide to Senator Capito’s permitting reform bill, '
+                 'by Bobby Cheren">\n'),
+    },
+}
+
 GENRES = {
     "briefs": "Brief",
     "comments": "Regulatory comment",
@@ -283,9 +297,14 @@ def run(g):
                 extra += f'<link rel="next" href="{BASE}{fulltext.part_url(slug, k + 1)}">\n'
             if k > 1:
                 extra += f'<link rel="prev" href="{BASE}{fulltext.part_url(slug, k - 1)}">\n'
-            page(path, d["title"] + " · Full text" + (f", part {k}" if nparts > 1 else ""),
-                 f'Full text of {d["title"]}, {plain(d["cite"])}{part_t}.'[:300], body, extra_head=extra,
-                 og_type="article", crumbs=crumbs, rel=rel)
+            share = SHARE.get(slug)
+            if share and nparts == 1:
+                page(path, share["title"], share["desc"], body,
+                     extra_head=extra + share["head"], og_type="article", crumbs=crumbs, rel=rel, image=BASE + share["image"])
+            else:
+                page(path, d["title"] + " · Full text" + (f", part {k}" if nparts > 1 else ""),
+                     f'Full text of {d["title"]}, {plain(d["cite"])}{part_t}.'[:300], body, extra_head=extra,
+                     og_type="article", crumbs=crumbs, rel=rel)
             ft_pages.append(path)
             head = ["---", f"title: {json.dumps(d['title'], ensure_ascii=False)}",
                     f"citation: {json.dumps(plain(d['cite']), ensure_ascii=False)}",
