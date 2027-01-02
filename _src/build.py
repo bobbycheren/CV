@@ -673,7 +673,7 @@ for _s in cv.values():
         _i.update(ex.get("item_patches", {}).get(_i.get("id"), {}))
 rec = "<h1>Recognition</h1>" + "".join([
     section("honors"),
-    section("citations", "Scholarship Cited", intro="Articles and books that cite my scholarship."),
+    section("citations", "Scholarship Cited", intro="Select articles and books that cite my scholarship."),
     section("coverage", "Selected Case Coverage"),
     section("press", "News Coverage"),
     section("quotes", "Quoted In"),
