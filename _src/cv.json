@@ -839,6 +839,96 @@
   "title": "Citations",
   "items": [
    {
+    "id": "ci21",
+    "title": "Ex Parte Young Redux",
+    "cite": "Katherine Mims Crocker, 103 WASH. U. L. REV. 1549 (2026)",
+    "url": "https://washulawreview.org/wp-content/uploads/2026/09/04_Crocker_Final-6.30.2026.pdf"
+   },
+   {
+    "id": "ci22",
+    "title": "Customary Property and the Rule of Law: Informal Housing and Natural Resource Conflict in Latin America",
+    "cite": "Guillermo Jose Arribas Irazola, Routledge (2026)",
+    "url": "https://doi.org/10.4324/9781003536666"
+   },
+   {
+    "id": "ci23",
+    "title": "Game Theoretical Analysis of Geosystem Service Management: A Systematic Literature Review",
+    "cite": "Syed-Mujtaba Masroor et al., 78 ECOSYSTEM SERVS. 101821 (2026)",
+    "url": "https://doi.org/10.1016/j.ecoser.2026.101821"
+   },
+   {
+    "id": "ci24",
+    "title": "The Judicial Power—Interstate Controversies Clause",
+    "cite": "Judge Steven J. Menashi & Eli Nachmany, THE HERITAGE GUIDE TO THE CONSTITUTION (2025)",
+    "url": "https://constitution.heritage.org/essays/a3-s2-c1-f/"
+   },
+   {
+    "id": "ci25",
+    "title": "Rural Solar Rights",
+    "cite": "Troy A. Rule, 51 BYU L. REV. 447 (2025)",
+    "url": "https://digitalcommons.law.byu.edu/lawreview/vol51/iss2/8"
+   },
+   {
+    "id": "ci26",
+    "title": "Climate Change and Constitutional Overreach",
+    "cite": "Jonathan H. Adler, 72 DRAKE L. REV. 223 (2025)",
+    "url": "https://drakelawreview.org/wp-content/uploads/2025/07/adler-9.0.pdf"
+   },
+   {
+    "id": "ci27",
+    "title": "Polyrelativity",
+    "cite": "Frederic Gilles Sourgens, 52 PEPP. L. REV. 731 (2025)",
+    "url": "https://digitalcommons.pepperdine.edu/plr/vol52/iss4/2"
+   },
+   {
+    "id": "ci28",
+    "title": "Externalities",
+    "cite": "Andrew Torre, ENCYCLOPEDIA OF LAW AND ECONOMICS 1020, Springer (2025)",
+    "url": "https://doi.org/10.1007/978-3-031-76422-6_40"
+   },
+   {
+    "id": "ci29",
+    "title": "Standing Without Injury",
+    "cite": "Jonathan H. Adler, 59 WAKE FOREST L. REV. 1 (2024)",
+    "url": "https://www.wakeforestlawreview.com/wp-content/uploads/2024/10/Adler_Final.pdf"
+   },
+   {
+    "id": "ci30",
+    "title": "The Mississippi River Basin Compact: A New Governance Structure to Save the Mississippi River",
+    "cite": "John Stack, 108 MINN. L. REV. 2703 (2024)",
+    "url": "https://doi.org/10.24926/265535.4289"
+   },
+   {
+    "id": "ci31",
+    "title": "Nuisance, Planning and the Common Law in Late Eighteenth-Century Bombay",
+    "cite": "Sukriti Issar, 44 J. LEGAL HIST. 190 (2023)",
+    "url": "https://doi.org/10.1080/01440365.2023.2225877"
+   },
+   {
+    "id": "ci32",
+    "title": "Original Discrimination: How the Supreme Court Disadvantages Plaintiff States",
+    "cite": "Heather Elliott, 108 IOWA L. REV. 175 (2022)",
+    "url": "https://ilr.law.uiowa.edu/sites/ilr.law.uiowa.edu/files/2023-01/A4_Elliott.pdf"
+   },
+   {
+    "id": "ci33",
+    "title": "Displacement and Preemption of Climate Nuisance Claims",
+    "cite": "Jonathan H. Adler, 17 J.L. ECON. & POL’Y 217 (2022)",
+    "url": "https://scholarlycommons.law.case.edu/cgi/viewcontent.cgi?article=3123&context=faculty_publications"
+   },
+   {
+    "id": "ci34",
+    "title": "Florida v. Georgia (2021) Leaves Equitable Apportionment a Dripping Faucet for Downstream States",
+    "cite": "Caroline Jaschke, 46 HARV. ENVTL. L. REV. 293 (2022)",
+    "url": "https://journals.law.harvard.edu/elr/wp-content/uploads/sites/79/2022/04/46.1-Jaschke.pdf"
+   },
+   {
+    "id": "ci35",
+    "title": "Taxing Local Energy Externalities",
+    "cite": "Hannah J. Wiseman, 96 NOTRE DAME L. REV. 563 (2020)",
+    "url": "https://scholarship.law.nd.edu/ndlr/vol96/iss2/3"
+   },
+   {
     "id": "ci01",
     "title": "Small Tract Owners and Shale Gas Drilling in Texas",
     "cite": "Emeka Duruigbo, 70 BAYLOR L. REV. 522 (2018)"
